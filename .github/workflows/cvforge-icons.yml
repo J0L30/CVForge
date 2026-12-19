@@ -1,0 +1,30 @@
+name: cvforge-icons
+# One-shot: render the PNG and ICO icons from favicon.svg and commit them.
+on:
+  push:
+    paths:
+      - .github/workflows/cvforge-icons.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: |
+          mkdir -p /tmp/ic
+          npm i --prefix /tmp/ic --no-audit --no-fund sharp png-to-ico
+          cp tooling/cvforge/icons.mjs /tmp/ic/icons.mjs
+          REPO="$PWD" node /tmp/ic/icons.mjs
+      - run: |
+          git config user.name "J0L30"
+          git config user.email "79750959+J0L30@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: add CVForge app icons" || exit 0
+          git push origin HEAD:main
