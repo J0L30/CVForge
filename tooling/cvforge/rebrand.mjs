@@ -1,8 +1,8 @@
-# CVForge rebrand script.
-# Rewrites the Reactive Resume brand to CVForge across the repo, keeps the MIT
-# license and upstream links intact, and writes the new logo and palette.
-#
-# Usage: node tooling/cvforge/rebrand.mjs [--dry]
+// CVForge rebrand script.
+// Rewrites the Reactive Resume brand to CVForge across the repo, keeps the MIT
+// license and upstream links intact, and writes the new logo and palette.
+//
+// Usage: node tooling/cvforge/rebrand.mjs [--dry]
 
 import { readdir, readFile, rename, stat, writeFile } from "node:fs/promises";
 import { basename, dirname, extname, join } from "node:path";
