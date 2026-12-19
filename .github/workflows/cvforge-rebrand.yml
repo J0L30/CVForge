@@ -33,3 +33,4 @@ jobs:
           git add -A
           git commit -m "feat: rebrand Reactive Resume as CVForge" || exit 0
           git push origin HEAD:main
+# run 2
