@@ -1,0 +1,35 @@
+name: cvforge-rebrand
+# One-shot: rewrite the brand on main, refresh the lockfile, and commit the result.
+# It runs only when this file is pushed, so it cannot loop.
+
+on:
+  push:
+    paths:
+      - .github/workflows/cvforge-rebrand.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebrand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node tooling/cvforge/rebrand.mjs
+      - name: Refresh the lockfile for the new package names
+        run: |
+          npm i -g pnpm@12.29.0
+          pnpm install --lockfile-only --no-frozen-lockfile
+      - name: Commit and push
+        run: |
+          git config user.name "J0L30"
+          git config user.email "79750959+J0L30@users.noreply.github.com"
+          git add -A
+          git commit -m "feat: rebrand Reactive Resume as CVForge" || exit 0
+          git push origin HEAD:main
