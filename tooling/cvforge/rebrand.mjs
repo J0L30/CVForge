@@ -4,11 +4,12 @@ import { basename, dirname, extname, join } from "node:path";
 // CVForge rebrand script. Rewrites the Reactive Resume brand to CVForge across the
 // repo, keeps the MIT license and upstream links intact, and writes the new logo
 // and palette. Usage: node tooling/cvforge/rebrand.mjs [--dry]
+// .github is skipped: the default GitHub token may not change workflow files.
 
 const root = process.cwd();
 const dry = process.argv.includes("--dry");
 
-const SKIP_DIRS = new Set([".git", "node_modules", ".turbo", ".next", "dist", "build", "coverage"]);
+const SKIP_DIRS = new Set([".git", ".github", "node_modules", ".turbo", ".next", "dist", "build", "coverage"]);
 const SKIP_FILES = new Set(["LICENSE"]);
 
 // Keep upstream attribution links working. They point at the real project.
