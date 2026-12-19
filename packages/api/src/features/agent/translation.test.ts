@@ -1,8 +1,8 @@
 import { expect, it } from "vite-plus/test";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { applyResumeProposals } from "@reactive-resume/resume/proposals";
-import { skillItemSchema, experienceItemSchema, projectItemSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { createEntry } from "@cvforge/resume/entries";
+import { applyResumeProposals } from "@cvforge/resume/proposals";
+import { skillItemSchema, experienceItemSchema, projectItemSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { proposeTranslation, translationFields, translationView } from "./translation";
 
 function fixture() {

@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · belum dipohon"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {Beri bintang kepada Reactive Resume di GitHub, # bintang} other {Beri bintang kepada Reactive Resume di GitHub, # bintang}}"
+msgid "{stars, plural, one {Star CVForge on GitHub, # star} other {Star CVForge on GitHub, # stars}}"
+msgstr "{stars, plural, one {Beri bintang kepada CVForge di GitHub, # bintang} other {Beri bintang kepada CVForge di GitHub, # bintang}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "A menerima dan R menolak suntingan yang difokuskan. ↑ dan ↓ beralih antara suntingan."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Sandaran surat ini. Import semula ke Reactive Resume sebagai surat."
+msgid "A backup of this letter. Imports back into CVForge as a letter."
+msgstr "Sandaran surat ini. Import semula ke CVForge sebagai surat."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "Panjang yang selesa, dan muat pada satu muka surat."
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Sandaran lengkap. Boleh diimport semula ke Reactive Resume."
+msgid "A complete backup. Imports back into CVForge."
+msgstr "Sandaran lengkap. Boleh diimport semula ke CVForge."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "Kira-kira 90 saat apabila dituturkan"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "Tentang Reactive Resume"
+msgid "About CVForge"
+msgstr "Tentang CVForge"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "Luluskan dan cipta pakej"
 msgid "Approve change"
 msgstr "Luluskan perubahan"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "Luluskan penukaran alamat e-mel {appName} anda"
@@ -5503,17 +5503,17 @@ msgstr "Sahkan kata laluan"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "Sahkan masa, pautan dan siapa yang akan anda temui. Lihat sekilas resume dan surat yang anda hantar."
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "Sahkan alamat ini untuk menyelesaikan penukaran e-mel {appName} anda. Pautan tersebut berfungsi selama 1 jam."
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "Sahkan ini ialah alamat e-mel anda untuk {appName}. Pautan tersebut berfungsi selama 1 jam."
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "Sahkan alamat e-mel {appName} baharu anda"
@@ -6326,8 +6326,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "Tidak dapat mencadangkan suntingan ini: {0}"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Reactive Resume tidak dapat dihubungi. Semak sambungan internet anda, kemudian cuba lagi."
+msgid "Couldn't reach CVForge. Check your internet connection, then try again."
+msgstr "CVForge tidak dapat dihubungi. Semak sambungan internet anda, kemudian cuba lagi."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8124,8 +8124,8 @@ msgid "Edit interview…"
 msgstr "Edit wawancara…"
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "Suntingnya dalam Reactive Resume"
+msgid "Edit it in CVForge"
+msgstr "Suntingnya dalam CVForge"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8617,8 +8617,8 @@ msgid "Exactly the minimum"
 msgstr "Tepat minimum"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Bertukar maklum balas resume, tanya soalan dan bantu membentuk Reactive Resume bersama komuniti."
+msgid "Exchange resume feedback, ask questions, and help shape CVForge with the community."
+msgstr "Bertukar maklum balas resume, tanya soalan dan bantu membentuk CVForge bersama komuniti."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9218,8 +9218,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "Untuk portal dan perekrut yang meminta Word. Susun atur lebih ringkas."
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Untuk keselamatan, gunakan hanya pautan daripada e-mel yang dihantar oleh Reactive Resume."
+msgid "For security, only use links from emails sent by CVForge."
+msgstr "Untuk keselamatan, gunakan hanya pautan daripada e-mel yang dihantar oleh CVForge."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9296,12 +9296,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "Ditemui untuk “{0}” · siaran kerja disemak {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Pautan siaran yang ditemui akan dibaca oleh Reactive Resume dan tapak yang dibaca."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Pautan siaran yang ditemui akan dibaca oleh CVForge dan tapak yang dibaca."
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Pautan siaran yang ditemui akan dibaca oleh Reactive Resume dan, apabila diperlukan, {reader} serta tapak yang dibaca. Pembaca mungkin mengenakan caj."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Pautan siaran yang ditemui akan dibaca oleh CVForge dan, apabila diperlukan, {reader} serta tapak yang dibaca. Pembaca mungkin mengenakan caj."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9580,8 +9580,8 @@ msgstr "Pergi ke papan pemuka"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "Pergi ke Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Pergi ke CVForge"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9596,8 +9596,8 @@ msgstr "Ia mula aktif di {0} apabila anda menerbitkan."
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Semoga berjaya di luar sana. Reactive Resume kekal percuma kerana orang ramai masuk."
+msgid "Good luck out there. CVForge stays free because people chip in."
+msgstr "Semoga berjaya di luar sana. CVForge kekal percuma kerana orang ramai masuk."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10443,8 +10443,8 @@ msgid "Is equity part of the offer?"
 msgstr "Adakah ekuiti sebahagian daripada tawaran?"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Adakah Reactive Resume benar-benar percuma?"
+msgid "Is CVForge really free?"
+msgstr "Adakah CVForge benar-benar percuma?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11419,12 +11419,12 @@ msgid "Link a fact to practice this story"
 msgstr "Pautkan fakta untuk melatih cerita ini"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "Pautkan Reactive Resume (disyorkan)"
+msgid "Link a CVForge (recommended)"
+msgstr "Pautkan CVForge (disyorkan)"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Pautkan Reactive Resume untuk menggunakan semakan kesesuaian terhadap setiap keperluan serta penyesuaian."
+msgid "Link a CVForge to use a fit check against each requirement and tailoring."
+msgstr "Pautkan CVForge untuk menggunakan semakan kesesuaian terhadap setiap keperluan serta penyesuaian."
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11816,12 +11816,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "{0} daripada {1} dijadikan awam. Surat tidak mempunyai pautan awam, dan dokumen berkunci dibiarkan seperti sedia ada."
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "Dibuat dengan Reactive Resume"
+msgid "Made with CVForge"
+msgstr "Dibuat dengan CVForge"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "Dibuat dengan Reactive Resume, percuma dan sumber terbuka"
+msgid "Made with CVForge, free and open source"
+msgstr "Dibuat dengan CVForge, percuma dan sumber terbuka"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13298,7 +13298,7 @@ msgstr "Tiada bahagian pengalaman kerja ditemui."
 msgid "No. {number} · {name}"
 msgstr "No. {number} · {name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something CVForge doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14758,8 +14758,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "Fail PDF, JSON dan LinkedIn diimport pada peranti ini tanpanya."
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown dan JSON. Eksport JSON mengimport semula ke mana-mana Reactive Resume, termasuk yang anda hos sendiri, jadi data anda tidak pernah dikunci masuk."
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any CVForge, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word (DOCX), Markdown dan JSON. Eksport JSON mengimport semula ke mana-mana CVForge, termasuk yang anda hos sendiri, jadi data anda tidak pernah dikunci masuk."
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15695,16 +15695,16 @@ msgstr "Re: Pereka Produk Kanan"
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "CVForge {__APP_VERSION__} · MIT"
+msgstr "CVForge {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume ialah sumber terbuka di bawah Lesen MIT. Amruth Pillai dan komuniti penyumbang memastikannya terus berjalan, dan derma membiayai pengehosan dan pembangunan. Tiada peringkat berbayar."
+msgid "CVForge is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "CVForge ialah sumber terbuka di bawah Lesen MIT. Amruth Pillai dan komuniti penyumbang memastikannya terus berjalan, dan derma membiayai pengehosan dan pembangunan. Tiada peringkat berbayar."
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume diterjemahkan oleh sukarelawan."
+msgid "CVForge is translated by volunteers."
+msgstr "CVForge diterjemahkan oleh sukarelawan."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16633,7 +16633,7 @@ msgstr "Tetapkan semula kata laluan"
 msgid "Reset width"
 msgstr "Tetapkan semula lebar"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "Set semula kata laluan {appName} anda"
@@ -18482,8 +18482,8 @@ msgid "Show"
 msgstr "Tunjuk"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "Tunjukkan “Dibuat dengan Reactive Resume”"
+msgid "Show “Made with CVForge”"
+msgstr "Tunjukkan “Dibuat dengan CVForge”"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18973,7 +18973,7 @@ msgstr "Sesetengah teks diputar."
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "Sesetengah fail yang dimuat naik dilangkau. Semak upload-manifest.json dalam arkib."
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: CVForge; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "Seseorang meminta penukaran e-mel {appName} anda daripada {previousEmail} kepada {newEmail}."
@@ -19167,8 +19167,8 @@ msgid "Standard section headings"
 msgstr "Tajuk bahagian standard"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "Bintangkan Reactive Resume pada GitHub"
+msgid "Star CVForge on GitHub"
+msgstr "Bintangkan CVForge pada GitHub"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20829,8 +20829,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "Fail ini bukan imej yang boleh dibaca. Pilih foto PNG, JPEG, WebP atau GIF."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Jenis fail ini tidak boleh diimport. Gunakan fail PDF, Word, Reactive Resume atau JSON Resume atau eksport LinkedIn (.zip)."
+msgid "This file type can't be imported. Use a PDF, Word, CVForge or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "Jenis fail ini tidak boleh diimport. Gunakan fail PDF, Word, CVForge atau JSON Resume atau eksport LinkedIn (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20861,8 +20861,8 @@ msgid "This is not a common resume page size."
 msgstr "Ini bukan saiz halaman resume yang biasa."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "JSON ini bukan fail Reactive Resume atau JSON Resume."
+msgid "This JSON isn't a CVForge or JSON Resume file."
+msgstr "JSON ini bukan fail CVForge atau JSON Resume."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21360,8 +21360,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "Jejaki pekerjaan yang anda mohon dan pautkan resume yang anda hantar."
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "Dijejak menggunakan Reactive Resume"
+msgid "Tracked using CVForge"
+msgstr "Dijejak menggunakan CVForge"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21628,8 +21628,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "Dua tawaran, setiap satu dalam mata wang dan tempoh gajinya sendiri."
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "Dua resume yang dibuat dengan Reactive Resume"
+msgid "Two resumes made with CVForge"
+msgstr "Dua resume yang dibuat dengan CVForge"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22339,7 +22339,7 @@ msgstr "Sahkan di sana, kemudian cuba lagi."
 msgid "Verify your email"
 msgstr "Sahkan e-mel anda"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "Sahkan e-mel anda untuk {appName}"
@@ -22524,7 +22524,7 @@ msgstr "Cara masuk tanpa AI"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "Kami menerima permintaan untuk menetapkan semula kata laluan {appName} anda."
@@ -23384,12 +23384,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "Ya. Setiap kerja yang anda jejaki mendapat ruang kerjanya sendiri: semak kesesuaian anda dengan siaran kerja, draf jawapan daripada cerita yang anda tulis sekali, dapatkan pelan ringkas sebelum temu duga, berlatih dengan suara bersama maklum balas dan buat ulasan selepas itu. Apabila tawaran tiba, bandingkannya sebelah-menyebelah. Bimbingan menggunakan kunci AI anda sendiri; perbandingan tidak memerlukannya."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "ya. Import PDF, eksport data LinkedIn, fail JSON Resume atau eksport Reactive Resume, kemudian sambung di mana ia berhenti. Dengan penyediaan pembekal AI, dokumen Word juga berfungsi."
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a CVForge export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "ya. Import PDF, eksport data LinkedIn, fail JSON Resume atau eksport CVForge, kemudian sambung di mana ia berhenti. Dengan penyediaan pembekal AI, dokumen Word juga berfungsi."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "ya. Reactive Resume ialah sumber terbuka di bawah MIT License dan dihantar sebagai imej Docker, jadi ia berjalan pada pelayan anda sendiri dengan pangkalan data dan storan anda sendiri."
+msgid "Yes. CVForge is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "ya. CVForge ialah sumber terbuka di bawah MIT License dan dihantar sebagai imej Docker, jadi ia berjalan pada pelayan anda sendiri dengan pangkalan data dan storan anda sendiri."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

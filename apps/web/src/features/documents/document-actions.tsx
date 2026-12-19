@@ -1,6 +1,6 @@
 import type { DocumentsSearch } from "./documents-page";
 import type { DocumentSummary } from "./filter";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import { i18n } from "@lingui/core";
 import { ph, plural, t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
@@ -8,9 +8,9 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
 import { lazy, Suspense, useId, useRef, useState } from "react";
 import { useCopyToClipboard } from "usehooks-ts";
-import { publicResumeUrl } from "@reactive-resume/resume/sharing";
-import { Button } from "@reactive-resume/ui/components/button";
-import { ContextMenuContent, ContextMenuItem, ContextMenuSeparator } from "@reactive-resume/ui/components/context-menu";
+import { publicResumeUrl } from "@cvforge/resume/sharing";
+import { Button } from "@cvforge/ui/components/button";
+import { ContextMenuContent, ContextMenuItem, ContextMenuSeparator } from "@cvforge/ui/components/context-menu";
 import {
 	Dialog,
 	DialogContent,
@@ -18,18 +18,18 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
+} from "@cvforge/ui/components/dialog";
 import {
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuSeparator,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { menuLabelClassName } from "@reactive-resume/ui/components/menu-styles";
-import { RadioGroup, RadioGroupItem } from "@reactive-resume/ui/components/radio-group";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { isolate } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { menuLabelClassName } from "@cvforge/ui/components/menu-styles";
+import { RadioGroup, RadioGroupItem } from "@cvforge/ui/components/radio-group";
+import { toast } from "@cvforge/ui/components/toast";
+import { isolate } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { useDocumentSentDate } from "./document-status";
 import { useDocumentEffect } from "./library-session";
 import { useNewDocumentsStore } from "./new-documents";

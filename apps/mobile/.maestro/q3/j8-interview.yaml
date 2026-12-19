@@ -2,11 +2,11 @@
 # connection and that it may charge. Save closes the sheet and J6's hero becomes this interview. "Where" holding a
 # meeting link is tappable on J6 (system browser). "Couldn't schedule the interview. Try again." keeps every field.
 # Away from home both zones show.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -22,7 +22,7 @@ appId: me.rxresu.storyboard
     timeout: 15000
 - tapOn: "Done|Close tab"
 # A new interview for Fieldnote: contacts as suggestions; briefing off with its connection line.
-- openLink: me.rxresu.storyboard://applications/fieldnote/interview
+- openLink: app.cvforge.storyboard://applications/fieldnote/interview
 - extendedWaitUntil:
     visible: Add interview
     timeout: 10000
@@ -38,7 +38,7 @@ appId: me.rxresu.storyboard
     text: Discard
     optional: true
 # Edit Lumen's interview: Behavioral, saved; the hero becomes it.
-- openLink: me.rxresu.storyboard://applications/lumen/interview?interview=lumen-interview
+- openLink: app.cvforge.storyboard://applications/lumen/interview?interview=lumen-interview
 - extendedWaitUntil:
     visible: Save interview
     timeout: 10000
@@ -62,12 +62,12 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     notVisible: Save interview
     timeout: 10000
-- openLink: me.rxresu.storyboard://applications/lumen
+- openLink: app.cvforge.storyboard://applications/lumen
 - extendedWaitUntil:
     visible: Behavioral interview
     timeout: 10000
 # Saving fails: every field is kept.
-- openLink: me.rxresu.storyboard://storyboard/J8-SaveFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J8-SaveFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -97,7 +97,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Save interview
 - assertVisible: Onsite interview
 # Away from home: both zones.
-- openLink: me.rxresu.storyboard://storyboard/J8-Away?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J8-Away?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

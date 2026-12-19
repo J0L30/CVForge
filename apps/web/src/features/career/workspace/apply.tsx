@@ -1,6 +1,6 @@
 import type { Fact } from "../hooks";
 import type { WorkspaceTabProps } from "./shell";
-import type { CareerWorkspace } from "@reactive-resume/schema/career";
+import type { CareerWorkspace } from "@cvforge/schema/career";
 import { i18n } from "@lingui/core";
 import { ph, plural, t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
@@ -8,28 +8,28 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { AnimatePresence } from "motion/react";
 import { useCallback, useLayoutEffect, useRef, useState } from "react";
-import { answerLimit } from "@reactive-resume/schema/application-answers";
-import { hasApplicationSubmission } from "@reactive-resume/schema/applications/data";
-import { nextPreparationStep } from "@reactive-resume/schema/applications/preparation";
-import { applicationReviewChecks } from "@reactive-resume/schema/applications/preparation";
-import { careerWorkspaceSchema } from "@reactive-resume/schema/career";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { answerLimit } from "@cvforge/schema/application-answers";
+import { hasApplicationSubmission } from "@cvforge/schema/applications/data";
+import { nextPreparationStep } from "@cvforge/schema/applications/preparation";
+import { applicationReviewChecks } from "@cvforge/schema/applications/preparation";
+import { careerWorkspaceSchema } from "@cvforge/schema/career";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
-import { downloadWithAnchor, generateFilename } from "@reactive-resume/utils/file";
-import { generateId, isolate, rewriteSummary } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
+import { downloadWithAnchor, generateFilename } from "@cvforge/utils/file";
+import { generateId, isolate, rewriteSummary } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { DraftRecovery } from "../draft-recovery";
 import {
 	latest,

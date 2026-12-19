@@ -1,7 +1,7 @@
 import { eq } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import { user } from "@reactive-resume/db/schema";
-import { countryForTimeZone } from "@reactive-resume/utils/region";
+import { db } from "@cvforge/db/client";
+import { user } from "@cvforge/db/schema";
+import { countryForTimeZone } from "@cvforge/utils/region";
 import { careerService } from "../career/service";
 
 /**

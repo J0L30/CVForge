@@ -1,4 +1,4 @@
-jest.mock("@reactive-resume/utils/string", () => ({
+jest.mock("@cvforge/utils/string", () => ({
 	escapeHtml: (text: string) => text,
 	generateId: () => "00000000-0000-4000-8000-000000000001",
 }));
@@ -15,7 +15,7 @@ jest.mock("expo-sqlite/kv-store", () => ({
 	__esModule: true,
 	default: { getItemSync: () => null, setItemSync: jest.fn(), removeItemSync: jest.fn(), getAllKeysSync: () => [] },
 }));
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { dataClient } from "./client";
 import { connectivityState } from "./connectivity";
 import { extendedSeed, fixtureWrite } from "./fixture-operations";

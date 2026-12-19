@@ -1,7 +1,7 @@
 import type { OutlineRow, WriteSection } from "./model";
 import type { DndLabel } from "@/libs/dnd";
 import type { DragEndEvent } from "@dnd-kit/core";
-import type { CustomSectionType, ResumeData, SectionType } from "@reactive-resume/schema/resume/data";
+import type { CustomSectionType, ResumeData, SectionType } from "@cvforge/schema/resume/data";
 import type { WritableDraft } from "immer";
 import type { ComponentProps, KeyboardEvent } from "react";
 import {
@@ -24,11 +24,11 @@ import { i18n } from "@lingui/core";
 import { ph, plural, t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useMemo } from "react";
-import { templateLayouts } from "@reactive-resume/schema/templates";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { cn } from "@reactive-resume/utils/style";
+import { templateLayouts } from "@cvforge/schema/templates";
+import { Badge } from "@cvforge/ui/components/badge";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { cn } from "@cvforge/utils/style";
 import { pendingProposals } from "../proposals/proposals";
 import { useEditorStore } from "../store";
 import {

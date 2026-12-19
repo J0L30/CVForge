@@ -3,8 +3,8 @@ import {
 	menuItemClassName,
 	menuPopupClassName,
 	menuSeparatorClassName,
-} from "@reactive-resume/ui/components/menu-styles";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/menu-styles";
+import { cn } from "@cvforge/utils/style";
 
 function ContextMenu({ ...props }: ContextMenuPrimitive.Root.Props) {
 	return <ContextMenuPrimitive.Root data-slot="context-menu" {...props} />;

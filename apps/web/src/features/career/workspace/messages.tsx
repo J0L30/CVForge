@@ -7,11 +7,11 @@ import { ORPCError } from "@orpc/client";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { useRef, useState } from "react";
-import { replyPlaceholders } from "@reactive-resume/schema/applications/reply";
-import { savedStageIn, stageBaselinesFor } from "@reactive-resume/schema/applications/stage-baselines";
-import { offerTermKeys } from "@reactive-resume/schema/career-offer";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { replyPlaceholders } from "@cvforge/schema/applications/reply";
+import { savedStageIn, stageBaselinesFor } from "@cvforge/schema/applications/stage-baselines";
+import { offerTermKeys } from "@cvforge/schema/career-offer";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	Dialog,
 	DialogContent,
@@ -19,20 +19,20 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
+} from "@cvforge/ui/components/dialog";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { isolate } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
-import { formatDateOnly } from "@reactive-resume/utils/timezone";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { isolate } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
+import { formatDateOnly } from "@cvforge/utils/timezone";
 import { DraftRecovery } from "../draft-recovery";
 import {
 	latest,

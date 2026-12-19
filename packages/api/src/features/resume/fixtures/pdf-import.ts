@@ -1,8 +1,8 @@
-import type { Template } from "@reactive-resume/schema/templates";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
-import { templateSchema } from "@reactive-resume/schema/templates";
-import { generateId } from "@reactive-resume/utils/string";
+import type { Template } from "@cvforge/schema/templates";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
+import { templateSchema } from "@cvforge/schema/templates";
+import { generateId } from "@cvforge/utils/string";
 
 /**
  * Templates for heuristic edge cases. Run against every template, mutations of the PDF parser's heading, link,

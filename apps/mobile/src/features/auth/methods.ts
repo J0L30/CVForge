@@ -18,7 +18,7 @@ export function signInMethods(providers: AuthProviders, mode: "sign-in" | "regis
 	return order.filter((key) => reported.has(key));
 }
 
-/** "Server: rxresu.me". */
+/** "Server: cvforge.app". */
 export const hostOf = (origin: string) => {
 	try {
 		return new URL(origin).host;

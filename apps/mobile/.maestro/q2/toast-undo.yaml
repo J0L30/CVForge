@@ -1,9 +1,9 @@
 # B6 · A change's toast offers Undo, and the toast's Undo reverts it (Balanced back to Classic).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B6-Design?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B6-Design?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

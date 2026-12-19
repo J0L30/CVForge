@@ -1,16 +1,16 @@
 # B2 · An entry left empty elsewhere shows as "Untitled experience" (`preset=untitled` adds one, as the web leaves it);
 # its actions (B21) offer Delete entry, and swiping it toward the start deletes it with "Entry deleted" and Undo.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://builder/resume-product/section/experience?preset=untitled
+- openLink: app.cvforge.storyboard://builder/resume-product/section/experience?preset=untitled
 - extendedWaitUntil:
     visible: Untitled experience
     timeout: 10000

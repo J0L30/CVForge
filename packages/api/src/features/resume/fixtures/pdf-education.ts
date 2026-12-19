@@ -1,7 +1,7 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { readLegacyDates } from "@reactive-resume/schema/resume/dates";
-import { sectionDefaults } from "@reactive-resume/schema/resume/default";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { readLegacyDates } from "@cvforge/schema/resume/dates";
+import { sectionDefaults } from "@cvforge/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { edgeCaseTemplates } from "./pdf-import";
 import { ownershipSource } from "./pdf-ownership";
 

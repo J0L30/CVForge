@@ -1,11 +1,11 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { ApplicationProfileData } from "@reactive-resume/schema/application-profile";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { ApplicationProfileData } from "@cvforge/schema/application-profile";
 import { ORPCError } from "@orpc/client";
 import { eq } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import { applicationProfile } from "@reactive-resume/db/schema";
-import { applicationProfileDataSchema } from "@reactive-resume/schema/application-profile";
-import { generateId } from "@reactive-resume/utils/string";
+import { db } from "@cvforge/db/client";
+import { applicationProfile } from "@cvforge/db/schema";
+import { applicationProfileDataSchema } from "@cvforge/schema/application-profile";
+import { generateId } from "@cvforge/utils/string";
 import { lockUser } from "../documents/ownership";
 
 export const applicationProfileService = {

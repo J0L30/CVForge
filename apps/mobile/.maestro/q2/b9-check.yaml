@@ -2,11 +2,11 @@
 # Ignore; ignored issues come back from "Show them again"; Show on page opens the preview; the number explains itself;
 # "Check the exported PDF" runs on the phone; with every issue fixed it reads "Nothing to review." and the Check tab
 # loses its warn dot (named "issues to review").
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B9-Check?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B9-Check?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

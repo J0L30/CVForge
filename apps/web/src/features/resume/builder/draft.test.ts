@@ -1,15 +1,15 @@
 // @vitest-environment happy-dom
 
 import type { Resume } from "./draft";
-import type { Proposal } from "@reactive-resume/resume/proposals";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { Proposal } from "@cvforge/resume/proposals";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { act, renderHook } from "@testing-library/react";
 import { afterEach, assert, beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { ORPCError } from "@orpc/client";
-import { applyResumeProposals } from "@reactive-resume/resume/proposals";
-import { parseResumeData, withSavedMetadata } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { applyResumeProposals } from "@cvforge/resume/proposals";
+import { parseResumeData, withSavedMetadata } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import {
 	clearResumeDrafts,
 	readUnsavedResumeData,
@@ -98,7 +98,7 @@ vi.mock("@/libs/orpc/client", () => ({
 	},
 }));
 
-vi.mock("@reactive-resume/ui/components/toast", () => ({
+vi.mock("@cvforge/ui/components/toast", () => ({
 	toast: toastMocks,
 }));
 
@@ -987,7 +987,7 @@ describe("builder resume autosave", () => {
 	it.each(["stale", "legacy"])("does not send a %s recovered draft over newer server data", async (kind) => {
 		const initial = makeResume(`recovery-${kind}`);
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: withBasicsName(initial, "Recovered typing").data,
 				storedAt: Date.now(),
@@ -1088,29 +1088,29 @@ describe("builder resume autosave", () => {
 			baseUpdatedAt: initial.updatedAt,
 			storedAt: Date.now(),
 		});
-		window.localStorage.setItem(`reactive-resume:unsaved:${initial.id}:other`, recovery);
+		window.localStorage.setItem(`cvforge:unsaved:${initial.id}:other`, recovery);
 		orpcMocks.updateResume.mockResolvedValue(withBasicsName(initial, "Mine"));
 		useResumeStore.getState().updateResumeData((draft) => {
 			draft.basics.name = "Mine";
 		});
 		await vi.advanceTimersByTimeAsync(500);
 		expect(useResumeStore.getState().saveStatus).toBe("saved");
-		expect(window.localStorage.getItem(`reactive-resume:unsaved:${initial.id}:other`)).toBe(recovery);
+		expect(window.localStorage.getItem(`cvforge:unsaved:${initial.id}:other`)).toBe(recovery);
 	});
 
 	it("expires local recovery after seven days", () => {
 		window.localStorage.setItem(
-			"reactive-resume:unsaved:expired",
+			"cvforge:unsaved:expired",
 			JSON.stringify({ data: defaultResumeData, storedAt: Date.now() - 8 * 86_400_000 }),
 		);
 		expect(readUnsavedResumeData("expired")).toBeUndefined();
-		expect(window.localStorage.getItem("reactive-resume:unsaved:expired")).toBeNull();
+		expect(window.localStorage.getItem("cvforge:unsaved:expired")).toBeNull();
 	});
 
 	it("restores changes kept on this device when the editor opens again", async () => {
 		const initial = makeResume("resume-restore");
 		window.localStorage.setItem(
-			"reactive-resume:unsaved:resume-restore",
+			"cvforge:unsaved:resume-restore",
 			JSON.stringify({
 				data: withBasicsName(initial, "Kept locally").data,
 				storedAt: Date.now(),
@@ -1139,7 +1139,7 @@ describe("builder resume autosave", () => {
 		initial.data = { ...initial.data, metadata: { ...initial.data.metadata, fileName: "Jordan-Acme" } };
 		const recovery = (extra: object) =>
 			window.localStorage.setItem(
-				`reactive-resume:unsaved:${initial.id}`,
+				`cvforge:unsaved:${initial.id}`,
 				JSON.stringify({
 					data: withBasicsName(makeResume(initial.id), "Kept locally").data,
 					storedAt: Date.now(),
@@ -1171,7 +1171,7 @@ describe("builder resume autosave", () => {
 		orpcMocks.updateResume.mockClear();
 		const { fileName: _, ...metadata } = initial.data.metadata;
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: { ...initial.data, metadata },
 				storedAt: Date.now(),
@@ -1188,7 +1188,7 @@ describe("builder resume autosave", () => {
 		window.localStorage.clear();
 		const emptyName = { ...initial, data: { ...initial.data, metadata: { ...initial.data.metadata, fileName: "" } } };
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: { ...initial.data, metadata },
 				storedAt: Date.now(),
@@ -1204,7 +1204,7 @@ describe("builder resume autosave", () => {
 		clearResumeDrafts();
 		window.localStorage.clear();
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: { ...initial.data, metadata },
 				storedAt: Date.now(),
@@ -1222,7 +1222,7 @@ describe("builder resume autosave", () => {
 		const initial = makeResume("resume-older-recovery");
 		// An older app's recovery record: no proposalSafety, and a decision it never sent.
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: withBasicsName(initial, "Older app").data,
 				storedAt: Date.now(),
@@ -1239,7 +1239,7 @@ describe("builder resume autosave", () => {
 		expect(useResumeStore.getState().saveStatus).toBe("conflict");
 		expect(useResumeStore.getState().resume?.data.basics.name).toBe("Older app");
 		const kept = Object.entries(window.localStorage).find(([key]) =>
-			key.startsWith(`reactive-resume:unsaved:${initial.id}`),
+			key.startsWith(`cvforge:unsaved:${initial.id}`),
 		);
 		expect(JSON.parse(kept?.[1] ?? "{}")).not.toHaveProperty("proposalSafety");
 
@@ -1251,7 +1251,7 @@ describe("builder resume autosave", () => {
 			Promise.resolve({ ...initial, data: input.data }),
 		);
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: withBasicsName(initial, "Older app").data,
 				storedAt: Date.now(),
@@ -1272,7 +1272,7 @@ describe("builder resume autosave", () => {
 		window.localStorage.clear();
 		orpcMocks.updateResume.mockClear();
 		window.localStorage.setItem(
-			`reactive-resume:unsaved:${initial.id}`,
+			`cvforge:unsaved:${initial.id}`,
 			JSON.stringify({
 				data: withBasicsName(initial, "This app").data,
 				storedAt: Date.now(),
@@ -1943,7 +1943,7 @@ describe("concurrent receipt ownership", () => {
 			location: "Summary",
 			why: "Rewrite",
 		};
-		const { getProposalState } = await import("@reactive-resume/resume/proposals");
+		const { getProposalState } = await import("@cvforge/resume/proposals");
 		s().initialize(initial);
 		orpcMocks.updateResume.mockImplementation(async (input) => ({
 			...initial,

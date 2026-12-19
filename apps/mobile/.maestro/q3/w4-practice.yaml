@@ -1,13 +1,13 @@
 # W4 · Tap to start (the system asks for the microphone), tap to stop. Leaving the app pauses the take and keeps it:
 # back in the app, "Paused at 0:0x" with Resume, Finish, Discard. A typed answer gets the feedback card (what you said,
 # what worked, what to add) with Practice again and Next question. Mic denied: type the answer, with Open Settings.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
     permissions:
       microphone: allow
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -15,7 +15,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Work on it
     timeout: 20000
-- openLink: me.rxresu.storyboard://applications/lumen/practise
+- openLink: app.cvforge.storyboard://applications/lumen/practise
 - extendedWaitUntil:
     visible: Record again|Record your answer
     timeout: 10000
@@ -62,7 +62,7 @@ appId: me.rxresu.storyboard
     clearState: true
     permissions:
       microphone: deny
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -70,7 +70,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Work on it
     timeout: 20000
-- openLink: me.rxresu.storyboard://applications/lumen/practise
+- openLink: app.cvforge.storyboard://applications/lumen/practise
 - extendedWaitUntil:
     visible: Record again|Record your answer
     timeout: 10000
@@ -82,7 +82,7 @@ appId: me.rxresu.storyboard
     commands:
       - tapOn: Don’t allow|Don't allow
 - extendedWaitUntil:
-    visible: The microphone is off for Reactive Resume\. Type your answer, or turn it on in Settings\.
+    visible: The microphone is off for CVForge\. Type your answer, or turn it on in Settings\.
     timeout: 10000
 - assertVisible: Open Settings
 - assertVisible: Type your answer instead

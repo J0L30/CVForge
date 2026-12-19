@@ -5,15 +5,15 @@ import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { useEffect, useId, useRef, useState } from "react";
-import { Alert, AlertDescription } from "@reactive-resume/ui/components/alert";
-import { BrandIcon } from "@reactive-resume/ui/components/brand-icon";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
+import { Alert, AlertDescription } from "@cvforge/ui/components/alert";
+import { BrandIcon } from "@cvforge/ui/components/brand-icon";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
 import { List, ListRow } from "@/components/calm/list-row";
 import { SectionHeading } from "@/components/calm/section-heading";
 import { StageDot } from "@/components/calm/stage-dot";
@@ -89,7 +89,7 @@ function FeedbackUnavailable({ reason }: FeedbackUnavailableProps) {
 					)}
 				</p>
 				<Link to="/" className={buttonVariants({ variant: "secondary", className: "mt-2.5" })}>
-					<Trans>Go to Reactive Resume</Trans>
+					<Trans>Go to CVForge</Trans>
 				</Link>
 			</div>
 		</main>
@@ -119,7 +119,7 @@ function FeedbackReview({ token, view }: FeedbackReviewProps) {
 				</div>
 				<Link to="/" className="ms-auto flex shrink-0 items-center gap-2 rounded-xs t-caption text-ink-3">
 					<BrandIcon variant="icon" alt="" className="size-[18px]" />
-					<span className="max-sm:sr-only">Reactive Resume</span>
+					<span className="max-sm:sr-only">CVForge</span>
 				</Link>
 			</header>
 

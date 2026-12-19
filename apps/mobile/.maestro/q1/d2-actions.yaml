@@ -1,10 +1,10 @@
 # D2 · Document actions: Rename edits the name in the sheet; Duplicate toasts with Open; Tailor for a job picks an
 # open application, then the copy opens in B1 and the toast says the original is unchanged.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D2-Actions?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D2-Actions?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -33,7 +33,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Sections
     timeout: 10000
-- openLink: me.rxresu.storyboard://documents/resume-lead/actions?type=resume
+- openLink: app.cvforge.storyboard://documents/resume-lead/actions?type=resume
 - tapOn: Tailor for a job…
 - waitForAnimationToEnd
 - assertVisible: Save a job

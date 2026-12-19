@@ -2,11 +2,11 @@
 # evidence ("check the sources say this"). Tailor opens the assistant with "Tailor to the Lumen posting". First run on
 # an application without a posting: "This application has no posting saved yet…" with Check fit. Without AI: the
 # requirements still show, with Set up AI.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/W1-Fit?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W1-Fit?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -39,13 +39,13 @@ appId: me.rxresu.storyboard
     visible: Ask about this resume…|Lumen posting
     timeout: 15000
 # First run without a posting.
-- openLink: me.rxresu.storyboard://applications/kiln/fit
+- openLink: app.cvforge.storyboard://applications/kiln/fit
 - extendedWaitUntil:
     visible: This application has no posting saved yet\. Paste it to check fit\.
     timeout: 10000
 - assertVisible: Check this role against your evidence
 # Without AI.
-- openLink: me.rxresu.storyboard://storyboard/W1-NoAI?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W1-NoAI?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

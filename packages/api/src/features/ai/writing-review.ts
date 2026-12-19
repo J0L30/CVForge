@@ -1,7 +1,7 @@
 import { ORPCError } from "@orpc/server";
 import { and, eq, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import { resume, resumeWritingReview } from "@reactive-resume/db/schema";
+import { db } from "@cvforge/db/client";
+import { resume, resumeWritingReview } from "@cvforge/db/schema";
 import { isLive } from "../documents/live";
 import { lockUser } from "../documents/ownership";
 import { atsReviewOutputSchema } from "./ats-review";

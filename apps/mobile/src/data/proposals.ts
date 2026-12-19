@@ -1,7 +1,7 @@
 import type { RouterInput } from "@/api/client";
-import type { Proposal, ProposalApplicationResult } from "@reactive-resume/resume/proposals";
+import type { Proposal, ProposalApplicationResult } from "@cvforge/resume/proposals";
 import { t } from "@lingui/core/macro";
-import { applyResumeProposals, getProposalState } from "@reactive-resume/resume/proposals";
+import { applyResumeProposals, getProposalState } from "@cvforge/resume/proposals";
 import { dataClient } from "./client";
 import { useResumeStore } from "./draft";
 import { useConversation } from "./platform";

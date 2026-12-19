@@ -3,7 +3,7 @@ title: "Sharing domains"
 description: "Serve public resume pages on an alias domain, enable users' own domains with DNS verification and HTTPS, and troubleshoot sharing after an upgrade."
 ---
 
-Use this guide when you operate a Reactive Resume server and want a shorter public address or want users to connect
+Use this guide when you operate a CVForge server and want a shorter public address or want users to connect
 their own domains. Ordinary public resume links work with `APP_URL` alone. Domain settings are optional.
 
 ## Choose which address you need
@@ -22,7 +22,7 @@ An alias doesn't move accounts or create another database. A custom domain doesn
 ## Add an alias domain
 
 1. Point the alias domain's DNS to the same server as your main domain.
-2. Configure your reverse proxy to accept both hostnames, send both to Reactive Resume, and provide valid HTTPS
+2. Configure your reverse proxy to accept both hostnames, send both to CVForge, and provide valid HTTPS
    certificates for both. Preserve the incoming hostname so the app can distinguish them.
 3. Add the alias to the app's environment and recreate or redeploy the app:
 
@@ -65,11 +65,11 @@ custom-domain controls become available on web and mobile. Keep the secret out o
 Configure Traefik's HTTP provider to poll the app's endpoint, passing your deployment's own names:
 
 ```text
-GET /api/internal/traefik?service=reactive-resume%40docker&entryPoint=websecure&certResolver=letsencrypt
+GET /api/internal/traefik?service=cvforge%40docker&entryPoint=websecure&certResolver=letsencrypt
 X-Provider-Secret: <the-same-provider-secret>
 ```
 
-The example refers to the `reactive-resume` service from the Docker provider. Replace the service, entry point and
+The example refers to the `cvforge` service from the Docker provider. Replace the service, entry point and
 resolver with your actual names. Use an app URL reachable from the proxy, and set the header in the provider's
 configuration. The endpoint returns only routers; the backend service, entry point, certificate resolver and
 HTTP-to-HTTPS redirect must already exist in your proxy configuration.

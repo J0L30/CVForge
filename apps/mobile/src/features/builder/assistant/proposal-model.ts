@@ -1,5 +1,5 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { applyResumeProposals, getProposalState, splitBlocks, type Proposal } from "@reactive-resume/resume/proposals";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { applyResumeProposals, getProposalState, splitBlocks, type Proposal } from "@cvforge/resume/proposals";
 
 export function storyboardProposals(data: ResumeData): Proposal[] {
 	const entry = data.sections.experience.items.find((e) => e.id === "northwind");

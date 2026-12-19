@@ -1,9 +1,9 @@
 # A2 · Return on the password field signs in (the storyboard server then asks for A3).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

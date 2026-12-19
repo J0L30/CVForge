@@ -3,7 +3,7 @@
 import { t } from "@lingui/core/macro";
 import { useState } from "react";
 import { View } from "react-native";
-import { getLanguageName, supportedLocales } from "@reactive-resume/utils/locale";
+import { getLanguageName, supportedLocales } from "@cvforge/utils/locale";
 import { BuilderScreen, editResume, useResumeData, useSaveWord } from "../shared/document";
 import { applyMargins, MARGINS, type MarginId, matchMargins, PAPER } from "./presets";
 import { FieldLabel, designUndo } from "./TypographyScreen";

@@ -6,7 +6,7 @@ jest.mock("./client", () => ({ dataClient: { resume: { import: (...args: unknown
 jest.mock("./scope", () => ({ activeDataScope: () => "account", assertDataScope: jest.fn() }));
 jest.mock("./fixtures", () => ({ isFake: () => false }));
 jest.mock("./backup", () => ({
-	isQueueBundle: (value: { format?: string }) => value?.format === "reactive-resume-queued-changes",
+	isQueueBundle: (value: { format?: string }) => value?.format === "cvforge-queued-changes",
 	restoreQueued: jest.fn(),
 }));
 jest.mock("./consent", () => ({ ensureApproved: (...args: unknown[]) => mockApproved(...args) }));
@@ -31,7 +31,7 @@ jest.mock("expo-file-system", () => ({
 		}
 	},
 }));
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import {
 	readImportFile,
 	createImportedResume,
@@ -73,6 +73,6 @@ test("file consent rejection prevents AI parse and retains source", async () => 
 });
 test("S8 bundle remains a restore review, not a resume creation", async () => {
 	const file = { uri: "file://backup", name: "backup.json", lastModified: 0 };
-	mockFiles.set(file.uri, JSON.stringify({ format: "reactive-resume-queued-changes", version: 1 }));
+	mockFiles.set(file.uri, JSON.stringify({ format: "cvforge-queued-changes", version: 1 }));
 	expect((await readImportFile(file, { signal: new AbortController().signal })).kind).toBe("backup");
 });

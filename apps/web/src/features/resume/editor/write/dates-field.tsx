@@ -1,4 +1,4 @@
-import type { DateFormat, ResumeDates, YearMonth } from "@reactive-resume/schema/resume/dates";
+import type { DateFormat, ResumeDates, YearMonth } from "@cvforge/schema/resume/dates";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useId, useState } from "react";
@@ -10,12 +10,12 @@ import {
 	hasUnreadableDateText,
 	readLegacyDates,
 	toYearMonth,
-} from "@reactive-resume/schema/resume/dates";
-import { readSingleDate } from "@reactive-resume/schema/resume/period";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input, inputBaseClassName } from "@reactive-resume/ui/components/input";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/schema/resume/dates";
+import { readSingleDate } from "@cvforge/schema/resume/period";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input, inputBaseClassName } from "@cvforge/ui/components/input";
+import { cn } from "@cvforge/utils/style";
 
 type DateSettings = { locale: string; format?: DateFormat | undefined };
 

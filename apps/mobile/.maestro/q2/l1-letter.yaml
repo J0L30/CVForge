@@ -1,10 +1,10 @@
 # L1 · Tapping the letter edits it in place and the dock steps aside for the keyboard; Undo with the keyboard still
 # up reverts the edit and Redo brings it back; Return finishes the paragraph and the dock comes back.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/L1-Letter?theme=light
+- openLink: app.cvforge.storyboard://storyboard/L1-Letter?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

@@ -1,12 +1,12 @@
 {
-	"name": "dsh-plugin-reactive-resume",
+	"name": "dsh-plugin-cvforge",
 	"version": "0.1.1",
-	"description": "DeepSeek Harness plugin for Reactive Resume: bridges your resumes and job applications into a Harness session over MCP.",
+	"description": "DeepSeek Harness plugin for CVForge: bridges your resumes and job applications into a Harness session over MCP.",
 	"keywords": [
 		"dsh-plugin",
 		"deepseek-harness",
 		"mcp",
-		"reactive-resume",
+		"cvforge",
 		"resume"
 	],
 	"license": "MIT",
@@ -59,8 +59,8 @@
 		"@deepseek-ai/dsh-mcp-client": "^0.3.0-rc.3",
 		"@deepseek-ai/dsh-system-prompt": "^0.3.0-rc.3",
 		"@deepseek-ai/schemastery": "^3.20.1",
-		"@reactive-resume/config": "workspace:*",
-		"@reactive-resume/mcp": "workspace:*",
+		"@cvforge/config": "workspace:*",
+		"@cvforge/mcp": "workspace:*",
 		"tsrs": "catalog:",
 		"typescript": "catalog:",
 		"vite-plus": "catalog:"

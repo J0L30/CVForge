@@ -1,10 +1,10 @@
 # B15 · A version opens the full-screen preview with "Restore this version" and "Back to now"; Name this version names
 # the current state.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B15-Versions?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B15-Versions?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

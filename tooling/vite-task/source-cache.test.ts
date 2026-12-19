@@ -14,7 +14,7 @@ function run(cwd: string | URL, args: string[], env = process.env) {
 }
 
 beforeAll(async () => {
-	directory = await mkdtemp(join(tmpdir(), "reactive-resume-vite-task-"));
+	directory = await mkdtemp(join(tmpdir(), "cvforge-vite-task-"));
 	const { packageManager } = JSON.parse(await readFile(new URL("package.json", root), "utf8"));
 	await writeFile(join(directory, "package.json"), JSON.stringify({ private: true, packageManager, type: "module" }));
 	await writeFile(join(directory, "pnpm-workspace.yaml"), 'packages: ["packages/*"]\n');

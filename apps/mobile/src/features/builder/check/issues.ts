@@ -1,10 +1,10 @@
 // The open findings as numbered cards with exactly one fix each, ported from
 // apps/web/src/features/resume/editor/check/issues.ts (logic and copy). The board's wording wins for the two cards it
 // draws (a link that isn't a full address, tight lines); see the report.
-import type { AtsCategory, AtsFinding, AtsReport } from "@reactive-resume/resume/ats";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { AtsCategory, AtsFinding, AtsReport } from "@cvforge/resume/ats";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { plural, t } from "@lingui/core/macro";
-import { atsRuleCategory, atsVerdict, mergeIntoPreviousEntry } from "@reactive-resume/resume/ats";
+import { atsRuleCategory, atsVerdict, mergeIntoPreviousEntry } from "@cvforge/resume/ats";
 import { entryTitle, findEntry, resolveSection, sectionName } from "../shared/model";
 
 /** Where a write-fix opens: Basics, a section (B2) or an entry (B3). */

@@ -1,6 +1,6 @@
 import z from "zod";
-import { searchRegionsSchema } from "@reactive-resume/utils/region";
-import { timezoneSchema } from "@reactive-resume/utils/timezone";
+import { searchRegionsSchema } from "@cvforge/utils/region";
+import { timezoneSchema } from "@cvforge/utils/timezone";
 import { aiOperationIdsSchema } from "./ai-usage";
 import { applicationClosedReasonSchema, applicationStatusSchema } from "./applications/data";
 

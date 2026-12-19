@@ -1,16 +1,16 @@
 // B3 · Entry editor and B20 · New entry. A full screen of the fields the section type needs; the entry's name is the
 // title and follows its main field. Saves as you type (one undo step per field visit). B20 is the same editor with a
 // draft that exists only once something is typed: leaving it empty creates nothing.
-import type { CustomSectionItem, ResumeData } from "@reactive-resume/schema/resume/data";
-import type { ResumeDates, YearMonth } from "@reactive-resume/schema/resume/dates";
+import type { CustomSectionItem, ResumeData } from "@cvforge/schema/resume/data";
+import type { ResumeDates, YearMonth } from "@cvforge/schema/resume/dates";
 import { t } from "@lingui/core/macro";
 import { useRouter } from "expo-router";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { formatYearMonth, readLegacyDates, syncResumeDates } from "@reactive-resume/schema/resume/dates";
-import { stripHtml } from "@reactive-resume/utils/string";
+import { createEntry } from "@cvforge/resume/entries";
+import { formatYearMonth, readLegacyDates, syncResumeDates } from "@cvforge/schema/resume/dates";
+import { stripHtml } from "@cvforge/utils/string";
 import { BuilderScreen, editResume, useBuilderParams, useLocked, useResumeData, useSaveWord } from "../shared/document";
 import { createEntryWith, deleteEntry } from "../shared/entries";
 import {

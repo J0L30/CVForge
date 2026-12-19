@@ -1,11 +1,11 @@
 // Kept apart from ./new-document-dialog.tsx and ./import, so the library loads without the dialog or the importers.
-import type { Template } from "@reactive-resume/schema/templates";
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { Template } from "@cvforge/schema/templates";
+import type { Locale } from "@cvforge/utils/locale";
 import { t } from "@lingui/core/macro";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import { toast } from "@reactive-resume/ui/components/toast";
+import { toast } from "@cvforge/ui/components/toast";
 import { useNewDocumentsStore } from "./new-documents";
 import { useDialogStore } from "@/dialogs/store";
 import { toastError } from "@/libs/error-message";

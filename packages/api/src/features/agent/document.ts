@@ -2,9 +2,9 @@ import type {
 	ProposeEditsInput,
 	ProposeEditsOutput,
 	ProposeResumeEditsInput,
-} from "@reactive-resume/ai/tools/agent-tool-contracts";
-import type { Passage, ProposalEvidence, ProposalTarget, RequirementCoverage } from "@reactive-resume/resume/proposals";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+} from "@cvforge/ai/tools/agent-tool-contracts";
+import type { Passage, ProposalEvidence, ProposalTarget, RequirementCoverage } from "@cvforge/resume/proposals";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { UIMessage } from "ai";
 import { ORPCError } from "@orpc/client";
 import { and, desc, eq, isNull } from "drizzle-orm";
@@ -13,11 +13,11 @@ import {
 	proposeResumeEditsInputSchema,
 	REVOKED_PASSAGE,
 	tailoringAllows,
-} from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { buildMarkdown, getVisibleResumeStructure } from "@reactive-resume/resume/markdown";
+} from "@cvforge/ai/tools/agent-tool-contracts";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { createEntry } from "@cvforge/resume/entries";
+import { buildMarkdown, getVisibleResumeStructure } from "@cvforge/resume/markdown";
 import {
 	additionAfter,
 	applyResumeProposals,
@@ -30,10 +30,10 @@ import {
 	replaceBlockText,
 	resumeStructureSnapshot,
 	unverifiedClaims,
-} from "@reactive-resume/resume/proposals";
-import { applyResumeStructureChange, resumeEntryTypeSchema } from "@reactive-resume/resume/structural-proposals";
-import { syncResumeDates, upgradeResumeDates } from "@reactive-resume/schema/resume/dates";
-import { generateId } from "@reactive-resume/utils/string";
+} from "@cvforge/resume/proposals";
+import { applyResumeStructureChange, resumeEntryTypeSchema } from "@cvforge/resume/structural-proposals";
+import { syncResumeDates, upgradeResumeDates } from "@cvforge/schema/resume/dates";
+import { generateId } from "@cvforge/utils/string";
 import { coverLetterService } from "../cover-letters/service";
 import { isLive } from "../documents/live";
 import { parseStoredResumeData } from "../resume/resume-data-validation";

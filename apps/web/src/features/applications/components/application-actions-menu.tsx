@@ -1,12 +1,12 @@
 import type { ApplicationLane } from "../lanes";
 import type { Application, ApplicationSummary } from "../types";
-import type { ApplicationClosedReason } from "@reactive-resume/schema/applications/data";
+import type { ApplicationClosedReason } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { type ReactNode, useState } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -18,10 +18,10 @@ import {
 	DropdownMenuSubContent,
 	DropdownMenuSubTrigger,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { toast } from "@cvforge/ui/components/toast";
+import { cn } from "@cvforge/utils/style";
 import { getDisplayLane, getLaneLabel, laneDotColor } from "../lanes";
 import { applicationDetailQueryOptions } from "../queries";
 import { CLOSED_REASONS, getClosedReasonLabel } from "../stages";

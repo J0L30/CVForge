@@ -1,10 +1,10 @@
 # B10 · Add opens Add to Skills, Ask the assistant to work it in (B16 with the request filled in, not sent) and Not
 # true for me; an added term leaves the list with its toast.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B10-JobMatch?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B10-JobMatch?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

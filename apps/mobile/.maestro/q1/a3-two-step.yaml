@@ -1,14 +1,14 @@
 # A3 · Backup code switches to one text field; five wrong codes then say "Too many attempts".
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
-- openLink: me.rxresu.storyboard://two-step
+- openLink: app.cvforge.storyboard://two-step
 - tapOn: Use a backup code instead
 - waitForAnimationToEnd
 - assertVisible: Backup code

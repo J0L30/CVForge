@@ -1,10 +1,10 @@
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { CSSProperties } from "react";
 import { t } from "@lingui/core/macro";
 import { useEffect, useRef, useState } from "react";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { SegmentedControl, SegmentedControlItem } from "@reactive-resume/ui/components/segmented-control";
-import { cn } from "@reactive-resume/utils/style";
+import { Icon } from "@cvforge/ui/components/icon";
+import { SegmentedControl, SegmentedControlItem } from "@cvforge/ui/components/segmented-control";
+import { cn } from "@cvforge/utils/style";
 import { SCENE, useLanding } from "./scroll";
 import { Sheet } from "./sheet";
 import { Doodle, labelClass, TypedText } from "./ui";
@@ -50,7 +50,7 @@ const visibilityIcons: IconName[] = ["globe-hemisphere-west", "lock", "eye-slash
  */
 export function Share() {
 	const origin = useShareOrigin();
-	const host = origin ? new URL(origin).host : "rxresu.me";
+	const host = origin ? new URL(origin).host : "cvforge.app";
 	const address = `${host}/alex-morgan`;
 	const active = useLanding((state) => state.activeScene === SCENE.share);
 	const ready = useLanding((state) => state.shareReady);

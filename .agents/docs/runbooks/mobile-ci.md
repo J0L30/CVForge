@@ -60,8 +60,8 @@ Signing (`mobile-signing`):
 - `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`: the existing
   Play upload keystore.
 - `IOS_DISTRIBUTION_P12_BASE64`, `IOS_DISTRIBUTION_P12_PASSWORD`: Apple Distribution certificate and private key.
-- `IOS_PROVISION_PROFILE_BASE64`: App Store profile for `me.rxresu`, team `654ASRW868`, including `group.me.rxresu`.
-- `IOS_SHARE_PROVISION_PROFILE_BASE64`: App Store profile for the share extension `me.rxresu.expo-sharing-extension`,
+- `IOS_PROVISION_PROFILE_BASE64`: App Store profile for `app.cvforge`, team `654ASRW868`, including `group.app.cvforge`.
+- `IOS_SHARE_PROVISION_PROFILE_BASE64`: App Store profile for the share extension `app.cvforge.expo-sharing-extension`,
   same certificate and app group.
 
 Store (`mobile-store`):
@@ -74,10 +74,10 @@ Store (`mobile-store`):
 The production build reads no other variables: `app.config.ts` uses only `APP_VARIANT` and `MOBILE_BUILD_NUMBER`,
 which the workflow sets. Add a new build-time variable to the build job's `env` from `vars` or `secrets` by name.
 
-Keep bundle and package ID `me.rxresu`, the Apple team, app group and associated domains unchanged. Play App Signing
+Keep bundle and package ID `app.cvforge`, the Apple team, app group and associated domains unchanged. Play App Signing
 keeps its own certificate; `MOBILE_ANDROID_CERT_SHA256` on the server lists that one, not the upload key. CI writes
 signing files with owner-only permissions into a temporary keychain and directory and removes them after the build;
-it never changes Apple capabilities (native Apple sign-in uses the web Services ID `me.rxresu.web`). Renew
+it never changes Apple capabilities (native Apple sign-in uses the web Services ID `app.cvforge.web`). Renew
 certificates and profiles before they expire and update the secrets.
 
 ## Local checks
@@ -86,7 +86,7 @@ No device, signing or network is needed:
 
 ```sh
 node tooling/mobile/release.ts --version                       # with GITHUB_OUTPUT set
-pnpm --filter @reactive-resume/tooling exec vp test run mobile/release.test.ts
+pnpm --filter @cvforge/tooling exec vp test run mobile/release.test.ts
 ruby tooling/mobile/build_test.rb && ruby tooling/mobile/ios_build_test.rb && ruby tooling/mobile/distribution_test.rb
 RUNNER_TEMP=$(mktemp -d) BUNDLE_GEMFILE=tooling/mobile/Gemfile bundle exec ruby tooling/mobile/signing_test.rb
 ```

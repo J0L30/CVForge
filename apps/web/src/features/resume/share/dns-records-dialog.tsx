@@ -1,7 +1,7 @@
 import type { RouterOutput } from "@/libs/orpc/client";
 import { t } from "@lingui/core/macro";
 import { Trans, useLingui } from "@lingui/react/macro";
-import { Button } from "@reactive-resume/ui/components/button";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogContent,
@@ -10,7 +10,7 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
+} from "@cvforge/ui/components/dialog";
 import { CopyText } from "./copy-text";
 import { formatTimeAgo } from "./format";
 

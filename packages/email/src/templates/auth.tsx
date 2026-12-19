@@ -1,4 +1,4 @@
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { Locale } from "@cvforge/utils/locale";
 import * as React from "react";
 import {
 	Body,
@@ -16,13 +16,13 @@ import {
 	Tailwind,
 	Text,
 } from "react-email";
-import { isRTL } from "@reactive-resume/utils/locale";
+import { isRTL } from "@cvforge/utils/locale";
 import { authEmailMessages, formatMessage } from "./auth-messages";
 
 // ponytail: server dev consumes this source through tsx, which emits React.createElement here.
 void React;
 
-const appName = "Reactive Resume";
+const appName = "CVForge";
 // A PNG from this installation (mail clients block SVG, and a self-hosted server shouldn't lean on the public site).
 const appUrl = (process.env.APP_URL ?? "https://rxresu.me").replace(/\/+$/, "");
 const logoUrl = `${appUrl}/apple-touch-icon-180x180.png`;

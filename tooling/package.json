@@ -1,5 +1,5 @@
 {
-	"name": "@reactive-resume/tooling",
+	"name": "@cvforge/tooling",
 	"version": "0.0.0",
 	"type": "module",
 	"private": true,
@@ -11,19 +11,19 @@
 		"fonts:mirror": "tsx fonts/mirror.ts"
 	},
 	"dependencies": {
-		"@reactive-resume/email": "workspace:*",
-		"@reactive-resume/fonts": "workspace:*",
-		"@reactive-resume/import": "workspace:*",
-		"@reactive-resume/pdf": "workspace:*",
-		"@reactive-resume/schema": "workspace:*",
-		"@reactive-resume/utils": "workspace:*"
+		"@cvforge/email": "workspace:*",
+		"@cvforge/fonts": "workspace:*",
+		"@cvforge/import": "workspace:*",
+		"@cvforge/pdf": "workspace:*",
+		"@cvforge/schema": "workspace:*",
+		"@cvforge/utils": "workspace:*"
 	},
 	"devDependencies": {
 		"@lingui/format-po": "^6.13.0",
 		"@phosphor-icons/react": "^2.1.10",
 		"@playwright/test": "^1.66.0",
-		"@reactive-resume/config": "workspace:*",
-		"@reactive-resume/resume": "workspace:*",
+		"@cvforge/config": "workspace:*",
+		"@cvforge/resume": "workspace:*",
 		"@types/pg": "catalog:",
 		"@types/react": "catalog:",
 		"@types/react-dom": "catalog:",

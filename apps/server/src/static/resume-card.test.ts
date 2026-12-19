@@ -1,10 +1,10 @@
 import { beforeEach, expect, it, vi } from "vite-plus/test";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const getCard = vi.hoisted(() => vi.fn());
-vi.mock("@reactive-resume/api/features/resume/social-meta", () => ({ getPublicResumeCardData: getCard }));
-vi.mock("@reactive-resume/env/server", () => ({ env: { APP_URL: "https://resume.example" } }));
-vi.mock("@reactive-resume/pdf/server", () => ({
+vi.mock("@cvforge/api/features/resume/social-meta", () => ({ getPublicResumeCardData: getCard }));
+vi.mock("@cvforge/env/server", () => ({ env: { APP_URL: "https://resume.example" } }));
+vi.mock("@cvforge/pdf/server", () => ({
 	loadResumeCardAssets: async () => ({ fonts: [], headingFamily: "Fixture", bodyFamily: "Fixture", picture: null }),
 }));
 vi.mock("@resvg/resvg-wasm", () => ({

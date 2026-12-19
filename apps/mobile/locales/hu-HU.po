@@ -1027,8 +1027,8 @@ msgstr "Engedélyezés"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Engedélyezed, hogy {0} használja a Reactive Resume-fiókodat?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Engedélyezed, hogy {0} használja a CVForge-fiókodat?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Add meg az egyik mentett helyreállítási kódodat."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Adja meg a címet, ahol a Reactive Resume-ot böngészőben megnyitja. Folytatás előtt az alkalmazás ellenőrzi, hogy ez egy Reactive Resume-szerver, amely engedi az alkalmazásból történő bejelentkezést."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Adja meg a címet, ahol a CVForge-ot böngészőben megnyitja. Folytatás előtt az alkalmazás ellenőrzi, hogy ez egy CVForge-szerver, amely engedi az alkalmazásból történő bejelentkezést."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0} szakasz található"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Reactive Resume és az olvasott oldalak által."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "A talált hirdetés-linkek elolvasásra kerülnek a CVForge és az olvasott oldalak által."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "A talált hirdetés-linkek elolvasásra kerülnek a Reactive Resume és szükség esetén a(z) {reader} és az olvasott oldalak által. Az olvasás díjköteles lehet."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "A talált hirdetés-linkek elolvasásra kerülnek a CVForge és szükség esetén a(z) {reader} és az olvasott oldalak által. Az olvasás díjköteles lehet."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Adj minden pozícióhoz és végzettséghez egy időintervallumot."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Ugrás a Reactive Resume oldalára"
+msgid "Go to CVForge"
+msgstr "Ugrás a CVForge oldalára"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported} jelentkezés importálva. {0} sorból hiányzott a vállalat vagy a munkakör."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Visszaimportálható a Reactive Resume-ba"
+msgid "Imports back into CVForge"
+msgstr "Visszaimportálható a CVForge-ba"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Még nincsenek javasolt módosítások."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Ezen a címen nem válaszolt a Reactive Resume szerver. Ellenőrizze a helyesírást, vagy kérdezze meg rendszergazdáját, hogy a szerver engedélyezi-e az alkalmazásbejelentkezést."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Ezen a címen nem válaszolt a CVForge szerver. Ellenőrizze a helyesírást, vagy kérdezze meg rendszergazdáját, hogy a szerver engedélyezi-e az alkalmazásbejelentkezést."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "A vonal megváltozott, mióta kérted, ezért nem cserélték ki."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "A Reactive Resume mikrofonja ki van kapcsolva. Gépeld be a válaszodat, vagy kapcsold be a Beállításokban."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "A CVForge mikrofonja ki van kapcsolva. Gépeld be a válaszodat, vagy kapcsold be a Beállításokban."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

@@ -4,8 +4,8 @@ import {
 	isCustomDomainsEnabled,
 	ownHosts,
 	traefikConfiguration,
-} from "@reactive-resume/api/features/custom-domain";
-import { env } from "@reactive-resume/env/server";
+} from "@cvforge/api/features/custom-domain";
+import { env } from "@cvforge/env/server";
 import { serveResumePage } from "../static/resume-page";
 import { onAppDomain } from "./alias";
 

@@ -1,4 +1,4 @@
-jest.mock("@reactive-resume/utils/file", () => ({ sanitizeFileName: (value: string) => value }));
+jest.mock("@cvforge/utils/file", () => ({ sanitizeFileName: (value: string) => value }));
 jest.mock("uuid", () => ({ validate: () => false, v5: () => "test", v7: () => "test" }));
 jest.mock("@/render/page-renderer", () => ({ pageRenderer: { render: jest.fn() } }));
 jest.mock("expo-file-system", () => ({

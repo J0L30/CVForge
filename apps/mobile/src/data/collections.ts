@@ -1,7 +1,7 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
-import { lintResumeForAts } from "@reactive-resume/resume/ats";
+import { lintResumeForAts } from "@cvforge/resume/ats";
 import { isStepComplete } from "./application-tools";
 import { now, timeZone } from "./clock";
 import { useConnectivity } from "./connectivity";

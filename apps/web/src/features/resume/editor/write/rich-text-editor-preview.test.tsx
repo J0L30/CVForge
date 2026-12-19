@@ -6,7 +6,7 @@ import { I18nProvider } from "@lingui/react";
 import { RichTextEditor } from "./rich-text-editor";
 
 const mocks = vi.hoisted(() => ({ mobile: false }));
-vi.mock("@reactive-resume/ui/hooks/use-breakpoint", () => ({
+vi.mock("@cvforge/ui/hooks/use-breakpoint", () => ({
 	useBreakpoint: () => (mocks.mobile ? "mobile" : "desktop"),
 }));
 // The editor never finishes loading here, so the preview stays on screen.

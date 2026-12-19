@@ -2,7 +2,7 @@ import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { Icon } from "@reactive-resume/ui/components/icon";
+import { Icon } from "@cvforge/ui/components/icon";
 import { AuthLead, AuthTitle, authAction } from "@/features/auth/components/auth-page";
 import { androidCallbackIntent } from "@/features/auth/native-callback";
 import { getPageTitle } from "@/libs/seo";

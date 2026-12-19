@@ -2,11 +2,11 @@
 # reply proposes edits ("Review N edits" → B17); while it streams the send button is a filled Stop, and Stop ends
 # with "Stopped. No edits were proposed." and Continue; a failed reply keeps the message with Retry and Switch
 # model; with no connection the screen offers provider setup and sends nothing.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B16-Assistant?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B16-Assistant?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -55,7 +55,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     notVisible: Ask about this resume…
     timeout: 10000
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant?preset=slow&ask=Find%20weak%20bullets
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant?preset=slow&ask=Find%20weak%20bullets
 - extendedWaitUntil:
     visible: Send
     timeout: 10000
@@ -84,7 +84,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     notVisible: Ask about this resume…
     timeout: 10000
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant?preset=fail&ask=Tighten%20to%20one%20page
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant?preset=fail&ask=Tighten%20to%20one%20page
 - extendedWaitUntil:
     visible: Send
     timeout: 10000
@@ -102,7 +102,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     notVisible: Ask about this resume…
     timeout: 10000
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant?preset=no-connection
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant?preset=no-connection
 - extendedWaitUntil:
     visible: Choose a connection before sending.
     timeout: 10000

@@ -1,5 +1,5 @@
-import type { Proposal, ProposalApplications } from "@reactive-resume/resume/proposals";
-import type { CoverLetterDraftVersion, CoverLetter } from "@reactive-resume/schema/cover-letter/data";
+import type { Proposal, ProposalApplications } from "@cvforge/resume/proposals";
+import type { CoverLetterDraftVersion, CoverLetter } from "@cvforge/schema/cover-letter/data";
 import { t } from "@lingui/core/macro";
 import { ORPCError } from "@orpc/client";
 import { isEqual } from "es-toolkit";
@@ -11,13 +11,13 @@ import {
 	readProposalApplications,
 	restoreProposalApplications,
 	proposalAiOperationIds,
-} from "@reactive-resume/resume/proposals";
+} from "@cvforge/resume/proposals";
 import {
 	coverLetterDocumentSchema,
 	coverLetterDraftVersionSchema,
 	coverLetterSchema,
-} from "@reactive-resume/schema/cover-letter/data";
-import { generateId } from "@reactive-resume/utils/string";
+} from "@cvforge/schema/cover-letter/data";
+import { generateId } from "@cvforge/utils/string";
 import { getAccountGeneration, getAccountId } from "@/libs/auth/account-scope";
 import { client, streamClient } from "@/libs/orpc/client";
 
@@ -289,7 +289,7 @@ type LetterRecovery = {
 	key: string;
 	raw: string;
 };
-const RECOVERY_PREFIX = "reactive-resume:unsaved:letter:";
+const RECOVERY_PREFIX = "cvforge:unsaved:letter:";
 let restoredRecovery: { key: string; raw: string } | undefined;
 let savingEdits: { sessionId: string; pending: LetterEdits } | null = null;
 let recoveryCopy: { sessionId: string; letter: CoverLetter; copy: CoverLetter } | undefined;
@@ -662,7 +662,7 @@ export const useLetterEditorStore = create<LetterEditorStore>()((set, get) => ({
 					...(letter.aiOperationIds ? { aiOperationIds: letter.aiOperationIds } : {}),
 					document: coverLetterDocumentSchema.parse({
 						...letter,
-						format: "reactive-resume-cover-letter",
+						format: "cvforge-cover-letter",
 						version: 1,
 						name: t`${letter.name} (mine)`.slice(0, 100),
 					}),

@@ -1,25 +1,25 @@
 import type { CoverLetterListInput, CoverLetterUpdateInput } from "../../dto/cover-letter";
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import type {
 	CoverLetter,
 	CoverLetterDocument,
 	CoverLetterLayout,
 	CoverLetterStyle,
-} from "@reactive-resume/schema/cover-letter/data";
-import type { Template } from "@reactive-resume/schema/templates";
+} from "@cvforge/schema/cover-letter/data";
+import type { Template } from "@cvforge/schema/templates";
 import { ORPCError } from "@orpc/client";
 import { and, asc, count, desc, eq, ilike, inArray, isNull, ne, or, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { copyCoverLetterStyle, initialCoverLetterLocale } from "@reactive-resume/resume/cover-letter";
-import { SUBMITTED_DOCUMENT_LOCKED } from "@reactive-resume/schema/applications/errors";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { copyCoverLetterStyle, initialCoverLetterLocale } from "@cvforge/resume/cover-letter";
+import { SUBMITTED_DOCUMENT_LOCKED } from "@cvforge/schema/applications/errors";
 import {
 	coverLetterContentSchema,
 	coverLetterDocumentSchema,
 	coverLetterSchema,
-} from "@reactive-resume/schema/cover-letter/data";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+} from "@cvforge/schema/cover-letter/data";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { coverLetterDto } from "../../dto/cover-letter";
 import {
 	assertCurrentClientWrite,
@@ -799,7 +799,7 @@ export const coverLetterService = {
 	},
 	export: async (input: OwnedId): Promise<CoverLetterDocument> => {
 		const letter = await getById(input);
-		return coverLetterDocumentSchema.parse({ ...letter, format: "reactive-resume-cover-letter", version: 1 });
+		return coverLetterDocumentSchema.parse({ ...letter, format: "cvforge-cover-letter", version: 1 });
 	},
 	/** "Name this version": a named version of the letter as it is now. */
 	createVersion: async (input: OwnedId & { name: string }) => {

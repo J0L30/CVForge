@@ -1,9 +1,9 @@
 import type { InlineStyle, OdtBlock, OdtInline, OdtListItem, OdtRenderOptions, SectionTitleResolver } from "./types";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { isCoverLetterOnlyDocument } from "@reactive-resume/resume/export-sections";
-import { assertResumeRenderBudget } from "@reactive-resume/schema/resume/limits";
-import { toSafeLink } from "@reactive-resume/utils/link";
-import { isRTL } from "@reactive-resume/utils/locale";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { isCoverLetterOnlyDocument } from "@cvforge/resume/export-sections";
+import { assertResumeRenderBudget } from "@cvforge/schema/resume/limits";
+import { toSafeLink } from "@cvforge/utils/link";
+import { isRTL } from "@cvforge/utils/locale";
 import { toHex } from "./html-to-odt";
 import { renderSection } from "./sections";
 import { paragraph, text } from "./types";
@@ -280,7 +280,7 @@ function buildMetaXml(title: string): string {
 	return [
 		XML_DECLARATION,
 		`<office:document-meta xmlns:office="${OFFICE_NS}" xmlns:meta="${META_NS}" xmlns:dc="${DC_NS}" office:version="1.3">`,
-		`<office:meta><dc:title>${escapeXml(title)}</dc:title><meta:generator>Reactive Resume</meta:generator></office:meta>`,
+		`<office:meta><dc:title>${escapeXml(title)}</dc:title><meta:generator>CVForge</meta:generator></office:meta>`,
 		"</office:document-meta>",
 	].join("");
 }

@@ -7,7 +7,7 @@ import {
 	latestOfferHints,
 	needsAttention,
 	nextStepSortKey,
-} from "@reactive-resume/schema/applications/next-step";
+} from "@cvforge/schema/applications/next-step";
 import { now } from "./clock";
 import { useDataActions, useDataBackend } from "./provider";
 import Storage from "./storage";

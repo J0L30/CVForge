@@ -1,28 +1,28 @@
-import type { ResumeExportTarget } from "@reactive-resume/resume/export-sections";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeExportTarget } from "@cvforge/resume/export-sections";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
 import { useState } from "react";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
-import { toast } from "@reactive-resume/ui/components/toast";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
+import { buildMarkdown } from "@cvforge/resume/markdown";
+import { toast } from "@cvforge/ui/components/toast";
 import {
 	downloadWithAnchor,
 	getDefaultFileName,
 	getExportFileName,
 	sanitizeFileName,
-} from "@reactive-resume/utils/file";
+} from "@cvforge/utils/file";
 import { createResumePdfBlob } from "./pdf-document";
 import { getLostCharactersMessage, getReadableErrorMessage } from "@/libs/error-message";
 
 // DOCX and ODT are large and only some exports need them; they load when one starts.
-const loadDocx = () => import("@reactive-resume/docx");
-const loadOdt = () => import("@reactive-resume/odt");
+const loadDocx = () => import("@cvforge/docx");
+const loadOdt = () => import("@cvforge/odt");
 
 /** Starts loading the DOCX and ODT builders, for controls that lead to those formats. */
 export const preloadDocumentExport = () => {
 	void loadDocx();
 	void loadOdt();
-	void import("@reactive-resume/pdf/section-title");
+	void import("@cvforge/pdf/section-title");
 };
 
 type ExportableResume = {
@@ -62,7 +62,7 @@ export async function createExportFile(
 	}
 
 	// Section titles are stored empty by default; DOCX, ODT and Markdown use the PDF's localized headings.
-	const { getResumeSectionTitle } = await import("@reactive-resume/pdf/section-title");
+	const { getResumeSectionTitle } = await import("@cvforge/pdf/section-title");
 	const resolveTitle = (sectionId: string) => getResumeSectionTitle(data, sectionId);
 	if (format === "md") return new Blob([buildMarkdown(data, resolveTitle)], { type: "text/markdown" });
 	const renderOptions = target === "cover-letter" ? options : undefined;

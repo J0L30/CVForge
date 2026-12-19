@@ -2,14 +2,14 @@ import { describe, expect, it, vi } from "vite-plus/test";
 
 const verified = vi.hoisted(() => [] as { userId: string; hostname: string }[]);
 // Verified domains for the provider; the background re-check finds none stale.
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	db: {
 		select: () => ({
 			from: () => ({ where: () => Object.assign(Promise.resolve(verified), { limit: async () => [] }) }),
 		}),
 	},
 }));
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: {
 		APP_URL: "https://rxresu.me",
 		APP_ALIAS_URL: "https://rx.cv",
@@ -35,8 +35,8 @@ describe("normalizeHostname", () => {
 		"localhost",
 		"192.168.0.1",
 		"[::1]",
-		"rxresu.me",
-		"evil.rxresu.me",
+		"cvforge.app",
+		"evil.cvforge.app",
 		"rx.cv",
 		"jane.rx.cv",
 		"domains.rx.cv",

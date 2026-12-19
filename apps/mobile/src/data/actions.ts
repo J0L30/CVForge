@@ -1,7 +1,7 @@
 import type { MutationInputs, MutationOutput } from "./resources";
 import { t } from "@lingui/core/macro";
 import { useQueryClient } from "@tanstack/react-query";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { useDataActions, useDataBackend } from "./provider";
 import { assertStageGate } from "./write-policy";
 import { getAccountScope } from "@/auth/session";

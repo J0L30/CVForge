@@ -32,10 +32,10 @@ def play_tracks
   require "supply/options"
   Supply.config = FastlaneCore::Configuration.create(
     Supply::Options.available_options,
-    package_name: "me.rxresu", json_key_data: ENV.fetch("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON")
+    package_name: "app.cvforge", json_key_data: ENV.fetch("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON")
   )
   client = Supply::Client.make_from_config
-  client.begin_edit(package_name: "me.rxresu")
+  client.begin_edit(package_name: "app.cvforge")
   begin
     client.tracks
   ensure
@@ -58,7 +58,7 @@ lane :store_build_numbers do |options|
   version = options.fetch(:version)
   # The upload must exceed both this version's latest build and the latest build of any version.
   ios = [{ version: version }, {}].map do |filter|
-    whole_number(latest_testflight_build_number(api_key: asc_api_key, app_identifier: "me.rxresu",
+    whole_number(latest_testflight_build_number(api_key: asc_api_key, app_identifier: "app.cvforge",
       initial_build_number: 0, **filter))
   end.max
   android = play_version_codes.map { |code| whole_number(code) }.max || 0
@@ -83,7 +83,7 @@ platform :android do
   desc "Download the universal APK Play generated and signed for a version code"
   lane :universal_apk do |options|
     download_universal_apk_from_google_play(
-      package_name: "me.rxresu", json_key_data: ENV.fetch("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"),
+      package_name: "app.cvforge", json_key_data: ENV.fetch("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"),
       version_code: whole_number(options.fetch(:version_code)),
       destination: File.join(OUTPUT, "ReactiveResume.apk")
     )
@@ -127,7 +127,7 @@ platform :android do
         File.write(File.join(changelogs, "default.txt"), notes)
       end
       upload_to_play_store(
-        package_name: "me.rxresu",
+        package_name: "app.cvforge",
         json_key_data: ENV.fetch("GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"),
         aab: File.join(OUTPUT, "ReactiveResume.aab"),
         track: "internal", release_status: "completed",
@@ -158,8 +158,8 @@ platform :ios do
         profiles = {}
         begin
           {
-            "me.rxresu" => ["ReactiveResume", "IOS_PROVISION_PROFILE_BASE64"],
-            "me.rxresu.expo-sharing-extension" => ["expo-sharing-extension", "IOS_SHARE_PROVISION_PROFILE_BASE64"]
+            "app.cvforge" => ["ReactiveResume", "IOS_PROVISION_PROFILE_BASE64"],
+            "app.cvforge.expo-sharing-extension" => ["expo-sharing-extension", "IOS_SHARE_PROVISION_PROFILE_BASE64"]
           }.each do |bundle_id, (target, secret)|
             profile = secret_file(directory, "#{target}.mobileprovision", ENV.fetch(secret), base64: true)
             data = FastlaneCore::ProvisioningProfile.parse(profile)
@@ -170,8 +170,8 @@ platform :ios do
             UI.user_error!("Use an unexpired App Store distribution profile for #{bundle_id}") if
               data["ProvisionedDevices"] || data["ProvisionsAllDevices"] || entitlements["get-task-allow"] ||
               !data["ExpirationDate"] || data["ExpirationDate"].to_time <= Time.now
-            UI.user_error!("Provisioning profile for #{bundle_id} must include group.me.rxresu") unless
-              entitlements.fetch("com.apple.security.application-groups", []).include?("group.me.rxresu")
+            UI.user_error!("Provisioning profile for #{bundle_id} must include group.app.cvforge") unless
+              entitlements.fetch("com.apple.security.application-groups", []).include?("group.app.cvforge")
             installed << install_provisioning_profile(path: profile)
             profiles[bundle_id] = data.fetch("UUID")
             update_code_signing_settings(
@@ -209,7 +209,7 @@ platform :ios do
   lane :upload do
     # Waiting for processing turns a build that App Store Connect rejects into a failed run.
     upload_to_testflight(
-      api_key: asc_api_key, app_identifier: "me.rxresu",
+      api_key: asc_api_key, app_identifier: "app.cvforge",
       ipa: File.join(OUTPUT, "ReactiveResume.ipa"),
       distribute_external: false, skip_waiting_for_build_processing: false
     )

@@ -22,7 +22,7 @@ describe("parseConsentRequest", () => {
 			{
 				client_id: "abc",
 				sig: "s",
-				client_name: "Reactive Resume",
+				client_name: "CVForge",
 				redirect_uri: "https://claude.ai/callback",
 				scope: "openid api:read",
 			},

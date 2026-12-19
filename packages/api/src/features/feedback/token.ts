@@ -1,9 +1,9 @@
 import { createHmac } from "node:crypto";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 import { safeEquals } from "../resume/access";
 
 // A key of its own, derived from AUTH_SECRET, so a feedback token can't stand in for any other use of the secret.
-const signingKey = () => createHmac("sha256", env.AUTH_SECRET).update("reactive-resume:feedback-link:v1").digest();
+const signingKey = () => createHmac("sha256", env.AUTH_SECRET).update("cvforge:feedback-link:v1").digest();
 
 const signature = (linkId: string) => createHmac("sha256", signingKey()).update(linkId).digest("base64url");
 

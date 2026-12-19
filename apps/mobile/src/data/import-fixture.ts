@@ -1,5 +1,5 @@
 import type { ImportPreview } from "./import";
-import { reviewImport } from "@reactive-resume/import/review";
+import { reviewImport } from "@cvforge/import/review";
 import { fakeBackend } from "./fixtures";
 
 /** D4 reviews a parsed file, a different document from the saved eight-skill resume. */

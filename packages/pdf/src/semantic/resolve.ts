@@ -1,10 +1,10 @@
 import type { ResolvedResumePresentation } from "./context";
-import type { ResolveStylesheetResult, SemanticCssDiagnostic, SemanticNode } from "@reactive-resume/resume/stylesheet";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
-import { compileStylesheet, isFatalStylesheetDiagnostic, resolveStylesheet } from "@reactive-resume/resume/stylesheet";
-import { assertResumeRenderBudget } from "@reactive-resume/schema/resume/limits";
-import { EMPTY_SEMANTIC_CSS_SOURCE } from "@reactive-resume/schema/resume/stylesheet";
+import type { ResolveStylesheetResult, SemanticCssDiagnostic, SemanticNode } from "@cvforge/resume/stylesheet";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
+import { compileStylesheet, isFatalStylesheetDiagnostic, resolveStylesheet } from "@cvforge/resume/stylesheet";
+import { assertResumeRenderBudget } from "@cvforge/schema/resume/limits";
+import { EMPTY_SEMANTIC_CSS_SOURCE } from "@cvforge/schema/resume/stylesheet";
 import { shouldShowResumeHeader } from "../templates/shared/cover-letter";
 import { getTemplatePageSize } from "../templates/shared/page-size";
 import { adaptResolvedPdfNode } from "./adapter";

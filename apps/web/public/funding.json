@@ -5,7 +5,7 @@
 		"type": "individual",
 		"role": "maintainer",
 		"name": "Amruth Pillai",
-		"email": "amruth@rxresu.me",
+		"email": "amruth@cvforge.app",
 		"description": "Software Engineer",
 		"webpageUrl": {
 			"url": "https://rxresu.me/funding.json"
@@ -13,8 +13,8 @@
 	},
 	"projects": [
 		{
-			"guid": "reactive-resume",
-			"name": "Reactive Resume",
+			"guid": "cvforge",
+			"name": "CVForge",
 			"description": "A free and open-source resume builder that makes it easy to create, update, and share your resume.",
 			"webpageUrl": {
 				"url": "https://rxresu.me"
@@ -61,7 +61,7 @@
 				"guid": "open-collective",
 				"type": "payment-provider",
 				"description": "Open Collective",
-				"address": "https://opencollective.com/reactive-resume/donate"
+				"address": "https://opencollective.com/cvforge/donate"
 			}
 		]
 	}

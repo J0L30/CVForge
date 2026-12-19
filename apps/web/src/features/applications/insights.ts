@@ -1,8 +1,8 @@
-import type { OutcomeSource } from "@reactive-resume/schema/applications/outcomes";
-import { applicationSentAt, furthestStage } from "@reactive-resume/schema/applications/outcomes";
-export { computeOutcomes, countSources } from "@reactive-resume/schema/applications/outcomes";
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
-import { STAGES } from "@reactive-resume/schema/applications/data";
+import type { OutcomeSource } from "@cvforge/schema/applications/outcomes";
+import { applicationSentAt, furthestStage } from "@cvforge/schema/applications/outcomes";
+export { computeOutcomes, countSources } from "@cvforge/schema/applications/outcomes";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
+import { STAGES } from "@cvforge/schema/applications/data";
 import { PIPELINE } from "./stages";
 
 export type StageCount = { status: ApplicationStatus; count: number };

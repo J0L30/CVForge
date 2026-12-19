@@ -1,14 +1,14 @@
 // B2 · Section: its entries as two-line rows (what and when), one way to add, and the section's options. Swipe a row
 // toward the start to delete it; press and hold to reorder, or open the entry's actions (B21).
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useRef } from "react";
 import { View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { formatList } from "@reactive-resume/utils/locale";
+import { createEntry } from "@cvforge/resume/entries";
+import { formatList } from "@cvforge/utils/locale";
 import { useAnchoredMenu, useAnchorRef, Anchor } from "../shared/anchored-menu";
 import {
 	BuilderScreen,

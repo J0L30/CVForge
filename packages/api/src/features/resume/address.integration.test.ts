@@ -5,23 +5,23 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vite-
 import { and, eq, sql } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import * as tables from "@reactive-resume/db/schema";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import * as tables from "@cvforge/db/schema";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { truncateCascade } from "../../test-database";
 
 const fixture = vi.hoisted(() => ({ db: undefined as ReturnType<typeof drizzle> | undefined }));
 
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
 }));
 vi.mock("./events", () => ({ publishResumeUpdated: vi.fn().mockResolvedValue(undefined) }));
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: { $context: Promise.resolve({ secretConfig: { key: "synthetic-test-key" } }) },
 	isCustomOAuthProviderEnabled: () => false,
 }));
-vi.mock("@reactive-resume/pdf/server", () => ({ createResumePdfFile: vi.fn() }));
+vi.mock("@cvforge/pdf/server", () => ({ createResumePdfFile: vi.fn() }));
 
 const databaseUrl = process.env.INTEGRATIONS_TEST_DATABASE_URL ?? process.env.COVER_LETTER_TEST_DATABASE_URL;
 

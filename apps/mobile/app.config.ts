@@ -2,21 +2,21 @@ import type { ExpoConfig } from "expo/config";
 
 // Same identifiers as the first Expo app it replaced, so the production variant updates it in place. The development
 // and storyboard variants carry a suffix and install beside it.
-const host = "rxresu.me";
-const microphonePermission = "Reactive Resume records your answers when you practise for an interview.";
+const host = "cvforge.app";
+const microphonePermission = "CVForge records your answers when you practise for an interview.";
 
 type Variant = "development" | "storyboard" | "production";
 const variant = (process.env.APP_VARIANT ?? "development") as Variant;
 const suffix = variant === "production" ? "" : variant === "storyboard" ? ".storyboard" : ".dev";
-const id = `me.rxresu${suffix}`;
+const id = `app.cvforge${suffix}`;
 const storyboard = variant === "storyboard";
 
 const config: ExpoConfig = {
-	name: variant === "production" ? "Reactive Resume" : variant === "storyboard" ? "RR Storyboard" : "RR Dev",
-	slug: "reactive-resume",
+	name: variant === "production" ? "CVForge" : variant === "storyboard" ? "RR Storyboard" : "RR Dev",
+	slug: "cvforge",
 	platforms: ["ios", "android"],
 	scheme: id,
-	owner: "reactive-resume",
+	owner: "cvforge",
 	version: "1.0.3",
 	icon: "./assets/icon.png",
 	orientation: "default",
@@ -104,8 +104,8 @@ const config: ExpoConfig = {
 		[
 			"expo-image-picker",
 			{
-				photosPermission: "Reactive Resume uses your photos to set the picture on your resume.",
-				cameraPermission: "Reactive Resume uses your camera to take a profile photo.",
+				photosPermission: "CVForge uses your photos to set the picture on your resume.",
+				cameraPermission: "CVForge uses your camera to take a profile photo.",
 				microphonePermission,
 			},
 		],

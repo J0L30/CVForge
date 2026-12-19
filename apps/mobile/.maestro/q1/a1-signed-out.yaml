@@ -1,9 +1,9 @@
 # A1 · Signed out, the app opens A1; a link opened before sign-in is kept and opened after it.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S1-Settings?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S1-Settings?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -14,11 +14,11 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Your resume, from first draft to the offer.
     timeout: 10000
-- openLink: me.rxresu.storyboard://trash
+- openLink: app.cvforge.storyboard://trash
 - extendedWaitUntil:
     visible: Your resume, from first draft to the offer.
     timeout: 10000
-- openLink: me.rxresu.storyboard://sign-in
+- openLink: app.cvforge.storyboard://sign-in
 - waitForAnimationToEnd
 - tapOn:
     id: sign-in-email

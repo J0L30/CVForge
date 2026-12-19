@@ -6,7 +6,7 @@ import { I18nProvider } from "@lingui/react";
 const generate = vi.hoisted(() => vi.fn());
 const toastAdd = vi.hoisted(() => vi.fn());
 vi.mock("@/libs/auth/client", () => ({ authClient: { twoFactor: { generateBackupCodes: generate } } }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: toastAdd } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: toastAdd } }));
 import { BackupCodesRow } from "./backup-codes";
 afterEach(() => {
 	cleanup();

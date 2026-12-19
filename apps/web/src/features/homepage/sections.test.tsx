@@ -8,7 +8,7 @@ import { I18nProvider } from "@lingui/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { createMemoryHistory, createRootRoute, createRouter, RouterContextProvider } from "@tanstack/react-router";
 import Cookies from "js-cookie";
-import { supportedLocales } from "@reactive-resume/utils/locale";
+import { supportedLocales } from "@cvforge/utils/locale";
 import { LandingHeader } from "./header";
 import { Languages } from "./sections";
 import { CtaLink } from "./ui";

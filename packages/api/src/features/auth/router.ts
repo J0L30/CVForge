@@ -2,21 +2,21 @@ import { ORPCError } from "@orpc/server";
 import { APIError } from "better-auth";
 import { createSelectSchema } from "drizzle-zod";
 import z from "zod";
-import { accountAuth, auth } from "@reactive-resume/auth/config";
-import * as schema from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
-import { applicationProfileRecordSchema } from "@reactive-resume/schema/application-profile";
-import { applicationPipelineSchema } from "@reactive-resume/schema/applications/lanes";
+import { accountAuth, auth } from "@cvforge/auth/config";
+import * as schema from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
+import { applicationProfileRecordSchema } from "@cvforge/schema/application-profile";
+import { applicationPipelineSchema } from "@cvforge/schema/applications/lanes";
 import {
 	careerProfileDataSchema,
 	careerWorkspaceDataSchema,
 	submissionReviewSchema,
 	discoverySourceSchema,
-} from "@reactive-resume/schema/career";
-import { coverLetterSchema } from "@reactive-resume/schema/cover-letter/data";
-import { accountBackupLimits, accountUploadSkipReasons } from "@reactive-resume/utils/account-zip";
-import { localeSchema } from "@reactive-resume/utils/locale";
-import { timezoneSchema } from "@reactive-resume/utils/timezone";
+} from "@cvforge/schema/career";
+import { coverLetterSchema } from "@cvforge/schema/cover-letter/data";
+import { accountBackupLimits, accountUploadSkipReasons } from "@cvforge/utils/account-zip";
+import { localeSchema } from "@cvforge/utils/locale";
+import { timezoneSchema } from "@cvforge/utils/timezone";
 import { protectedProcedure, publicProcedure } from "../../context";
 import { applicationDto } from "../../dto/application";
 import {
@@ -222,7 +222,7 @@ export const authRouter = {
 				operationId: "listAuthProviders",
 				summary: "List authentication providers",
 				description:
-					"Returns a list of all authentication providers enabled on this Reactive Resume instance, along with their display names. Possible providers include password-based credentials, Apple, Google, GitHub, LinkedIn, and custom OAuth. No authentication required.",
+					"Returns a list of all authentication providers enabled on this CVForge instance, along with their display names. Possible providers include password-based credentials, Apple, Google, GitHub, LinkedIn, and custom OAuth. No authentication required.",
 				successDescription: "A map of enabled authentication provider identifiers to their display names.",
 			})
 			.input(z.object({}).optional())

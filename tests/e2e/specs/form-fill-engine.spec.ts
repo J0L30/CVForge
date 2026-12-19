@@ -1,8 +1,8 @@
-import type { ApplicationPacket } from "@reactive-resume/schema/applications/autofill";
+import type { ApplicationPacket } from "@cvforge/schema/applications/autofill";
 import { createHash } from "node:crypto";
 import { createServer } from "node:http";
 import { chromium, expect, test, webkit } from "@playwright/test";
-import { packetFillPlan } from "@reactive-resume/schema/applications/autofill";
+import { packetFillPlan } from "@cvforge/schema/applications/autofill";
 import { formFillInvocation } from "../fixtures/form-fill";
 
 type FixtureWindow = Window & {
@@ -44,7 +44,7 @@ ${kind === "greenhouse" ? "<input id=first_name><input id=last_name>" : `<input 
 			const page = await browser.newPage({ viewport: { width: 390, height: 844 } });
 			const pdf = Buffer.from("%PDF-1.7\nSYNTHETIC ENGINE BYTES ONLY\n%%EOF");
 			const packet: ApplicationPacket = {
-				format: "reactive-resume-application-packet",
+				format: "cvforge-application-packet",
 				version: 1,
 				approvedAt: "2026-01-01T00:00:00.000Z",
 				review: {

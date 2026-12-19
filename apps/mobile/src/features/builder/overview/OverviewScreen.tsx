@@ -1,11 +1,11 @@
 // B1 · Builder overview (Edit): the title with one status line, the live page, and the sections in page order with a
 // one-line summary each; Basics first, hidden sections dimmed with "Not on the page", then Add section.
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { plural, t } from "@lingui/core/macro";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect } from "react";
 import { View } from "react-native";
-import { richTextPreview } from "@reactive-resume/utils/string";
+import { richTextPreview } from "@cvforge/utils/string";
 import { Anchor, useAnchoredMenu, useAnchorRef } from "../shared/anchored-menu";
 import {
 	BuilderScreen,

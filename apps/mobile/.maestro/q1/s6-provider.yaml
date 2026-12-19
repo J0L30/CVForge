@@ -1,11 +1,11 @@
 # S6 · Add AI provider: missing fields say what to enter; a failing test names the problem and keeps what was typed;
 # S5 then shows the failed row in its own words with Test again; a passing test shows Connected with its latency;
 # the saved key isn't sent to a new base URL.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S5-AI?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S5-AI?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -75,7 +75,7 @@ appId: me.rxresu.storyboard
 - inputText: local
 # Return ends the key field (Maestro's hideKeyboard can't close the keyboard over a secure field).
 - pressKey: Enter
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: Test
 - waitForAnimationToEnd

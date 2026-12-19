@@ -1,5 +1,5 @@
 import type { Fact, Story } from "../hooks";
-import type { CareerStoryData } from "@reactive-resume/schema/career";
+import type { CareerStoryData } from "@cvforge/schema/career";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
@@ -8,9 +8,9 @@ import { Link, useNavigate } from "@tanstack/react-router";
 import { AnimatePresence } from "motion/react";
 import { memo, useId, useState } from "react";
 import * as z from "zod";
-import { storyDraftFactIds } from "@reactive-resume/schema/career-practice";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { storyDraftFactIds } from "@cvforge/schema/career-practice";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -18,14 +18,14 @@ import {
 	DropdownMenuItem,
 	DropdownMenuLabel,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { EmptyState } from "@reactive-resume/ui/components/empty-state";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { EmptyState } from "@cvforge/ui/components/empty-state";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
+import { cn } from "@cvforge/utils/style";
 import { CareerCrumb } from "../career-crumb";
 import { useCoachKnowledge } from "../coach-thread";
 import { useSessionDraft } from "../hooks";

@@ -3,15 +3,15 @@ import type { ReactElement, ReactNode } from "react";
 import { t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useId, useRef, useState } from "react";
-import { EXPORT_FILE_NAME_MAX_LENGTH } from "@reactive-resume/schema/resume/data";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Popover, PopoverContent, PopoverTrigger } from "@reactive-resume/ui/components/popover";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
+import { EXPORT_FILE_NAME_MAX_LENGTH } from "@cvforge/schema/resume/data";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Popover, PopoverContent, PopoverTrigger } from "@cvforge/ui/components/popover";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { toast } from "@cvforge/ui/components/toast";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
 import { getExportFormats, useLinkedLetter } from "./download-tab";
 import { useResumeFileName } from "./file-name";
 import { IconTile, rowGroundClassName } from "@/components/calm/list-row";
@@ -219,10 +219,10 @@ export function DownloadMenu<Id extends string>({
 					<p className={cn(ENTER_CLASS, "flex items-center gap-2 border-t border-line pt-3 t-small text-ink-2")}>
 						<Icon name="hand-heart" size={16} className="shrink-0 text-ink-3" />
 						<span className="min-w-0 flex-1">
-							<Trans>Good luck out there. Reactive Resume stays free because people chip in.</Trans>
+							<Trans>Good luck out there. CVForge stays free because people chip in.</Trans>
 						</span>
 						<a
-							href="https://opencollective.com/reactive-resume/donate"
+							href="https://opencollective.com/cvforge/donate"
 							target="_blank"
 							rel="noopener noreferrer"
 							className="font-medium text-accent-text"

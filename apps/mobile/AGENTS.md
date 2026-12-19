@@ -1,7 +1,7 @@
 # Mobile app (`apps/mobile`)
 
-The Reactive Resume phone app for iOS and Android: Expo SDK 58, React Native 0.88, Expo Router. Production installs
-as `me.rxresu`, the same identifiers as the first Expo app it replaced. The root `AGENTS.md` still applies; this guide
+The CVForge phone app for iOS and Android: Expo SDK 58, React Native 0.88, Expo Router. Production installs
+as `app.cvforge`, the same identifiers as the first Expo app it replaced. The root `AGENTS.md` still applies; this guide
 covers mobile-only work. `PLAN.md` holds the build decisions, route map and data hooks; `REVIEW.md` is the build's review record.
 
 ## Layout
@@ -38,8 +38,8 @@ CI runs typecheck and `test:ci` through `vp run`, and the motion check and bundl
 
 ## Variants and devices
 
-`APP_VARIANT` picks the build: `production` (`me.rxresu`), `development` (`me.rxresu.dev`, the default) or
-`storyboard` (`me.rxresu.storyboard`, fake data from `src/data`). The dev and storyboard variants install beside the
+`APP_VARIANT` picks the build: `production` (`app.cvforge`), `development` (`app.cvforge.dev`, the default) or
+`storyboard` (`app.cvforge.storyboard`, fake data from `src/data`). The dev and storyboard variants install beside the
 store app. Start the storyboard with `pnpm exec vp run mobile#start:storyboard`.
 
 Simulators and emulators: one at a time on this machine, machine-wide, never in parallel. Take the device lock that

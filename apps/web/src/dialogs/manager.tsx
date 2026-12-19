@@ -1,8 +1,8 @@
 import type { DialogSchema } from "./schemas";
 import { lazy, Suspense, useState } from "react";
-import { Dialog } from "@reactive-resume/ui/components/dialog";
-import { Sheet } from "@reactive-resume/ui/components/sheet";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
+import { Dialog } from "@cvforge/ui/components/dialog";
+import { Sheet } from "@cvforge/ui/components/sheet";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
 import { useDialogStore } from "./store";
 
 type RenderDialogProps = { dialog: DialogSchema; mobileSheet: boolean };

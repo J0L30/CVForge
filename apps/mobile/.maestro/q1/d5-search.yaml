@@ -1,10 +1,10 @@
 # D5 · Search: the field is focused on arrival and searches as you type; Enter hides the keyboard and remembers the
 # search; Remove plays selection; the kind chip opens its picker; no results say so; Cancel goes back.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/T1-Today?theme=light
+- openLink: app.cvforge.storyboard://storyboard/T1-Today?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -33,7 +33,7 @@ appId: me.rxresu.storyboard
 - waitForAnimationToEnd
 - eraseText: 10
 - assertVisible: Recent searches
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: Remove
 - waitForAnimationToEnd

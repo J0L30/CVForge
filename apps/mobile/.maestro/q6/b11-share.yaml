@@ -1,10 +1,10 @@
 # B11 · The link row (tap or long-press) offers Copy full address ("Link copied"); turning Public link on the first
 # time asks for the address in a sheet, then "Your web page is live"; a password can be set; a failing export says "Download failed. Try again."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B11-Share?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B11-Share?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -21,7 +21,7 @@ appId: me.rxresu.storyboard
     visible: Link copied
     timeout: 5000
 # A private resume going public for the first time.
-- openLink: me.rxresu.storyboard://builder/resume-lumen/share
+- openLink: app.cvforge.storyboard://builder/resume-lumen/share
 - extendedWaitUntil:
     visible: Public link
     timeout: 10000
@@ -36,7 +36,7 @@ appId: me.rxresu.storyboard
     visible: Your web page is live
     timeout: 10000
 - extendedWaitUntil:
-    visible: rxresu.me/alex/product-designer1
+    visible: cvforge.app/alex/product-designer1
     timeout: 10000
 # A password: the switch row says so.
 - tapOn: Web page settings
@@ -71,7 +71,7 @@ appId: me.rxresu.storyboard
     visible: Web page settings
     timeout: 10000
 # Export failure.
-- openLink: me.rxresu.storyboard://builder/resume-product/share?preset=export-fail
+- openLink: app.cvforge.storyboard://builder/resume-product/share?preset=export-fail
 - extendedWaitUntil:
     visible: Share PDF
     timeout: 10000

@@ -3,11 +3,11 @@ import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { BrandIcon } from "@reactive-resume/ui/components/brand-icon";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { getLanguageName } from "@reactive-resume/utils/locale";
-import { cn } from "@reactive-resume/utils/style";
+import { BrandIcon } from "@cvforge/ui/components/brand-icon";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { getLanguageName } from "@cvforge/utils/locale";
+import { cn } from "@cvforge/utils/style";
 import { LandingFooter } from "./footer";
 import { LocaleCombobox } from "@/features/locale/combobox";
 
@@ -57,7 +57,7 @@ function PublicHeader() {
 				className="me-4 flex h-9 items-center gap-2.5 rounded-md px-2 text-[15px] leading-5 font-semibold max-sm:me-1 max-sm:gap-0 max-sm:text-[0px]"
 			>
 				<BrandIcon variant="icon" alt="" className="size-6 shrink-0" />
-				Reactive Resume
+				CVForge
 			</a>
 
 			<nav aria-label={t`Site`} className="flex items-center gap-0.5">

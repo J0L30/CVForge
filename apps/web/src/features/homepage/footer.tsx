@@ -3,7 +3,7 @@ import { i18n } from "@lingui/core";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { Link } from "@tanstack/react-router";
-import { cn } from "@reactive-resume/utils/style";
+import { cn } from "@cvforge/utils/style";
 import { getHeadline } from "./hero";
 import { SCENE } from "./scroll";
 import { LanguageDoorway } from "./sections";
@@ -48,10 +48,10 @@ const getColumns = (story: boolean): { id: string; title: string; links: FooterL
 		title: t`Community`,
 		links: [
 			{ label: t`Join Discord`, href: "https://discord.gg/jSVSJyWd2k" },
-			{ label: t`Subreddit`, href: "https://reddit.com/r/reactiveresume" },
-			{ label: t`Translations`, href: "https://crowdin.com/project/reactive-resume" },
-			{ label: t`Contact`, href: "mailto:amruth@rxresu.me" },
-			{ label: "LinkedIn", href: "https://www.linkedin.com/company/reactive-resume" },
+			{ label: t`Subreddit`, href: "https://reddit.com/r/cvforge" },
+			{ label: t`Translations`, href: "https://crowdin.com/project/cvforge" },
+			{ label: t`Contact`, href: "mailto:amruth@cvforge.app" },
+			{ label: "LinkedIn", href: "https://www.linkedin.com/company/cvforge" },
 			{ label: "Amruth Pillai · X", href: "https://x.com/KingOKings" },
 			{ label: t`Report a bug`, href: `${githubUrl}/issues` },
 		],
@@ -101,7 +101,7 @@ export function LandingFooter({ story = true }: LandingFooterProps) {
 					<img
 						loading="lazy"
 						src="/logo/light.svg"
-						alt="Reactive Resume"
+						alt="CVForge"
 						width={140}
 						height={140}
 						className="-ms-[18px] -mt-[22px] -mb-[22px] size-[140px] dark:hidden"
@@ -109,7 +109,7 @@ export function LandingFooter({ story = true }: LandingFooterProps) {
 					<img
 						loading="lazy"
 						src="/logo/dark.svg"
-						alt="Reactive Resume"
+						alt="CVForge"
 						width={140}
 						height={140}
 						className="-ms-[18px] -mt-[22px] -mb-[22px] hidden size-[140px] dark:block"

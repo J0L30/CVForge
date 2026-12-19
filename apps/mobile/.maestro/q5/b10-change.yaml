@@ -1,9 +1,9 @@
 # B10 · On a linked resume Change opens the application picker, and a term already covered opens the page preview.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B10-JobMatch?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B10-JobMatch?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

@@ -18,10 +18,10 @@ function lint(directory: string) {
 }
 
 it("blocks private workspace paths in imports, re-exports, and dynamic imports", () => {
-	const directory = mkdtempSync(join(tmpdir(), "reactive-resume-lint-"));
+	const directory = mkdtempSync(join(tmpdir(), "cvforge-lint-"));
 	try {
 		const sources = [
-			"@reactive-resume/schema/src/resume/data",
+			"@cvforge/schema/src/resume/data",
 			"../../packages/schema/src/resume/data",
 			"packages/schema/resume/data",
 		];
@@ -39,7 +39,7 @@ it("blocks private workspace paths in imports, re-exports, and dynamic imports",
 		}
 		writeFileSync(
 			join(directory, "public.ts"),
-			'export { resumeDataSchema } from "@reactive-resume/schema/resume/data";',
+			'export { resumeDataSchema } from "@cvforge/schema/resume/data";',
 		);
 		const { status, diagnostics } = lint(directory);
 		const restricted = diagnostics.filter((diagnostic) => diagnostic.code === "eslint(no-restricted-imports)");
@@ -54,10 +54,10 @@ it("blocks private workspace paths in imports, re-exports, and dynamic imports",
 it("allows only type imports from the server API in mobile code", () => {
 	const directory = mkdtempSync(join(root, "apps/mobile/lint-fixture-"));
 	try {
-		writeFileSync(join(directory, "runtime.ts"), 'export { default as router } from "@reactive-resume/api/routers";');
+		writeFileSync(join(directory, "runtime.ts"), 'export { default as router } from "@cvforge/api/routers";');
 		writeFileSync(
 			join(directory, "types.ts"),
-			'export type { default as Router } from "@reactive-resume/api/routers";',
+			'export type { default as Router } from "@cvforge/api/routers";',
 		);
 		const { status, diagnostics } = lint(directory);
 		expect(status).toBe(1);

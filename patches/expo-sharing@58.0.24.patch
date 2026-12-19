@@ -57,7 +57,7 @@ index 0000000..356066a
 +
 +struct PendingPostingStore {
 +  let defaults: UserDefaults
-+  private let contextKey = "reactive-resume.share-context"
++  private let contextKey = "cvforge.share-context"
 +
 +  func context(now: Date = Date()) -> PostingShareContext? {
 +    defaults.synchronize()
@@ -113,7 +113,7 @@ index 30db9ef..efd2768 100644
          MainTargetUrlScheme: urlScheme,
          CFBundleDevelopmentRegion: '$(DEVELOPMENT_LANGUAGE)',
 -        CFBundleDisplayName: '$(PRODUCT_NAME)',
-+        CFBundleDisplayName: 'Reactive Resume',
++        CFBundleDisplayName: 'CVForge',
          CFBundleExecutable: '$(EXECUTABLE_NAME)',
          CFBundleIdentifier: '$(PRODUCT_BUNDLE_IDENTIFIER)',
          CFBundleInfoDictionaryVersion: '6.0',
@@ -163,7 +163,7 @@ index 7cd0d02..d6b95d8 100644
      MainTargetUrlScheme: urlScheme,
      CFBundleDevelopmentRegion: '$(DEVELOPMENT_LANGUAGE)',
 -    CFBundleDisplayName: '$(PRODUCT_NAME)',
-+    CFBundleDisplayName: 'Reactive Resume',
++    CFBundleDisplayName: 'CVForge',
      CFBundleExecutable: '$(EXECUTABLE_NAME)',
      CFBundleIdentifier: '$(PRODUCT_BUNDLE_IDENTIFIER)',
      CFBundleInfoDictionaryVersion: '6.0',
@@ -304,7 +304,7 @@ index b17d584..73501f8 100644
 -      for provider in attachments {
 -        if let payload = await parseProvider(provider) {
 -          results.append(payload)
-+// Complete normally; the user explicitly reopens Reactive Resume to review. Never open the containing app here.
++// Complete normally; the user explicitly reopens CVForge to review. Never open the containing app here.
 +class ShareIntoViewController: UIViewController {
 +  private var store: PendingPostingStore?
 +  private var selected: PostingShareContext?
@@ -327,8 +327,8 @@ index b17d584..73501f8 100644
 +    message.font = .preferredFont(forTextStyle: .body)
 +    message.adjustsFontForContentSizeCategory = true
 +    message.text = selected.map {
-+      "Keep one posting URL or selected text for \($0.server). Then reopen Reactive Resume yourself to review and save. Nothing is saved to your tracker or sent to AI here. Pending text expires after 15 minutes."
-+    } ?? "Open Reactive Resume and sign in to your installation first. Then share the posting again."
++      "Keep one posting URL or selected text for \($0.server). Then reopen CVForge yourself to review and save. Nothing is saved to your tracker or sent to AI here. Pending text expires after 15 minutes."
++    } ?? "Open CVForge and sign in to your installation first. Then share the posting again."
 +    keep.setTitle("Keep for review, then reopen app", for: .normal)
 +    keep.titleLabel?.numberOfLines = 0
 +    keep.titleLabel?.font = .preferredFont(forTextStyle: .headline)
@@ -460,7 +460,7 @@ index b17d584..73501f8 100644
 +        extensionContext?.completeRequest(returningItems: nil)
 +      } else {
 +        processing = false
-+        message.text = "Couldn't keep this share. Share one posting URL or selected text, with no files, and check that Reactive Resume is still signed in to the same installation. You can paste the posting in Applications instead."
++        message.text = "Couldn't keep this share. Share one posting URL or selected text, with no files, and check that CVForge is still signed in to the same installation. You can paste the posting in Applications instead."
        }
      }
    }

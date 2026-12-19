@@ -1,9 +1,9 @@
-import type { SemanticNode } from "@reactive-resume/resume/stylesheet";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { SemanticNode } from "@cvforge/resume/stylesheet";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import { describe, expect, it } from "vite-plus/test";
 import { createElement } from "react";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { ResumeDocument } from "../document";
 import { pdf } from "../forme/testing";
 import { resolveResumeRuntime } from "./resolve";

@@ -38,7 +38,7 @@ vi.mock("@/libs/orpc/client", () => ({
 	},
 }));
 vi.mock("./letter-shell", () => ({ LetterShell: () => null }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
 
 // Parity with the resume builder: leaving a letter whose edits haven't saved must not drop them.
 it("stays on a letter until its edits save, and never leaves an unkept draft behind", async () => {

@@ -1,4 +1,4 @@
-import { analyzePdfResume, type RawExtraction } from "@reactive-resume/resume/ats-pdf";
+import { analyzePdfResume, type RawExtraction } from "@cvforge/resume/ats-pdf";
 import { now } from "./clock";
 import { storyboardTexts } from "./fixtures";
 /** Synthetic extraction for the undrawn result state; uses real checks over storyboard resume words. */

@@ -1,5 +1,5 @@
 import z from "zod";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 import { publicProcedure } from "../../context";
 import { isCareerSchedulingEnabled } from "../career/runner";
 import { isCustomDomainsEnabled } from "../custom-domain/service";
@@ -29,7 +29,7 @@ export const flagsRouter = {
 			operationId: "getFeatureFlags",
 			summary: "Get feature flags",
 			description:
-				"Returns the current feature flags for this Reactive Resume instance. Feature flags control instance-wide settings such as whether new user signups or email-based authentication are disabled. No authentication required.",
+				"Returns the current feature flags for this CVForge instance. Feature flags control instance-wide settings such as whether new user signups or email-based authentication are disabled. No authentication required.",
 			successDescription: "The current feature flags for this instance.",
 		})
 		.input(z.object({}).optional())

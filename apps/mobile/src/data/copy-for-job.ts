@@ -1,6 +1,6 @@
 import type { RouterInput } from "@/api/client";
 import { t } from "@lingui/core/macro";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { dataClient } from "./client";
 import { fakeBackend, isFake } from "./fixtures";
 import { writeQueue } from "./queue";

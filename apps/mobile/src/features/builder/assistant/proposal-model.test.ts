@@ -1,5 +1,5 @@
 jest.mock("uuid", () => ({ validate: () => false, v5: () => "test-id", v7: () => "test-id" }));
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { storyboardProposals, applyResumeProposals } from "./proposal-model";
 
 test("a proposal cannot overwrite a passage changed after review", () => {

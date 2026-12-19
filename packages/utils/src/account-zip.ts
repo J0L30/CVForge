@@ -100,7 +100,7 @@ export function buildAccountZip(data: AccountExportData): Uint8Array {
 	for (const letter of data.coverLetters) {
 		addJson(`letters/${fileName(letter.name, letter.id)}`, {
 			...letter,
-			format: "reactive-resume-cover-letter",
+			format: "cvforge-cover-letter",
 			version: 1,
 		});
 	}

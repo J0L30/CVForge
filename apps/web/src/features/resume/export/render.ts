@@ -1,6 +1,6 @@
-import type { PageMap } from "@reactive-resume/pdf/page-map";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { createResumePdfBlob } from "@reactive-resume/pdf/browser";
+import type { PageMap } from "@cvforge/pdf/page-map";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { createResumePdfBlob } from "@cvforge/pdf/browser";
 
 export type RenderInput = {
 	previewOnly?: boolean | undefined;

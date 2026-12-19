@@ -1,5 +1,5 @@
 # Android half of pick-folder.yaml: Documents (the storage root itself is refused), then allow access.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - extendedWaitUntil:
     visible: Documents

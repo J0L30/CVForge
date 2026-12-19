@@ -1,11 +1,11 @@
 # B17 · Swiping an edit toward the end accepts it; "Accept the others" accepts the edits without unverified claims
 # and leaves "New detail: check it's true" open; an out-of-date edit says so with Suggest again; a failing save of
 # your wording keeps the text and says "Couldn't save your wording. Your text is still here; try again."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B17-Proposals?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B17-Proposals?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -39,13 +39,13 @@ appId: me.rxresu.storyboard
     visible: 2 of 3 open
     timeout: 5000
 # Out of date.
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant/proposals?preset=stale
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant/proposals?preset=stale
 - extendedWaitUntil:
     visible: "Out of date: the text has changed since."
     timeout: 10000
 - assertVisible: Suggest again
 # Saving your wording fails.
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant/proposals?preset=save-fail
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant/proposals?preset=save-fail
 - extendedWaitUntil:
     visible: Edit
     timeout: 10000
@@ -61,7 +61,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Your wording
 
 # Three open edits: two can go together.
-- openLink: me.rxresu.storyboard://builder/resume-product/assistant/proposals?preset=three
+- openLink: app.cvforge.storyboard://builder/resume-product/assistant/proposals?preset=three
 - extendedWaitUntil:
     visible: Accept the others
     timeout: 10000

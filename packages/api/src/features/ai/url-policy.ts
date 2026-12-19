@@ -1,8 +1,8 @@
-import type { AIProvider } from "@reactive-resume/ai/types";
-import { isAIProviderBaseURL } from "@reactive-resume/ai/defaults";
-import { AI_PROVIDER_DEFAULT_BASE_URLS } from "@reactive-resume/ai/types";
-import { env } from "@reactive-resume/env/server";
-import { fetchPublic, isPrivateOrLoopbackHost, parseUrl } from "@reactive-resume/utils/url-security.node";
+import type { AIProvider } from "@cvforge/ai/types";
+import { isAIProviderBaseURL } from "@cvforge/ai/defaults";
+import { AI_PROVIDER_DEFAULT_BASE_URLS } from "@cvforge/ai/types";
+import { env } from "@cvforge/env/server";
+import { fetchPublic, isPrivateOrLoopbackHost, parseUrl } from "@cvforge/utils/url-security.node";
 
 type ResolveAiBaseUrlInput = {
 	provider: AIProvider;

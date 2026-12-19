@@ -1,8 +1,8 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { GenerateTask, SavedItemData } from "@reactive-resume/schema/career";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { GenerateTask, SavedItemData } from "@cvforge/schema/career";
 import { ORPCError } from "@orpc/client";
 import z from "zod";
-import { careerWorkspaceSchema, savedItemDataSchema } from "@reactive-resume/schema/career";
+import { careerWorkspaceSchema, savedItemDataSchema } from "@cvforge/schema/career";
 import { aiProvidersService } from "../ai-providers/service";
 import { generateJson } from "../ai/application-generation";
 import { aiDeadline } from "../ai/generate-json";

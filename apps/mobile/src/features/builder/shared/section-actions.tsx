@@ -1,5 +1,5 @@
 import type { MenuAction } from "./anchored-menu";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 // Section options shared by B1 (long-press a section) and B2 (···): Move up, Move down, Hide or Show, Rename.
 import { t } from "@lingui/core/macro";
 import { useState } from "react";

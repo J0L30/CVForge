@@ -2,9 +2,9 @@ import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 
 const mocks = vi.hoisted(() => ({ evalScript: vi.fn(), redis: null as { eval: ReturnType<typeof vi.fn> } | null }));
 
-vi.mock("@reactive-resume/db/redis", () => ({
+vi.mock("@cvforge/db/redis", () => ({
 	getRedis: () => mocks.redis,
-	redisKey: (...parts: string[]) => ["reactive-resume", "preview-123", ...parts].join(":"),
+	redisKey: (...parts: string[]) => ["cvforge", "preview-123", ...parts].join(":"),
 }));
 
 beforeEach(() => {
@@ -22,7 +22,7 @@ describe("createRateLimiter", () => {
 		expect(mocks.evalScript).toHaveBeenCalledWith(
 			expect.any(String),
 			1,
-			"reactive-resume:preview-123:rate-limit:pdf:user-1",
+			"cvforge:preview-123:rate-limit:pdf:user-1",
 			expect.any(String),
 			"60000",
 			"5",

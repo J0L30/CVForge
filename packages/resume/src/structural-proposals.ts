@@ -1,9 +1,9 @@
-import type { CustomSectionType, ResumeData } from "@reactive-resume/schema/resume/data";
+import type { CustomSectionType, ResumeData } from "@cvforge/schema/resume/data";
 import z from "zod";
-import { customSectionItemDefinitionByType, sectionTypeSchema } from "@reactive-resume/schema/resume/data";
-import { readLegacyDates } from "@reactive-resume/schema/resume/dates";
-import { sectionDefaults } from "@reactive-resume/schema/resume/default";
-import { generateId } from "@reactive-resume/utils/string";
+import { customSectionItemDefinitionByType, sectionTypeSchema } from "@cvforge/schema/resume/data";
+import { readLegacyDates } from "@cvforge/schema/resume/dates";
+import { sectionDefaults } from "@cvforge/schema/resume/default";
+import { generateId } from "@cvforge/utils/string";
 import { applyResumePatches } from "./patch";
 
 export const resumeFieldTargetSchema = z.strictObject({

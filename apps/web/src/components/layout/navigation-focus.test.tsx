@@ -11,9 +11,9 @@ import {
 	Outlet,
 	RouterProvider,
 } from "@tanstack/react-router";
-import { AlertDialog, AlertDialogContent, AlertDialogTitle } from "@reactive-resume/ui/components/alert-dialog";
-import { Dialog, DialogContent, DialogTitle } from "@reactive-resume/ui/components/dialog";
-import { Toaster } from "@reactive-resume/ui/components/toast";
+import { AlertDialog, AlertDialogContent, AlertDialogTitle } from "@cvforge/ui/components/alert-dialog";
+import { Dialog, DialogContent, DialogTitle } from "@cvforge/ui/components/dialog";
+import { Toaster } from "@cvforge/ui/components/toast";
 import { NavigationFocus } from "./navigation-focus";
 import { getPageTitle } from "@/libs/seo";
 
@@ -102,7 +102,7 @@ it.each([undefined, "low", "high"] as const)(
 		}
 		await act(() => router.navigate({ to: "/two" }));
 		await waitFor(() => expect(screen.getByRole("heading", { name: "Two" })).toHaveFocus());
-		expect(document.title).toBe("Two | Reactive Resume");
+		expect(document.title).toBe("Two | CVForge");
 		const field = screen.getByRole("textbox", { name: "Search" });
 		field.focus();
 		await act(() => router.navigate({ to: "/two", search: { q: "retained" } }));

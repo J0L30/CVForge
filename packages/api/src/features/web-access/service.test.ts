@@ -23,7 +23,7 @@ const fixtures = vi.hoisted(() => ({
 vi.mock("../../redis", () => ({
 	createRateLimiter: () => ({ limit: fixtures.limit }),
 }));
-vi.mock("@reactive-resume/env/server", () => ({ env: fixtures.env }));
+vi.mock("@cvforge/env/server", () => ({ env: fixtures.env }));
 vi.mock("node:dns/promises", () => ({ lookup: vi.fn() }));
 vi.mock("node:dns", () => ({ lookup: vi.fn() }));
 vi.mock("node:https", async (original) => ({
@@ -164,7 +164,7 @@ const server = createServer(async (request, result) => {
 /** Today's search body for "designer", which a search with no regions must send byte for byte. */
 const plainSearchBody = (provider: WebAccessProvider) =>
 	provider === "firecrawl"
-		? { query: "designer", sources: ["web"], limit: 5, timeout: 14_000, integration: "_reactive-resume" }
+		? { query: "designer", sources: ["web"], limit: 5, timeout: 14_000, integration: "_cvforge" }
 		: provider === "tavily"
 			? {
 					query: "designer",
@@ -291,7 +291,7 @@ describe.each(PROVIDERS)("%s adapter at shared boundary", (provider) => {
 		expect(result.retrievedAt).toMatch(/^\d{4}-\d{2}-\d{2}T/);
 		if (provider === "firecrawl") {
 			expect(result.providerFetchedAt).toBe("2026-09-29T12:00:00Z");
-			expect(requests[0]?.body).toMatchObject({ integration: "_reactive-resume" });
+			expect(requests[0]?.body).toMatchObject({ integration: "_cvforge" });
 		} else if (provider === "exa") {
 			expect(result.providerFetchedAt).toBe("2026-09-29T12:00:00Z");
 			expect(requests[0]?.body).toMatchObject({

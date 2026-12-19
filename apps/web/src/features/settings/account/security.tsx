@@ -1,13 +1,13 @@
-import type { AuthProvider } from "@reactive-resume/auth/types";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { AuthProvider } from "@cvforge/auth/types";
+import type { IconName } from "@cvforge/ui/components/icon";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouteContext } from "@tanstack/react-router";
 import { useState } from "react";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { toast } from "@reactive-resume/ui/components/toast";
+import { Icon } from "@cvforge/ui/components/icon";
+import { toast } from "@cvforge/ui/components/toast";
 import { SettingsRow, SettingsSection, subRowClassName, subRowsClassName, TextAction } from "../section";
 import { getProviderName, useAuthAccounts, useAuthProviderActions, useEnabledProviders } from "./auth-hooks";
 import { BackupCodesRow } from "./backup-codes";

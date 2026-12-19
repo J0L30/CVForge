@@ -1,9 +1,9 @@
 # B19 · Translate into… makes a language copy, opens it and sends the translation request to its assistant at once.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B1-Overview?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B1-Overview?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

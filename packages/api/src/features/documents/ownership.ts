@@ -1,8 +1,8 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import { createHash } from "node:crypto";
 import { ORPCError } from "@orpc/client";
 import { and, eq } from "drizzle-orm";
-import * as schema from "@reactive-resume/db/schema";
+import * as schema from "@cvforge/db/schema";
 import { isLive } from "./live";
 
 /**

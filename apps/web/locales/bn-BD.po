@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · এখনো আবেদন করা হয়নি"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {GitHub-এ Reactive Resume-কে স্টার দিন, #টি স্টার} other {GitHub-এ Reactive Resume-কে স্টার দিন, #টি স্টার}}"
+msgid "{stars, plural, one {Star CVForge on GitHub, # star} other {Star CVForge on GitHub, # stars}}"
+msgstr "{stars, plural, one {GitHub-এ CVForge-কে স্টার দিন, #টি স্টার} other {GitHub-এ CVForge-কে স্টার দিন, #টি স্টার}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "A গ্রহণ করে এবং R ফোকাস করা সম্পাদনা প্রত্যাখ্যান করে। ↑ এবং ↓ সম্পাদনাগুলির মধ্যে সরান৷"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "এই চিঠির একটি ব্যাকআপ. একটি চিঠি হিসাবে Reactive Resume এ আবার আমদানি করে।"
+msgid "A backup of this letter. Imports back into CVForge as a letter."
+msgstr "এই চিঠির একটি ব্যাকআপ. একটি চিঠি হিসাবে CVForge এ আবার আমদানি করে।"
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "একটি আরামদায়ক দৈর্ঘ্য, এবং এটি এক পৃষ্ঠায় ফিট করে।"
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "একটি সম্পূর্ণ ব্যাকআপ। Reactive Resume-এ আবার ইমপোর্ট করা যায়।"
+msgid "A complete backup. Imports back into CVForge."
+msgstr "একটি সম্পূর্ণ ব্যাকআপ। CVForge-এ আবার ইমপোর্ট করা যায়।"
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "বলতে প্রায় ৯০ সেকেন্ড লাগে"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "Reactive Resume সম্পর্কে"
+msgid "About CVForge"
+msgstr "CVForge সম্পর্কে"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "অনুমোদন করে প্যাকেট তৈরি ক�
 msgid "Approve change"
 msgstr "পরিবর্তন অনুমোদন করুন"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "আপনার {appName} ইমেইল ঠিকানার পরিবর্তন অনুমোদন করুন"
@@ -5503,17 +5503,17 @@ msgstr "পাসওয়ার্ড নিশ্চিত করুন"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "সময়, লিংক এবং কার সাথে দেখা হবে তা নিশ্চিত করুন। পাঠানো জীবনবৃত্তান্ত ও চিঠিতে একবার চোখ বুলিয়ে নিন।"
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "আপনার {appName} ইমেইলের পরিবর্তন শেষ করতে এই ঠিকানা নিশ্চিত করুন। লিঙ্কটি ১ ঘণ্টা কাজ করবে।"
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "নিশ্চিত করুন এটি আপনার {appName}-এর ইমেইল ঠিকানা। লিঙ্কটি ১ ঘণ্টা কাজ করবে।"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "আপনার নতুন {appName} ইমেইল ঠিকানা নিশ্চিত করুন"
@@ -6326,8 +6326,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "এই সম্পাদনাগুলির প্রস্তাব করা যায়নি: {0}৷"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Reactive Resume-এ পৌঁছানো যায়নি। ইন্টারনেট কানেকশন পরীক্ষা করে আবার চেষ্টা করুন।"
+msgid "Couldn't reach CVForge. Check your internet connection, then try again."
+msgstr "CVForge-এ পৌঁছানো যায়নি। ইন্টারনেট কানেকশন পরীক্ষা করে আবার চেষ্টা করুন।"
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8124,8 +8124,8 @@ msgid "Edit interview…"
 msgstr "সাক্ষাৎকার সম্পাদনা করুন..."
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "Reactive Resume-এ এটি সম্পাদনা করুন"
+msgid "Edit it in CVForge"
+msgstr "CVForge-এ এটি সম্পাদনা করুন"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8617,8 +8617,8 @@ msgid "Exactly the minimum"
 msgstr "ঠিক সর্বনিম্ন পরিমাণ"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "রেজিউমে নিয়ে মতামত বিনিময় করুন, প্রশ্ন করুন এবং কমিউনিটির সঙ্গে Reactive Resume গড়ে তুলতে সাহায্য করুন।"
+msgid "Exchange resume feedback, ask questions, and help shape CVForge with the community."
+msgstr "রেজিউমে নিয়ে মতামত বিনিময় করুন, প্রশ্ন করুন এবং কমিউনিটির সঙ্গে CVForge গড়ে তুলতে সাহায্য করুন।"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9218,8 +9218,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "যেসব পোর্টাল ও রিক্রুটার Word চায় তাদের জন্য। সহজ লেআউট।"
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "নিরাপত্তার জন্য, শুধু Reactive Resume-এর পাঠানো ইমেইলের লিঙ্কগুলো ব্যবহার করুন।"
+msgid "For security, only use links from emails sent by CVForge."
+msgstr "নিরাপত্তার জন্য, শুধু CVForge-এর পাঠানো ইমেইলের লিঙ্কগুলো ব্যবহার করুন।"
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9296,12 +9296,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "“{0}”-এর জন্য পাওয়া গেছে · চাকরির বিজ্ঞপ্তি যাচাই করা হয়েছে {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "পাওয়া বিজ্ঞপ্তির লিঙ্কগুলো Reactive Resume এবং যেসব সাইট পড়া হচ্ছে সেগুলো পড়ে।"
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "পাওয়া বিজ্ঞপ্তির লিঙ্কগুলো CVForge এবং যেসব সাইট পড়া হচ্ছে সেগুলো পড়ে।"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "পাওয়া বিজ্ঞপ্তির লিঙ্কগুলো Reactive Resume এবং প্রয়োজনে {reader} ও যেসব সাইট পড়া হচ্ছে সেগুলো পড়ে। পাঠক চার্জ নিতে পারে।"
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "পাওয়া বিজ্ঞপ্তির লিঙ্কগুলো CVForge এবং প্রয়োজনে {reader} ও যেসব সাইট পড়া হচ্ছে সেগুলো পড়ে। পাঠক চার্জ নিতে পারে।"
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9580,8 +9580,8 @@ msgstr "ড্যাশবোর্ডে যান"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resume-তে যান"
+msgid "Go to CVForge"
+msgstr "CVForge-তে যান"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9596,8 +9596,8 @@ msgstr "আপনি পাবলিশ করলে {0} ঠিকানায�
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "সেখানে শুভকামনা। Reactive Resume বিনামূল্যে থাকে কারণ লোকেরা চিপ ইন করে।"
+msgid "Good luck out there. CVForge stays free because people chip in."
+msgstr "সেখানে শুভকামনা। CVForge বিনামূল্যে থাকে কারণ লোকেরা চিপ ইন করে।"
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10443,8 +10443,8 @@ msgid "Is equity part of the offer?"
 msgstr "ইকুইটি কি অফারের অংশ?"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume কি সত্যিই বিনামূল্যে?"
+msgid "Is CVForge really free?"
+msgstr "CVForge কি সত্যিই বিনামূল্যে?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11419,12 +11419,12 @@ msgid "Link a fact to practice this story"
 msgstr "এই গল্প অনুশীলন করতে একটি তথ্য যুক্ত করুন"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "একটি Reactive Resume লিংক করুন (প্রস্তাবিত)"
+msgid "Link a CVForge (recommended)"
+msgstr "একটি CVForge লিংক করুন (প্রস্তাবিত)"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "প্রতিটি শর্তের বিপরীতে ফিট যাচাই ও মানিয়ে নেওয়ার জন্য একটি Reactive Resume লিঙ্ক করুন।"
+msgid "Link a CVForge to use a fit check against each requirement and tailoring."
+msgstr "প্রতিটি শর্তের বিপরীতে ফিট যাচাই ও মানিয়ে নেওয়ার জন্য একটি CVForge লিঙ্ক করুন।"
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11816,12 +11816,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "{1}টির মধ্যে {0}টি সর্বজনীন করা হয়েছে। চিঠির কোনো সর্বজনীন লিঙ্ক নেই, এবং লক করা নথি যেমন আছে তেমনই রাখা হয়েছে।"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "Reactive Resume দিয়ে তৈরি"
+msgid "Made with CVForge"
+msgstr "CVForge দিয়ে তৈরি"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "Reactive Resume দিয়ে তৈরি, বিনামূল্যে এবং ওপেন সোর্স"
+msgid "Made with CVForge, free and open source"
+msgstr "CVForge দিয়ে তৈরি, বিনামূল্যে এবং ওপেন সোর্স"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13298,7 +13298,7 @@ msgstr "কোনো কর্ম-অভিজ্ঞতা সেকশন প�
 msgid "No. {number} · {name}"
 msgstr "নম্বর {number} · {name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something CVForge doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14758,8 +14758,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "PDF, JSON ও LinkedIn ফাইল এটি ছাড়াই এই ডিভাইসে ইমপোর্ট হয়।"
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown এবং JSON। JSON রপ্তানি যেকোন Reactive Resume-এ আবার আমদানি করে, যার মধ্যে আপনি নিজে হোস্ট করেন, তাই আপনার ডেটা কখনই লক করা হয় না।"
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any CVForge, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word (DOCX), Markdown এবং JSON। JSON রপ্তানি যেকোন CVForge-এ আবার আমদানি করে, যার মধ্যে আপনি নিজে হোস্ট করেন, তাই আপনার ডেটা কখনই লক করা হয় না।"
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15695,16 +15695,16 @@ msgstr "Re: সিনিয়র প্রোডাক্ট ডিজাইন
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "CVForge {__APP_VERSION__} · MIT"
+msgstr "CVForge {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume MIT লাইসেন্সের অধীনে ওপেন সোর্স। Amruth Pillai এবং অবদানকারীদের একটি কমিউনিটি এটি চালু রাখেন, আর দানের অর্থে হোস্টিং ও উন্নয়নের খরচ চলে। কোনো পেইড টিয়ার নেই।"
+msgid "CVForge is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "CVForge MIT লাইসেন্সের অধীনে ওপেন সোর্স। Amruth Pillai এবং অবদানকারীদের একটি কমিউনিটি এটি চালু রাখেন, আর দানের অর্থে হোস্টিং ও উন্নয়নের খরচ চলে। কোনো পেইড টিয়ার নেই।"
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume স্বেচ্ছাসেবকদের দ্বারা অনূদিত।"
+msgid "CVForge is translated by volunteers."
+msgstr "CVForge স্বেচ্ছাসেবকদের দ্বারা অনূদিত।"
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16633,7 +16633,7 @@ msgstr "পাসওয়ার্ড রিসেট করুন"
 msgid "Reset width"
 msgstr "প্রস্থ রিসেট করুন"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "আপনার {appName} পাসওয়ার্ড রিসেট করুন"
@@ -18482,8 +18482,8 @@ msgid "Show"
 msgstr "দেখান"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "“Reactive Resume দিয়ে তৈরি” দেখান"
+msgid "Show “Made with CVForge”"
+msgstr "“CVForge দিয়ে তৈরি” দেখান"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18973,7 +18973,7 @@ msgstr "কিছু টেক্সট ঘোরানো আছে।"
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "কিছু আপলোড করা ফাইল বাদ দেওয়া হয়েছে। আর্কাইভের upload-manifest.json দেখুন।"
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: CVForge; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "কেউ আপনার {appName} ইমেইল {previousEmail} থেকে {newEmail}-এ পরিবর্তন করতে চেয়েছে।"
@@ -19167,8 +19167,8 @@ msgid "Standard section headings"
 msgstr "স্ট্যান্ডার্ড অধ্যায় শিরোনাম"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub-তে Reactive Resume তারকা"
+msgid "Star CVForge on GitHub"
+msgstr "GitHub-তে CVForge তারকা"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20829,8 +20829,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "এই ফাইলটি পঠনযোগ্য ছবি নয়। একটি PNG, JPEG, WebP বা GIF ছবি বেছে নিন।"
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "এই ধরনের ফাইল আমদানি করা যাবে না। একটি PDF, Word, Reactive Resume বা JSON Resume ফাইল, অথবা একটি LinkedIn রপ্তানি (.zip) ব্যবহার করুন৷"
+msgid "This file type can't be imported. Use a PDF, Word, CVForge or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "এই ধরনের ফাইল আমদানি করা যাবে না। একটি PDF, Word, CVForge বা JSON Resume ফাইল, অথবা একটি LinkedIn রপ্তানি (.zip) ব্যবহার করুন৷"
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20861,8 +20861,8 @@ msgid "This is not a common resume page size."
 msgstr "এটি জীবনবৃত্তান্তের জন্য একটি সাধারণ পৃষ্ঠার আকার নয়।"
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "এই JSON ফাইলটি Reactive Resume বা JSON Resume ফাইল নয়।"
+msgid "This JSON isn't a CVForge or JSON Resume file."
+msgstr "এই JSON ফাইলটি CVForge বা JSON Resume ফাইল নয়।"
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21360,8 +21360,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "যে চাকরিতে আবেদন করছেন তার খোঁজ রাখুন এবং আপনার পাঠানো জীবনবৃত্তান্তটি লিঙ্ক করুন।"
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "Reactive Resume দিয়ে ট্র্যাক করা"
+msgid "Tracked using CVForge"
+msgstr "CVForge দিয়ে ট্র্যাক করা"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21628,8 +21628,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "দুটি অফার, প্রতিটি নিজস্ব মুদ্রা ও বেতনের সময়কালে।"
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "Reactive Resume দিয়ে তৈরি দুটি জীবনবৃত্তান্ত"
+msgid "Two resumes made with CVForge"
+msgstr "CVForge দিয়ে তৈরি দুটি জীবনবৃত্তান্ত"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22339,7 +22339,7 @@ msgstr "সেখানে এটি যাচাই করুন, তারপ�
 msgid "Verify your email"
 msgstr "আপনার ইমেইল যাচাই করুন"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "{appName}-এর জন্য আপনার ইমেইল যাচাই করুন"
@@ -22524,7 +22524,7 @@ msgstr "AI ছাড়া শুরু করার উপায়"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "আপনার {appName} পাসওয়ার্ড রিসেটের একটি অনুরোধ পেয়েছি।"
@@ -23384,12 +23384,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "হ্যাঁ। আপনার ট্র্যাক করা প্রতিটি চাকরি নিজস্ব একটি ওয়ার্কস্পেস পায়: চাকরির বিজ্ঞপ্তির সাথে আপনার উপযুক্ততা যাচাই করুন, একবার লেখা গল্প থেকে উত্তরের খসড়া করুন, ইন্টারভিউয়ের আগে একটি সংক্ষিপ্ত পরিকল্পনা নিন, মতামতসহ জোরে অনুশীলন করুন এবং পরে ফিরে দেখুন। অফার এলে পাশাপাশি তুলনা করুন। কোচিং আপনার নিজের এআই কী ব্যবহার করে; তুলনার জন্য কোনো কী লাগে না।"
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "হ্যাঁ। একটি PDF, একটি LinkedIn ডেটা রপ্তানি, একটি JSON Resume ফাইল বা একটি Reactive Resume রপ্তানি আমদানি করুন, তারপর এটি যেখানে ছেড়ে গেছে সেখান থেকে শুরু করুন৷ একটি AI প্রদানকারী সেট আপ করার সাথে, Word নথিগুলিও কাজ করে৷"
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a CVForge export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "হ্যাঁ। একটি PDF, একটি LinkedIn ডেটা রপ্তানি, একটি JSON Resume ফাইল বা একটি CVForge রপ্তানি আমদানি করুন, তারপর এটি যেখানে ছেড়ে গেছে সেখান থেকে শুরু করুন৷ একটি AI প্রদানকারী সেট আপ করার সাথে, Word নথিগুলিও কাজ করে৷"
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "হ্যাঁ। Reactive Resume হল MIT License এর অধীনে ওপেন সোর্স এবং একটি Docker ইমেজ হিসাবে পাঠানো হয়, তাই এটি আপনার নিজস্ব ডাটাবেস এবং স্টোরেজ সহ আপনার নিজস্ব সার্ভারে চলে৷"
+msgid "Yes. CVForge is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "হ্যাঁ। CVForge হল MIT License এর অধীনে ওপেন সোর্স এবং একটি Docker ইমেজ হিসাবে পাঠানো হয়, তাই এটি আপনার নিজস্ব ডাটাবেস এবং স্টোরেজ সহ আপনার নিজস্ব সার্ভারে চলে৷"
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

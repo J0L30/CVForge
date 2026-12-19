@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vite-plus/test";
-import { needsLegacyStyleConversion } from "@reactive-resume/pdf/semantic-legacy";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { needsLegacyStyleConversion } from "@cvforge/pdf/semantic-legacy";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { migrateLetterStylesheet, migrateResumeStylesheet } from "./legacy-styles";
 
 const legacy = () => {

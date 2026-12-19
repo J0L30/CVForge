@@ -1,10 +1,10 @@
 # B6 · Typography offers font pairings, a text size stepper (10–11 recommended) and density, each change applied at
 # once with Undo in a toast; Page offers paper, margins and language with its note, and the rows show the new values.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B6-Design?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B6-Design?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

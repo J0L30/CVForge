@@ -1,20 +1,20 @@
 import { beforeEach, expect, it, vi } from "vite-plus/test";
 import { call } from "@orpc/server";
 import { unzipSync, strFromU8 } from "fflate";
-import { copyCoverLetterStyle, createCoverLetterResumeData } from "@reactive-resume/resume/cover-letter";
-import { coverLetterSchema } from "@reactive-resume/schema/cover-letter/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { copyCoverLetterStyle, createCoverLetterResumeData } from "@cvforge/resume/cover-letter";
+import { coverLetterSchema } from "@cvforge/schema/cover-letter/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 
 const getResume = vi.hoisted(() => vi.fn());
 const getLetter = vi.hoisted(() => vi.fn());
 vi.mock("../resume/service", () => ({ resumeService: { getById: getResume } }));
 vi.mock("../cover-letters/service", () => ({ coverLetterService: { getById: getLetter } }));
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: { api: { getSession: vi.fn().mockResolvedValue({ user: { id: "owner" } }) } },
 	verifyOAuthToken: vi.fn(),
 }));
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	db: { select: () => ({ from: () => ({ where: () => ({ limit: async () => [{ id: "owner", banned: false }] }) }) }) },
 }));
 const { documentExports, documentRenders } = await import("./exports");
@@ -173,8 +173,8 @@ it.each(["docx", "odt"] as const)("retains header omission for legacy embedded-o
 	const data = createCoverLetterResumeData(letterFixture());
 	const blob =
 		format === "docx"
-			? await (await import("@reactive-resume/docx")).buildDocx(data)
-			: await (await import("@reactive-resume/odt")).buildOdt(data);
+			? await (await import("@cvforge/docx")).buildDocx(data)
+			: await (await import("@cvforge/odt")).buildOdt(data);
 	const text = await documentText(blob, format);
 	expect(text).toBe("I build analytical engines.");
 });

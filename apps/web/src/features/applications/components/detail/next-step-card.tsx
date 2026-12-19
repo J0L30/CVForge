@@ -1,12 +1,12 @@
 import type { Application } from "../../types";
-import type { InterviewTimelineEntry } from "@reactive-resume/schema/applications/data";
+import type { InterviewTimelineEntry } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useMutation } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { useId, useState } from "react";
-import { followUpInstant, isDateOnlyFollowUp } from "@reactive-resume/schema/applications/follow-up";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
+import { followUpInstant, isDateOnlyFollowUp } from "@cvforge/schema/applications/follow-up";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogContent,
@@ -14,20 +14,20 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
+} from "@cvforge/ui/components/dialog";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
-import { fromZonedDateTime } from "@reactive-resume/utils/timezone";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
+import { fromZonedDateTime } from "@cvforge/utils/timezone";
 import { buildIcs } from "../../ics";
 import { dayKey } from "../../interviews";
 import { describeNextStep, getNextStep } from "../../next-step";

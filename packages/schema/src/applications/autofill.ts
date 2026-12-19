@@ -1,4 +1,4 @@
-import type { FormFillPlan } from "@reactive-resume/utils/form-fill";
+import type { FormFillPlan } from "@cvforge/utils/form-fill";
 import z from "zod";
 
 export const packetContactSchema = z.strictObject({
@@ -65,7 +65,7 @@ export const packetReviewSchema = z.strictObject({
 		.max(2),
 });
 export const applicationPacketSchema = z.strictObject({
-	format: z.literal("reactive-resume-application-packet"),
+	format: z.literal("cvforge-application-packet"),
 	version: z.literal(1),
 	approvedAt: z.iso.datetime(),
 	review: packetReviewSchema,

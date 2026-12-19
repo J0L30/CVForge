@@ -1,6 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { parseCookies } from "better-auth/cookies";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 
 const RESUME_ACCESS_COOKIE_PREFIX = "resume_access";
 const RESUME_ACCESS_TTL_SECONDS = 60 * 10; // 10 minutes
@@ -12,7 +12,7 @@ const getResumeAccessCookieName = (resumeId: string) => `${RESUME_ACCESS_COOKIE_
  * stand in for, another use of the secret.
  */
 const sign = (purpose: "resume-access" | "web-page-preview", parts: unknown[]) =>
-	createHmac("sha256", createHmac("sha256", env.AUTH_SECRET).update(`reactive-resume:${purpose}:v1`).digest())
+	createHmac("sha256", createHmac("sha256", env.AUTH_SECRET).update(`cvforge:${purpose}:v1`).digest())
 		.update(JSON.stringify(parts))
 		.digest("hex");
 

@@ -1,15 +1,15 @@
 # Issue tracker
 
-Planned work lives in **Linear**, team **Reactive Resume** (key `RX`): tickets are `RX-<n>`, the spec is the issue
+Planned work lives in **Linear**, team **CVForge** (key `RX`): tickets are `RX-<n>`, the spec is the issue
 description plus its comments and attachments. Public bug reports and feature requests arrive as **GitHub issues** on
-`reactive-resume/reactive-resume`; use `gh issue view <n> --comments` for those.
+`cvforge/cvforge`; use `gh issue view <n> --comments` for those.
 
 ## Read and write Linear tickets
 
 - **Claude Code** with the Linear connector: `get_issue` (description), `list_comments` (discussion; `get_issue`
   omits it), `get_attachment`, `extract_images` for embedded screenshots, `save_comment`, `save_issue`.
 - **Shell or Codex**: the Composio CLI. Several Linear accounts are connected, so always pass `--account`; the alias
-  and workspace IDs are in the maintainer's private notes at `~/Projects/reactive-resume-private/ops/linear.md`.
+  and workspace IDs are in the maintainer's private notes at `~/Projects/cvforge-private/ops/linear.md`.
 
 ```sh
 composio execute LINEAR_RUN_QUERY_OR_MUTATION --account <alias> -d '{

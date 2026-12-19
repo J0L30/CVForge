@@ -13,7 +13,7 @@ jest.mock("@tanstack/react-query", () => ({
 	useQueryClient: () => ({ invalidateQueries: (...args: unknown[]) => mockInvalidate(...args) }),
 }));
 jest.mock("@/auth/session", () => ({ getAccountScope: () => mockScope }));
-jest.mock("@reactive-resume/utils/string", () => ({ generateId: () => "id" }));
+jest.mock("@cvforge/utils/string", () => ({ generateId: () => "id" }));
 import { usePlatformActions, useDocumentActions } from "./actions";
 beforeEach(() => {
 	mockScope = "account";

@@ -1,9 +1,9 @@
 # B8: drag a section down two slots by its handle → "medium selection selection rigid".
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B8-Layout?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B8-Layout?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -12,7 +12,7 @@ appId: me.rxresu.storyboard
     visible: Fit to one page
     timeout: 15000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 # Summary's handle (24, 322) to two rows (64 dp each) lower.
 - runFlow:

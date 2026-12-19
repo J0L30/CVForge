@@ -1,12 +1,12 @@
-# dsh-plugin-reactive-resume Implementation Plan
+# dsh-plugin-cvforge Implementation Plan
 
-> **Historical record.** This plan was written and executed while the plugin lived in its own repository. It has since moved into the Reactive Resume monorepo at `packages/dsh-plugin`, where tests are colocated in `src/*.test.ts`, the build emits `dist/`, and the generated tool-name snapshot and its scheduled drift job were replaced by a local check against `@reactive-resume/mcp/tool-names`. Paths below are not current.
+> **Historical record.** This plan was written and executed while the plugin lived in its own repository. It has since moved into the CVForge monorepo at `packages/dsh-plugin`, where tests are colocated in `src/*.test.ts`, the build emits `dist/`, and the generated tool-name snapshot and its scheduled drift job were replaced by a local check against `@cvforge/mcp/tool-names`. Paths below are not current.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** Ship an npm-distributed DeepSeek Harness plugin that connects a Harness session to a Reactive Resume account through the existing `/mcp` endpoint, curates the tool surface, and teaches the model Reactive Resume's JSON Patch semantics.
+**Goal:** Ship an npm-distributed DeepSeek Harness plugin that connects a Harness session to a CVForge account through the existing `/mcp` endpoint, curates the tool surface, and teaches the model CVForge's JSON Patch semantics.
 
-**Architecture:** A namespace Cordis plugin exporting `name`, `inject`, `Config`, and `apply(ctx, config)`. `apply` mounts `@deepseek-ai/dsh-mcp-client` over Streamable HTTP with an `x-api-key` header, optionally narrows the bridged tools with `ctx.tools.restrict`, and registers one system-prompt section via `ctx.systemPrompt.section`. The plugin holds no Reactive Resume code — it speaks HTTP to a server that already exists.
+**Architecture:** A namespace Cordis plugin exporting `name`, `inject`, `Config`, and `apply(ctx, config)`. `apply` mounts `@deepseek-ai/dsh-mcp-client` over Streamable HTTP with an `x-api-key` header, optionally narrows the bridged tools with `ctx.tools.restrict`, and registers one system-prompt section via `ctx.systemPrompt.section`. The plugin holds no CVForge code — it speaks HTTP to a server that already exists.
 
 **Tech Stack:** TypeScript, pnpm, `tsdown` (build), Vitest (test), Biome (lint/format), `@deepseek-ai/cordis` + `@deepseek-ai/dsh-mcp-client` + `@deepseek-ai/dsh-tools` + `@deepseek-ai/dsh-system-prompt` + `@deepseek-ai/schemastery` (peer deps).
 
@@ -20,7 +20,7 @@
 - Public tool names bridged by `dsh-mcp-client` are `mcp__<serverName>__<rawName>`. Default `serverName` is `resume`.
 - `serverName` must match `[A-Za-z0-9_-]{1,32}`.
 - System prompt section `order` must be in the 100–199 tool-guidance band. This plan uses `150`.
-- Default Reactive Resume origin is `https://rxresu.me` with no trailing slash.
+- Default CVForge origin is `https://rxresu.me` with no trailing slash.
 - Auth header is exactly `x-api-key` (lowercase).
 - Never commit an API key. Tests use the literal string `test-key`.
 
@@ -32,7 +32,7 @@ This task produces a written finding, not shipped code. It gates the `tools` con
 
 `ToolRegistry.restrict` documents itself as filtering only what a scope **inherits** from ancestors: _"Per-scope filter over the tools a scope INHERITS — the global layer and every ancestor layer on its chain. Restrictions intersect, and do not affect the scope's own registrations."_ But `ctx.plugin(mcpClient, …)` mounts the bridge in a **child** scope of the plugin's context. If a parent-scope restriction cannot reach a child scope's registrations, the `tools` key must not ship in 0.1.0 — removing a public config key later is a breaking change.
 
-The question is purely about Cordis scope semantics. It does not need a live MCP server, a Reactive Resume instance, or an API key: a stub plugin that registers one tool in a child scope reproduces the exact topology. Verify it that way.
+The question is purely about Cordis scope semantics. It does not need a live MCP server, a CVForge instance, or an API key: a stub plugin that registers one tool in a child scope reproduces the exact topology. Verify it that way.
 
 **Files:**
 
@@ -148,10 +148,10 @@ rm -rf /tmp/dsh-spike
 
 ```json
 {
-  "name": "dsh-plugin-reactive-resume",
+  "name": "dsh-plugin-cvforge",
   "version": "0.1.0",
-  "description": "DeepSeek Harness plugin for Reactive Resume: bridges your resumes and job applications into a Harness session over MCP.",
-  "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "reactive-resume", "resume"],
+  "description": "DeepSeek Harness plugin for CVForge: bridges your resumes and job applications into a Harness session over MCP.",
+  "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "cvforge", "resume"],
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -275,7 +275,7 @@ import { expect, it } from "vitest";
 import { name } from "../src/index.ts";
 
 it("exports the cordis plugin name", () => {
-  expect(name).toBe("reactive-resume");
+  expect(name).toBe("cvforge");
 });
 ```
 
@@ -294,12 +294,12 @@ Expected: FAIL — `Failed to resolve import "../src/index.ts"`.
 
 ```ts
 /**
- * DeepSeek Harness plugin for Reactive Resume.
- * @module dsh-plugin-reactive-resume
+ * DeepSeek Harness plugin for CVForge.
+ * @module dsh-plugin-cvforge
  */
 
 /** Cordis plugin name used by loader diagnostics. */
-export const name = "reactive-resume";
+export const name = "cvforge";
 ```
 
 - [ ] **Step 6: Run tests, typecheck, and build**
@@ -398,14 +398,14 @@ Expected: FAIL — cannot resolve `../src/config.ts`.
 ```ts
 import z from "@deepseek-ai/schemastery";
 
-/** Which group of Reactive Resume tools to expose to the model. */
+/** Which group of CVForge tools to expose to the model. */
 export type ToolProfile = "resume" | "applications" | "all";
 
 /** Resolved plugin configuration. Every field is populated after parsing. */
 export interface Config {
   /** API key minted at `<url>/dashboard/settings/api-keys`. */
   apiKey: string;
-  /** Reactive Resume origin, no trailing slash. */
+  /** CVForge origin, no trailing slash. */
   url: string;
   /** Tool namespace: tools reach the model as `mcp__<serverName>__<rawName>`. */
   serverName: string;
@@ -420,7 +420,7 @@ export const Config: z<Config> = z.object({
   url: z
     .string()
     .default("https://rxresu.me")
-    .description("Reactive Resume origin. Set this for a self-hosted instance."),
+    .description("CVForge origin. Set this for a self-hosted instance."),
   serverName: z
     .string()
     .default("resume")
@@ -428,7 +428,7 @@ export const Config: z<Config> = z.object({
   tools: z
     .union(["resume", "applications", "all"] as const)
     .default("all")
-    .description("Which Reactive Resume tool group the model sees."),
+    .description("Which CVForge tool group the model sees."),
   toolCallTimeoutMs: z.natural().default(60_000).description("Per-tool-call timeout in milliseconds."),
 });
 ```
@@ -547,8 +547,8 @@ Modify `src/index.ts` to read in full:
 
 ```ts
 /**
- * DeepSeek Harness plugin for Reactive Resume.
- * @module dsh-plugin-reactive-resume
+ * DeepSeek Harness plugin for CVForge.
+ * @module dsh-plugin-cvforge
  */
 
 import type { Config } from "./config.ts";
@@ -561,7 +561,7 @@ import * as mcpClient from "@deepseek-ai/dsh-mcp-client";
 export { Config, type ToolProfile } from "./config.ts";
 
 /** Cordis plugin name used by loader diagnostics. */
-export const name = "reactive-resume";
+export const name = "cvforge";
 
 /** Services required by this plugin. */
 export const inject = ["tools", "systemPrompt"];
@@ -570,7 +570,7 @@ export const inject = ["tools", "systemPrompt"];
 const SERVER_NAME_PATTERN = /^[A-Za-z0-9_-]{1,32}$/;
 
 /**
- * Connect a Reactive Resume account to the session.
+ * Connect a CVForge account to the session.
  * @param ctx - plugin context carrying the tool registry and prompt assembly.
  * @param config - resolved plugin configuration.
  */
@@ -604,7 +604,7 @@ Expected: all tests PASS.
 
 ```bash
 git add -A
-git commit -m "feat: mount the Reactive Resume MCP bridge over streamable http"
+git commit -m "feat: mount the CVForge MCP bridge over streamable http"
 ```
 
 ---
@@ -622,7 +622,7 @@ git commit -m "feat: mount the Reactive Resume MCP bridge over streamable http"
 - Consumes: `apply` from Task 4.
 - Produces: `export const PATCH_GUIDE: string`.
 
-This is the plugin's substance — the reason it exists rather than a raw `dsh-mcp-client` row. Its content mirrors the error hints Reactive Resume already emits from `packages/mcp/src/tools.ts` (`errorHint`), which exist because models get exactly these things wrong.
+This is the plugin's substance — the reason it exists rather than a raw `dsh-mcp-client` row. Its content mirrors the error hints CVForge already emits from `packages/mcp/src/tools.ts` (`errorHint`), which exist because models get exactly these things wrong.
 
 - [ ] **Step 1: Write the failing test**
 
@@ -649,7 +649,7 @@ it("registers one prompt section in the tool-guidance order band", async () => {
 
   expect(ctx.systemPrompt.section).toHaveBeenCalledTimes(1);
   const section = ctx.systemPrompt.section.mock.calls[0]?.[0];
-  expect(section.name).toBe("reactive-resume");
+  expect(section.name).toBe("cvforge");
   expect(section.order).toBeGreaterThanOrEqual(100);
   expect(section.order).toBeLessThanOrEqual(199);
   expect(section.text).toBe(PATCH_GUIDE);
@@ -688,7 +688,7 @@ Expected: FAIL — cannot resolve `../src/prompt.ts`.
 
 ```ts
 /**
- * Build the Reactive Resume system-prompt section for one tool namespace.
+ * Build the CVForge system-prompt section for one tool namespace.
  * @param serverName - the MCP namespace bridged tools are published under.
  * @returns prompt text naming tools exactly as the model will see them.
  */
@@ -696,7 +696,7 @@ export function buildPatchGuide(serverName: string): string {
   const t = (raw: string) => `\`mcp__${serverName}__${raw}\``;
 
   return [
-    "## Reactive Resume",
+    "## CVForge",
     "",
     "These tools operate on the user's real, live resumes and job applications. Changes are immediate and visible in their account.",
     "",
@@ -741,7 +741,7 @@ and append to the end of `apply`, after the `ctx.plugin(...)` call:
 
 ```ts
 ctx.systemPrompt.section({
-  name: "reactive-resume",
+  name: "cvforge",
   order: 150,
   text: buildPatchGuide(config.serverName),
 });
@@ -759,7 +759,7 @@ Expected: all tests PASS.
 
 ```bash
 git add -A
-git commit -m "feat: teach the model Reactive Resume patch semantics"
+git commit -m "feat: teach the model CVForge patch semantics"
 ```
 
 ---
@@ -782,7 +782,7 @@ git commit -m "feat: teach the model Reactive Resume patch semantics"
 
 **This task was rescoped after Task 1.** As originally written it built `groupOf()` and `deniedToolNames()` to support a `tools` config key. Task 1's spike found `ctx.tools.restrict()` throws from a plugin context, that key was cut, and those two functions now have no consumer in this package — they would ship as dead code for a feature that may never live here at all. They are dropped.
 
-What survives, and why it is not dead: `buildPatchGuide` (Task 5) names five specific tools — `list_resumes`, `read_resume`, `apply_resume_patch`, `update_resume`, `unlock_resume`. If Reactive Resume renames or removes one, the prompt section starts instructing the model to call a tool that does not exist, silently. The generated name list plus the two tests below are what catch that. The guide is this release's entire product, so guarding its accuracy is the point.
+What survives, and why it is not dead: `buildPatchGuide` (Task 5) names five specific tools — `list_resumes`, `read_resume`, `apply_resume_patch`, `update_resume`, `unlock_resume`. If CVForge renames or removes one, the prompt section starts instructing the model to call a tool that does not exist, silently. The generated name list plus the two tests below are what catch that. The guide is this release's entire product, so guarding its accuracy is the point.
 
 - [ ] **Step 1: Write the generator**
 
@@ -790,7 +790,7 @@ What survives, and why it is not dead: `buildPatchGuide` (Task 5) names five spe
 
 ```ts
 /**
- * Regenerate `src/tool-names.generated.ts` from a live Reactive Resume server card.
+ * Regenerate `src/tool-names.generated.ts` from a live CVForge server card.
  * Usage: node --experimental-strip-types scripts/generate-tool-names.ts [origin]
  */
 import { writeFileSync } from "node:fs";
@@ -809,7 +809,7 @@ const body = [
   "// Generated by scripts/generate-tool-names.ts. Do not edit by hand.",
   `// Source: ${origin}/.well-known/mcp/server-card.json`,
   "",
-  "/** Raw (un-namespaced) tool names published by Reactive Resume. */",
+  "/** Raw (un-namespaced) tool names published by CVForge. */",
   "export const TOOL_NAMES = [",
   ...names.map((name) => `\t'${name}',`),
   "] as const satisfies readonly string[]",
@@ -826,7 +826,7 @@ console.log(`Wrote ${names.length} tool names from ${origin}`);
 pnpm generate:tool-names
 ```
 
-Expected: `Wrote 33 tool names from https://rxresu.me` and a new `src/tool-names.generated.ts`. A different count is fine — Reactive Resume may have shipped tools since this plan was written. Use the real number when reporting.
+Expected: `Wrote 33 tool names from https://rxresu.me` and a new `src/tool-names.generated.ts`. A different count is fine — CVForge may have shipped tools since this plan was written. Use the real number when reporting.
 
 - [ ] **Step 3: Write the failing guide-coverage test**
 
@@ -852,7 +852,7 @@ it("references at least one tool", () => {
   expect(toolsReferencedByGuide().length).toBeGreaterThan(0);
 });
 
-it("only references tools Reactive Resume actually publishes", () => {
+it("only references tools CVForge actually publishes", () => {
   const published: readonly string[] = TOOL_NAMES;
 
   for (const referenced of toolsReferencedByGuide()) {
@@ -886,7 +886,7 @@ Task 3 exported `ToolProfile` solely so this task could consume it. With `groupO
 In `src/config.ts`, delete:
 
 ```ts
-/** Which group of Reactive Resume tools to expose to the model. */
+/** Which group of CVForge tools to expose to the model. */
 export type ToolProfile = "resume" | "applications" | "all";
 ```
 
@@ -991,7 +991,7 @@ git commit -m "feat: guard the prompt guide against tool-name drift"
 **Interfaces:**
 
 - Consumes: everything from Tasks 2–6.
-- Produces: a published `dsh-plugin-reactive-resume@0.1.0` on npm.
+- Produces: a published `dsh-plugin-cvforge@0.1.0` on npm.
 
 - [ ] **Step 1: Add the CI workflow**
 
@@ -1027,14 +1027,14 @@ jobs:
 `README.md`:
 
 ````markdown
-# dsh-plugin-reactive-resume
+# dsh-plugin-cvforge
 
-Connect [Reactive Resume](https://rxresu.me) to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Read, create, and edit your resumes and job applications from a Harness session.
+Connect [CVForge](https://rxresu.me) to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). Read, create, and edit your resumes and job applications from a Harness session.
 
 ## Install
 
 ```bash
-pnpm add dsh-plugin-reactive-resume
+pnpm add dsh-plugin-cvforge
 ```
 
 ## Configure
@@ -1043,8 +1043,8 @@ Mint an API key at `https://rxresu.me/dashboard/settings/api-keys`, then add a r
 
 ```yaml
 - insert:
-    - id: reactive-resume
-      name: dsh-plugin-reactive-resume
+    - id: cvforge
+      name: dsh-plugin-cvforge
       config:
         apiKey: !!js process.env.RXRESUME_API_KEY
 ```
@@ -1058,7 +1058,7 @@ Mint an API key at `https://rxresu.me/dashboard/settings/api-keys`, then add a r
 | `serverName`        | `resume`            | Tool namespace. Tools reach the model as `mcp__<serverName>__<rawName>`. |
 | `toolCallTimeoutMs` | `60000`             | Per-tool-call timeout.                                                   |
 
-All 33 of Reactive Resume's tools are exposed. Narrowing that set is not currently possible from a plugin: Harness's `ctx.tools.restrict()` requires an agent-scoped context, which a plugin context is not.
+All 33 of CVForge's tools are exposed. Narrowing that set is not currently possible from a plugin: Harness's `ctx.tools.restrict()` requires an agent-scoped context, which a plugin context is not.
 
 ### Self-hosted
 
@@ -1070,7 +1070,7 @@ config:
 
 ## What it does
 
-Bridges Reactive Resume's MCP server into `ctx.tools`, and contributes a system-prompt section covering the things models get wrong about resume editing: reading before patching, RFC 6902 path construction against the published schema, UUID-keyed section entries, and locked resumes.
+Bridges CVForge's MCP server into `ctx.tools`, and contributes a system-prompt section covering the things models get wrong about resume editing: reading before patching, RFC 6902 path construction against the published schema, UUID-keyed section entries, and locked resumes.
 
 You could wire the bridge yourself with a raw `@deepseek-ai/dsh-mcp-client` row. What you cannot do that way is contribute the prompt section — that is what this package adds.
 

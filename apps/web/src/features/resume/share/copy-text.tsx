@@ -1,10 +1,10 @@
 import { t } from "@lingui/core/macro";
 import { useEffect, useRef, useState } from "react";
 import { useCopyToClipboard } from "usehooks-ts";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
-import { cn } from "@reactive-resume/utils/style";
+import { Icon } from "@cvforge/ui/components/icon";
+import { toast } from "@cvforge/ui/components/toast";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
+import { cn } from "@cvforge/utils/style";
 
 const COPIED_MS = 1600;
 

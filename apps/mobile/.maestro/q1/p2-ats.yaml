@@ -1,15 +1,15 @@
 # P2 · ATS checker, signed out: Choose a PDF opens the document picker; a readable PDF gets a score and plays
 # success; a password-protected PDF and one over 25 MB each say so.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/P2-ATS?theme=light
+- openLink: app.cvforge.storyboard://storyboard/P2-ATS?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn:
     id: ats-choose

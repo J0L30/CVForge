@@ -58,7 +58,7 @@ const packageNameOf = (id: string) =>
 
 // Matches subpath imports too, such as `react-reconciler/constants.js`.
 const shouldBundle = (id: string) =>
-	id.startsWith("@reactive-resume/") || bundledInteropPackages.has(packageNameOf(id));
+	id.startsWith("@cvforge/") || bundledInteropPackages.has(packageNameOf(id));
 
 const shouldExternalizeThirdParty = (id: string) => {
 	if (shouldBundle(id)) return false;
@@ -113,7 +113,7 @@ export default defineConfig({
 		tasks: {
 			bundle: {
 				command: "vp pack",
-				dependsOn: ["@reactive-resume/tooling#pdf:translations"],
+				dependsOn: ["@cvforge/tooling#pdf:translations"],
 				cache: {
 					input: [
 						{ auto: true },

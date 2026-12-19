@@ -1,5 +1,5 @@
 {
-	"name": "@reactive-resume/resume",
+	"name": "@cvforge/resume",
 	"version": "0.0.0",
 	"type": "module",
 	"private": true,
@@ -35,15 +35,15 @@
 	},
 	"dependencies": {
 		"@bramus/specificity": "^2.4.6",
-		"@reactive-resume/schema": "workspace:*",
-		"@reactive-resume/utils": "workspace:*",
+		"@cvforge/schema": "workspace:*",
+		"@cvforge/utils": "workspace:*",
 		"css-tree": "^3.2.1",
 		"fast-json-patch": "^3.1.4",
 		"wink-porter2-stemmer": "2.0.1",
 		"zod": "catalog:"
 	},
 	"devDependencies": {
-		"@reactive-resume/config": "workspace:*",
+		"@cvforge/config": "workspace:*",
 		"fast-check": "^5.0.1",
 		"tsrs": "catalog:",
 		"typescript": "catalog:",

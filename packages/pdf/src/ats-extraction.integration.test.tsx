@@ -1,6 +1,6 @@
-import type { PdfDocumentLike } from "@reactive-resume/resume/ats-pdf";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { PdfDocumentLike } from "@cvforge/resume/ats-pdf";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vite-plus/test";
@@ -12,8 +12,8 @@ import {
 	buildResumeSemantics,
 	harvestPdfDocument,
 	PDF_OPS,
-} from "@reactive-resume/resume/ats-pdf";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+} from "@cvforge/resume/ats-pdf";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { ResumeDocument } from "./document";
 import { renderToBuffer } from "./forme/testing";
 

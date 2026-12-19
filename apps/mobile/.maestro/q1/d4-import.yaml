@@ -1,15 +1,15 @@
 # D4 · Import: a PDF read on this device shows what was found with the resume language first in the footer and
 # Create resume opens B1; a file that isn't a resume, one with no sections and one without contact details each say so.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
-- openLink: me.rxresu.storyboard://import
+- openLink: app.cvforge.storyboard://import
 - tapOn:
     id: import-choose
 - waitForAnimationToEnd

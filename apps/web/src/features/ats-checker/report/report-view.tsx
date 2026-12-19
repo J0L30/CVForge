@@ -1,11 +1,11 @@
-import type { PdfAtsReport, PdfCategory, PdfCategoryScore } from "@reactive-resume/resume/ats-pdf";
+import type { PdfAtsReport, PdfCategory, PdfCategoryScore } from "@cvforge/resume/ats-pdf";
 import { i18n } from "@lingui/core";
 import { Trans } from "@lingui/react/macro";
 import { useMemo } from "react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@reactive-resume/ui/components/accordion";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { cn } from "@reactive-resume/utils/style";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@cvforge/ui/components/accordion";
+import { Badge } from "@cvforge/ui/components/badge";
+import { Icon } from "@cvforge/ui/components/icon";
+import { cn } from "@cvforge/utils/style";
 import { getPdfCategoryDescription, getPdfCategoryLabel } from "../messages";
 import { FindingRow } from "./finding-row";
 import { JdCoverage } from "./jd-coverage";

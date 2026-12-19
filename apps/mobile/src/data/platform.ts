@@ -1,9 +1,9 @@
 import type { ResourceInput } from "./resources";
 import { useQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
-import { publicResumeUrl } from "@reactive-resume/resume/sharing";
-import { computeOutcomes } from "@reactive-resume/schema/applications/outcomes";
-import { selectOfferPair } from "@reactive-resume/schema/career-offer";
+import { publicResumeUrl } from "@cvforge/resume/sharing";
+import { computeOutcomes } from "@cvforge/schema/applications/outcomes";
+import { selectOfferPair } from "@cvforge/schema/career-offer";
 import { usePlatformActions } from "./actions";
 import { moneyDifference } from "./offer-compare";
 import { useResource, useResume, useAccount, useDataBackend, useApplications } from "./provider";

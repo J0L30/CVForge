@@ -1,5 +1,5 @@
 import type { NewDocumentContext } from "@/features/documents/new-document-dialog";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { ReactElement, ReactNode } from "react";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
@@ -8,14 +8,14 @@ import { useHotkey } from "@tanstack/react-hotkeys";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useMatchRoute, useNavigate, useRouteContext, useRouterState } from "@tanstack/react-router";
 import { useCallback, useEffect, useRef } from "react";
-import { Avatar, AvatarFallback, AvatarImage } from "@reactive-resume/ui/components/avatar";
-import { BrandIcon } from "@reactive-resume/ui/components/brand-icon";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { ariaShortcut, formatShortcut, Kbd } from "@reactive-resume/ui/components/kbd";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { getInitials } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+import { Avatar, AvatarFallback, AvatarImage } from "@cvforge/ui/components/avatar";
+import { BrandIcon } from "@cvforge/ui/components/brand-icon";
+import { Icon } from "@cvforge/ui/components/icon";
+import { ariaShortcut, formatShortcut, Kbd } from "@cvforge/ui/components/kbd";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { getInitials } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { MobileTabIndicator } from "@/components/layout/mobile-tab-indicator";
 import { PhoneHeaderActions } from "@/components/layout/phone-header-actions";
 import { useDialogStore } from "@/dialogs/store";
@@ -278,7 +278,7 @@ function Sidebar() {
 		>
 			<Link to="/" className="mb-2 flex h-9 items-center gap-2.5 px-2 text-[15px] leading-5 font-semibold">
 				<BrandIcon variant="icon" alt="" className="size-6 shrink-0" />
-				Reactive Resume
+				CVForge
 			</Link>
 
 			<button
@@ -404,7 +404,7 @@ function Rail() {
 			aria-label={t`Main`}
 			className="sticky top-0 flex h-svh flex-col items-center gap-1 border-e border-line bg-bg pt-4 pb-3 [view-transition-name:app-nav]"
 		>
-			<Link to="/" aria-label="Reactive Resume" className="mb-2 grid size-9 place-items-center rounded-md">
+			<Link to="/" aria-label="CVForge" className="mb-2 grid size-9 place-items-center rounded-md">
 				<BrandIcon variant="icon" alt="" className="size-6" />
 			</Link>
 			<RailTip label={t`Search or jump to…`} icon="magnifying-glass">

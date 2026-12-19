@@ -4,7 +4,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
 import Animated from "react-native-reanimated";
-import { isValidSlug, publicResumeUrl } from "@reactive-resume/resume/sharing";
+import { isValidSlug, publicResumeUrl } from "@cvforge/resume/sharing";
 import { prepareExport, deliverExport } from "../download/export-file";
 import { Anchor, useAnchoredMenu, useAnchorRef } from "../shared/anchored-menu";
 import { BuilderActions, DocumentState, useBuilderDocument, useDocumentId, useRenderedPage } from "./document";
@@ -151,7 +151,7 @@ export function ShareScreen() {
 								<TextField
 									label={t`Address`}
 									value={asking}
-									prefix={`${STORYBOARD ? "rxresu.me" : server.replace(/^https?:\/\//, "")}/${username ?? ""}/`}
+									prefix={`${STORYBOARD ? "cvforge.app" : server.replace(/^https?:\/\//, "")}/${username ?? ""}/`}
 									mono
 									autoCapitalize="none"
 									autoCorrect={false}

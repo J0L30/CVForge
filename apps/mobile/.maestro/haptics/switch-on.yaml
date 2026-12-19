@@ -1,15 +1,15 @@
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B11-Share?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B11-Share?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - assertVisible: Public link
 - tapOn: Public link
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: Public link
 - assertVisible:

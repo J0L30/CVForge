@@ -1,10 +1,10 @@
 import { beforeAll, describe, expect, it } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { strFromU8, unzipSync } from "fflate";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { coverLetterDocumentSchema } from "@reactive-resume/schema/cover-letter/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { buildAccountZip } from "@reactive-resume/utils/account-zip";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { coverLetterDocumentSchema } from "@cvforge/schema/cover-letter/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { buildAccountZip } from "@cvforge/utils/account-zip";
 import { detectImportKind, detectJsonImportKind, parseResumeJson } from "@/features/resume/import/read-file";
 import { getLocaleMessages } from "@/libs/locale";
 
@@ -71,7 +71,7 @@ describe("buildAccountZip", () => {
 			career: emptyCareer,
 			aiContentReports: [],
 		} as never);
-		await expect(detectImportKind(new File([new Uint8Array(archive)], "reactive-resume.zip"))).rejects.toThrow(
+		await expect(detectImportKind(new File([new Uint8Array(archive)], "cvforge.zip"))).rejects.toThrow(
 			"Extract this account archive",
 		);
 	});
@@ -102,10 +102,10 @@ describe("buildAccountZip", () => {
 			} as never),
 		);
 		const resumeText = strFromU8(files["resumes/resume-r1.json"] as Uint8Array);
-		expect(detectJsonImportKind(JSON.parse(resumeText))).toBe("reactive-resume-json");
+		expect(detectJsonImportKind(JSON.parse(resumeText))).toBe("cvforge-json");
 		expect(resumeText).not.toContain("private-application@example.test");
 		expect(JSON.parse(strFromU8(files["application-profile.json"] as Uint8Array))).toEqual(profile);
-		expect(parseResumeJson(resumeText, "reactive-resume-json").basics).toEqual(defaultResumeData.basics);
+		expect(parseResumeJson(resumeText, "cvforge-json").basics).toEqual(defaultResumeData.basics);
 		const letter = JSON.parse(strFromU8(files["letters/letter-l1.json"] as Uint8Array));
 		expect(detectJsonImportKind(letter)).toBe("cover-letter-json");
 		expect(coverLetterDocumentSchema.parse(letter).content).toBe("<p>I am applying.</p>");

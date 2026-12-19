@@ -11,10 +11,10 @@ module FastlaneCore
     class << self
       attr_accessor :override
       def parse(path)
-        bundle = File.basename(path).start_with?("ReactiveResume") ? "me.rxresu" : "me.rxresu.expo-sharing-extension"
+        bundle = File.basename(path).start_with?("ReactiveResume") ? "app.cvforge" : "app.cvforge.expo-sharing-extension"
         data = {
           "UUID" => "fixture-#{bundle}", "TeamIdentifier" => ["654ASRW868"], "ExpirationDate" => DateTime.now + 1,
-          "Entitlements" => { "application-identifier" => "654ASRW868.#{bundle}", "com.apple.security.application-groups" => ["group.me.rxresu"] }
+          "Entitlements" => { "application-identifier" => "654ASRW868.#{bundle}", "com.apple.security.application-groups" => ["group.app.cvforge"] }
         }
         override&.call(bundle, data)
         data
@@ -56,11 +56,11 @@ Dir.mktmpdir do |directory|
   contract.build
   raise "Missing targets" unless contract.targets.map { |x| x[:targets].first } == ["ReactiveResume", "expo-sharing-extension"]
   raise "Automatic signing" unless contract.targets.all? { |x| !x[:use_automatic_signing] && x[:build_configurations] == ["Release"] }
-  expected = { "me.rxresu" => "fixture-me.rxresu", "me.rxresu.expo-sharing-extension" => "fixture-me.rxresu.expo-sharing-extension" }
+  expected = { "app.cvforge" => "fixture-app.cvforge", "app.cvforge.expo-sharing-extension" => "fixture-app.cvforge.expo-sharing-extension" }
   raise "Export mapping" unless contract.export[:export_options][:provisioningProfiles] == expected
   raise "Cleanup failed" unless contract.deleted_keychain && contract.installed.none? { |x| File.exist?(x) }
   failures = [
-    ["wrong app ID", ->(d) { d["Entitlements"]["application-identifier"] = "654ASRW868.me.rxresu" }],
+    ["wrong app ID", ->(d) { d["Entitlements"]["application-identifier"] = "654ASRW868.app.cvforge" }],
     ["missing app group", ->(d) { d["Entitlements"].delete("com.apple.security.application-groups") }],
     ["development profile", ->(d) { d["Entitlements"]["get-task-allow"] = true }],
     ["ad hoc profile", ->(d) { d["ProvisionedDevices"] = ["fixture"] }],

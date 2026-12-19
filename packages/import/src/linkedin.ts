@@ -1,8 +1,8 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { ResumeDates } from "@reactive-resume/schema/resume/dates";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { generateId } from "@reactive-resume/utils/string";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { ResumeDates } from "@cvforge/schema/resume/dates";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { generateId } from "@cvforge/utils/string";
 import { formatDate, toRangeDates, toSingleDates } from "./date";
 import { rethrowAsImportError } from "./error";
 import { toHtml } from "./html";

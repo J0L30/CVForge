@@ -9,20 +9,20 @@ import { QRCodeSVG } from "qrcode.react";
 import { Fragment, useEffect, useRef, useState } from "react";
 import { match } from "ts-pattern";
 import z from "zod";
-import { Button } from "@reactive-resume/ui/components/button";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	DialogContent,
 	DialogDescription,
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { FormControl, FormItem, FormLabel, FormMessage } from "@reactive-resume/ui/components/form";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { OTPField } from "@reactive-resume/ui/components/otp-field";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dialog";
+import { FormControl, FormItem, FormLabel, FormMessage } from "@cvforge/ui/components/form";
+import { Icon } from "@cvforge/ui/components/icon";
+import { OTPField } from "@cvforge/ui/components/otp-field";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
 import { useDialogStore } from "../store";
 import { PasswordInput } from "@/components/input/password-input";
 import { useFormBlocker } from "@/hooks/use-form-blocker";
@@ -70,7 +70,7 @@ export function EnableTwoFactorDialog(_: DialogProps<"auth.two-factor.enable">) 
 
 			const { data, error } = await authClient.twoFactor.enable({
 				password: value.password,
-				issuer: "Reactive Resume",
+				issuer: "CVForge",
 			});
 
 			if (error) {
@@ -187,7 +187,7 @@ export function EnableTwoFactorDialog(_: DialogProps<"auth.two-factor.enable">) 
 
 	const handleDownloadBackupCodes = () => {
 		if (!backupCodes) return;
-		downloadWithAnchor(new Blob([backupCodes.join("\n")], { type: "text/plain" }), "reactive-resume_backup-codes.txt");
+		downloadWithAnchor(new Blob([backupCodes.join("\n")], { type: "text/plain" }), "cvforge_backup-codes.txt");
 	};
 
 	return (

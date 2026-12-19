@@ -1,9 +1,9 @@
 # L1 · Undo in the status line reverts the last edit to the letter; Redo restores it.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/L1-Letter?theme=light
+- openLink: app.cvforge.storyboard://storyboard/L1-Letter?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

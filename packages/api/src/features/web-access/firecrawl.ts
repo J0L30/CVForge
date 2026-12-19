@@ -9,7 +9,7 @@ function request(path: string, body: Record<string, unknown>, { connection, sign
 	return postJson(
 		`${base}/v2/${path}`,
 		connection.apiKey ? { authorization: `Bearer ${connection.apiKey}` } : {},
-		{ ...body, integration: "_reactive-resume" },
+		{ ...body, integration: "_cvforge" },
 		signal,
 	);
 }

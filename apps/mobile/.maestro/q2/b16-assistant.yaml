@@ -1,11 +1,11 @@
 # B16 · A question card's answer becomes the next message; tapping a context chip removes it and the dashed chip
 # brings it back; "Review 3 edits" opens the proposals (B17); the first chat to a connection asks first (S7), then
 # the answer is sent.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B16-Assistant?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B16-Assistant?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

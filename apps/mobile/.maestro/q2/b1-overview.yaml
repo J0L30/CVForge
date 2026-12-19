@@ -1,11 +1,11 @@
 # B1 · The page opens the preview (B18); a section opens its screen (B2), Basics opens B5; long-press a section offers
 # Move up, Move down, Hide from page and Rename, and Hide dims it with "Not on the page"; sparkle opens the assistant
 # (B16) and ··· the document menu (B19).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B1-Overview?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B1-Overview?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

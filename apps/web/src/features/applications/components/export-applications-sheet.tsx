@@ -3,7 +3,7 @@ import type { Application } from "../types";
 import { t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useId, useState } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogContent,
@@ -11,11 +11,11 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Label } from "@reactive-resume/ui/components/label";
-import { RadioGroup, RadioGroupItem } from "@reactive-resume/ui/components/radio-group";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Label } from "@cvforge/ui/components/label";
+import { RadioGroup, RadioGroupItem } from "@cvforge/ui/components/radio-group";
+import { downloadWithAnchor } from "@cvforge/utils/file";
 import { exportApplicationsCsv, selectApplicationsForExport } from "../csv";
 import { useApplicationLanes } from "../use-application-lanes";
 import { DateField } from "./date-field";

@@ -1,4 +1,4 @@
-import { stripHtml } from "@reactive-resume/utils/string";
+import { stripHtml } from "@cvforge/utils/string";
 
 /** How many opening lines a thumbnail shows; enough to tell letters apart, few enough to stay a page miniature. */
 const LETTER_PREVIEW_LINES = 3;

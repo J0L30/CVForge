@@ -1,4 +1,4 @@
-import { AI_PROVIDER_DEFAULT_BASE_URLS, type AIProvider } from "@reactive-resume/ai/types";
+import { AI_PROVIDER_DEFAULT_BASE_URLS, type AIProvider } from "@cvforge/ai/types";
 import { getAccountScope } from "@/auth/session";
 import Storage from "@/data/storage";
 

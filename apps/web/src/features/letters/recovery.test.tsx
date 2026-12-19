@@ -1,14 +1,14 @@
 // @vitest-environment happy-dom
-import type { CoverLetter } from "@reactive-resume/schema/cover-letter/data";
+import type { CoverLetter } from "@cvforge/schema/cover-letter/data";
 import type { ReactNode } from "react";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { I18nProvider } from "@lingui/react";
 import { ORPCError } from "@orpc/client";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { coverLetterDocumentSchema } from "@reactive-resume/schema/cover-letter/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { coverLetterDocumentSchema } from "@cvforge/schema/cover-letter/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const mocks = vi.hoisted(() => ({
 	update: vi.fn(),
@@ -30,8 +30,8 @@ vi.mock("@tanstack/react-query", () => ({
 	useQueryClient: () => ({ invalidateQueries: mocks.invalidate }),
 }));
 vi.mock("@tanstack/react-router", () => ({ useNavigate: () => vi.fn() }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
-vi.mock("@reactive-resume/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "wide" }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
+vi.mock("@cvforge/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "wide" }));
 vi.mock("@/features/letters/export", () => ({ createLetterFile: vi.fn(), letterFileName: vi.fn() }));
 vi.mock("@/features/resume/editor/store", () => ({ useEditorStore: () => vi.fn() }));
 vi.mock("@/features/resume/editor/chrome", () => ({
@@ -152,7 +152,7 @@ it("imports the whole unsaved letter before loading saved state, without copying
 	expect(Object.keys(recovery())).not.toHaveLength(0);
 	const document = mocks.import.mock.calls[0]?.[0].document;
 	expect(document).toEqual(
-		coverLetterDocumentSchema.parse({ ...mine, name: copy.name, format: "reactive-resume-cover-letter", version: 1 }),
+		coverLetterDocumentSchema.parse({ ...mine, name: copy.name, format: "cvforge-cover-letter", version: 1 }),
 	);
 	expect(document).not.toHaveProperty("proposalApplications");
 	expect(document).not.toHaveProperty("sourceResumeId");
@@ -230,14 +230,14 @@ it("blocks duplicate recovery actions while copying", async () => {
 it("preserves another tab's recovery and removes only the restored old draft after copying", async () => {
 	store().reset();
 	window.localStorage.clear();
-	const key = "reactive-resume:unsaved:letter:letter:older";
+	const key = "cvforge:unsaved:letter:letter:older";
 	window.localStorage.setItem(
 		key,
 		JSON.stringify({ letter, pending: { content: copy.content }, storedAt: Date.now() }),
 	);
 	store().load(remote);
 	expect(store().proposalSafety).toBeUndefined();
-	const otherKey = "reactive-resume:unsaved:letter:letter:other-tab";
+	const otherKey = "cvforge:unsaved:letter:letter:other-tab";
 	window.localStorage.setItem(otherKey, "independent recovery");
 	mocks.update.mockClear();
 	await store().reloadFromServer();

@@ -9,8 +9,8 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useRouter } from "@tanstack/react-router";
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import { useDebounceValue } from "usehooks-ts";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	DropdownMenu,
 	DropdownMenuCheckboxItem,
@@ -22,15 +22,15 @@ import {
 	DropdownMenuRadioItem,
 	DropdownMenuSeparator,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { EmptyState } from "@reactive-resume/ui/components/empty-state";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { SegmentedControl, SegmentedControlItem } from "@reactive-resume/ui/components/segmented-control";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { Tabs, TabsCount, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { EmptyState } from "@cvforge/ui/components/empty-state";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { SegmentedControl, SegmentedControlItem } from "@cvforge/ui/components/segmented-control";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { Tabs, TabsCount, TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { cn } from "@cvforge/utils/style";
 import { LinkApplicationDialog, TagsDialog, useBatchActions } from "./document-actions";
 import { DocumentCard, DocumentRow } from "./document-card";
 import { documentKey } from "./filter";

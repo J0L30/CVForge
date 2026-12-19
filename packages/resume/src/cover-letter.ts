@@ -1,7 +1,7 @@
-import type { CoverLetter, CoverLetterStyle } from "@reactive-resume/schema/cover-letter/data";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { escapeHtml } from "@reactive-resume/utils/string";
+import type { CoverLetter, CoverLetterStyle } from "@cvforge/schema/cover-letter/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { escapeHtml } from "@cvforge/utils/string";
 
 export function copyCoverLetterStyle(
 	data: ResumeData,

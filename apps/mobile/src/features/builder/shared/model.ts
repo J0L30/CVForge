@@ -7,13 +7,13 @@ import type {
 	CustomSectionType,
 	ResumeData,
 	SectionType,
-} from "@reactive-resume/schema/resume/data";
-import type { ResumeDates } from "@reactive-resume/schema/resume/dates";
+} from "@cvforge/schema/resume/data";
+import type { ResumeDates } from "@cvforge/schema/resume/dates";
 import type { WritableDraft } from "immer";
 import { t } from "@lingui/core/macro";
-import { sortSectionItemsByPeriod } from "@reactive-resume/resume/section-sort";
-import { readLegacyDates } from "@reactive-resume/schema/resume/dates";
-import { stripHtml } from "@reactive-resume/utils/string";
+import { sortSectionItemsByPeriod } from "@cvforge/resume/section-sort";
+import { readLegacyDates } from "@cvforge/schema/resume/dates";
+import { stripHtml } from "@cvforge/utils/string";
 
 type Data = ResumeData | WritableDraft<ResumeData>;
 export type Entry = CustomSectionItem;

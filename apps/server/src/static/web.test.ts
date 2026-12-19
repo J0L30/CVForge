@@ -21,7 +21,7 @@ vi.mock("@hono/node-server/serve-static", () => ({
 	serveStatic: mocks.serveStatic,
 }));
 
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: mocks.env,
 }));
 
@@ -41,7 +41,7 @@ it("builds font-src with the application and configured mirror origins", () => {
 });
 
 const searchLink =
-	'<https://context7.com/api/v2/ask?siteKey=ask_b3fd9335a63f1b21b1a814ac>; rel="search"; type="text/plain"; title="Search rxresu.me"';
+	'<https://context7.com/api/v2/ask?siteKey=ask_b3fd9335a63f1b21b1a814ac>; rel="search"; type="text/plain"; title="Search cvforge.app"';
 
 describe("web app fallback classification", () => {
 	beforeEach(() => {
@@ -74,10 +74,10 @@ describe("web app fallback classification", () => {
 			<!doctype html>
 			<html>
 				<head>
-					<title>Reactive Resume — A free and open-source resume builder</title>
+					<title>CVForge — A free and open-source resume builder</title>
 					<meta
 						name="description"
-						content="Reactive Resume is a free and open-source resume builder that makes it easy to create, update, and share your resume."
+						content="CVForge is a free and open-source resume builder that makes it easy to create, update, and share your resume."
 					>
 				</head>
 				<body><div id="app"></div></body>
@@ -91,9 +91,9 @@ describe("web app fallback classification", () => {
 		expect(html).toContain('<meta property="og:url" content="https://rxresu.me/">');
 		expect(html).toContain('<script type="application/ld+json">');
 		expect(html).toContain(
-			'<meta property="og:description" content="Reactive Resume is a free and open-source resume builder that makes it easy to create, update, and share your resume.">',
+			'<meta property="og:description" content="CVForge is a free and open-source resume builder that makes it easy to create, update, and share your resume.">',
 		);
-		expect(html).toContain('"contactType":"support","email":"amruth@rxresu.me"');
+		expect(html).toContain('"contactType":"support","email":"amruth@cvforge.app"');
 		expect(html).not.toContain("utm_source");
 
 		const dashboardResponse = await handleWebApp(new Request("https://example.com/dashboard"));
@@ -206,7 +206,7 @@ describe("web app fallback classification", () => {
 		"serves the %s page as an indexable shell rather than a 404",
 		async (path) => {
 			vi.mocked(fs.readFile).mockResolvedValue(
-				`<html><head><title>Reactive Resume — A free and open-source resume builder</title><meta name="description" content="Marketing copy."></head><body></body></html>`,
+				`<html><head><title>CVForge — A free and open-source resume builder</title><meta name="description" content="Marketing copy."></head><body></body></html>`,
 			);
 
 			const response = await handleWebApp(new Request(`https://example.com/${path}`));

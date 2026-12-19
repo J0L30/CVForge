@@ -1027,8 +1027,8 @@ msgstr "אישור"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "לאפשר ל־{0} להשתמש ב־Reactive Resume שלך?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "לאפשר ל־{0} להשתמש ב־CVForge שלך?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "יש להזין אחד מקודי הגיבוי שנשמרו."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "הזן את הכתובת שבה אתה פותח את Reactive Resume בדפדפן. האפליקציה בודקת שזהו שרת Reactive Resume שמאפשר כניסה לאפליקציה לפני שתמשיך."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "הזן את הכתובת שבה אתה פותח את CVForge בדפדפן. האפליקציה בודקת שזהו שרת CVForge שמאפשר כניסה לאפליקציה לפני שתמשיך."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "נמצאו {0} סעיפים"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "קישורי מודעות דרושים שנמצאו נקראים על ידי Reactive Resume והאתרים הנקראים."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "קישורי מודעות דרושים שנמצאו נקראים על ידי CVForge והאתרים הנקראים."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "קישורי מודעות דרושים שנמצאו נקראים על ידי Reactive Resume, ובמידת הצורך גם על ידי {reader} והאתרים הנקראים. הקורא עשוי לחייב."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "קישורי מודעות דרושים שנמצאו נקראים על ידי CVForge, ובמידת הצורך גם על ידי {reader} והאתרים הנקראים. הקורא עשוי לחייב."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "תן לכל תפקיד והשכלה טווח תאריכים."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "מעבר אל Reactive Resume"
+msgid "Go to CVForge"
+msgstr "מעבר אל CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "יובאו {imported} מועמדויות. ב־{0} שורות חסרו חברה או תפקיד."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "ניתן לייבוא חזרה ל־Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "ניתן לייבוא חזרה ל־CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "אין עדיין הצעות עריכה."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "אף שרת Reactive Resume לא ענה בכתובת זו. בדוק את האיות, או שאל את מנהל המערכת שלך אם השרת מאפשר כניסה לאפליקציה."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "אף שרת CVForge לא ענה בכתובת זו. בדוק את האיות, או שאל את מנהל המערכת שלך אם השרת מאפשר כניסה לאפליקציה."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "הקו השתנה מאז שביקשת, אז הוא לא הוחלף."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "המיקרופון כבוי עבור Reactive Resume. אפשר להקליד את התשובה או להפעיל אותו בהגדרות."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "המיקרופון כבוי עבור CVForge. אפשר להקליד את התשובה או להפעיל אותו בהגדרות."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

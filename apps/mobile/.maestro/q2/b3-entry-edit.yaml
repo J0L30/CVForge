@@ -2,11 +2,11 @@
 # with the keyboard up, and Redo restores it; End opens the month picker with Present, and an end before the start
 # says so under End; "See it on the page" opens the preview at this entry; Delete entry goes back to B2 with "Entry
 # deleted", and Undo brings it back.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

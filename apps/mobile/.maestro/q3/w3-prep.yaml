@@ -2,11 +2,11 @@
 # zone), the connection and that it may charge; turning it on is the approval, and a changed connection pauses it until
 # it is turned on again. No briefing yet: "Prepare for Orbital Health" with Generate briefing now. A passed interview
 # suggests Debrief.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/W3-Prep?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W3-Prep?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -30,7 +30,7 @@ appId: me.rxresu.storyboard
 - tapOn:
     id: briefing-refresh
 # The key changes: the refresh pauses until it's turned on again.
-- openLink: me.rxresu.storyboard://settings/ai/providers/work-openai
+- openLink: app.cvforge.storyboard://settings/ai/providers/work-openai
 - extendedWaitUntil:
     visible: API key
     timeout: 10000
@@ -39,14 +39,14 @@ appId: me.rxresu.storyboard
 - hideKeyboard
 - tapOn:
     id: provider-save
-- openLink: me.rxresu.storyboard://applications/lumen/prepare
+- openLink: app.cvforge.storyboard://applications/lumen/prepare
 - scrollUntilVisible:
     element: ".*Paused. your AI connection changed.*"
 - tapOn:
     id: briefing-refresh
 - assertVisible: ".*Berlin · Work OpenAI · may charge.*"
 # No briefing yet.
-- openLink: me.rxresu.storyboard://applications/orbital-health/prepare
+- openLink: app.cvforge.storyboard://applications/orbital-health/prepare
 - extendedWaitUntil:
     visible: Prepare for Orbital Health
     timeout: 10000
@@ -60,7 +60,7 @@ appId: me.rxresu.storyboard
     visible: Company brief
     timeout: 20000
 # A passed interview suggests Debrief.
-- openLink: me.rxresu.storyboard://storyboard/W3-Passed?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W3-Passed?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

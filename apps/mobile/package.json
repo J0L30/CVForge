@@ -26,12 +26,12 @@
 		"@orpc/client": "catalog:",
 		"@orpc/tanstack-query": "^1.17.4",
 		"@react-native-community/datetimepicker": "9.3.1",
-		"@reactive-resume/ai": "workspace:*",
-		"@reactive-resume/import": "workspace:*",
-		"@reactive-resume/pdf": "workspace:*",
-		"@reactive-resume/resume": "workspace:*",
-		"@reactive-resume/schema": "workspace:*",
-		"@reactive-resume/utils": "workspace:*",
+		"@cvforge/ai": "workspace:*",
+		"@cvforge/import": "workspace:*",
+		"@cvforge/pdf": "workspace:*",
+		"@cvforge/resume": "workspace:*",
+		"@cvforge/schema": "workspace:*",
+		"@cvforge/utils": "workspace:*",
 		"@tanstack/react-query": "^5.108.7",
 		"expo": "~58.1.4",
 		"expo-asset": "catalog:",
@@ -84,7 +84,7 @@
 		"@lingui/format-po": "6.13.0",
 		"@lingui/metro-transformer": "6.13.0",
 		"@orpc/server": "catalog:",
-		"@reactive-resume/config": "workspace:*",
+		"@cvforge/config": "workspace:*",
 		"@testing-library/react-native": "catalog:",
 		"@types/jest": "^30.0.0",
 		"@types/react": "catalog:",
@@ -95,7 +95,7 @@
 		"typescript": "catalog:"
 	},
 	"peerDependencies": {
-		"@reactive-resume/api": "workspace:*"
+		"@cvforge/api": "workspace:*"
 	},
 	"jest": {
 		"preset": "jest-expo",

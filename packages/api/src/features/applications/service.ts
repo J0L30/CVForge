@@ -1,26 +1,26 @@
 import type { ApplicationDocumentKind, EditableFields } from "../../dto/application";
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import type {
 	AiMetadata,
 	ApplicationClosedReason,
 	ApplicationStatus,
 	ApplicationTimelineEntry,
 	InterviewDetails,
-} from "@reactive-resume/schema/applications/data";
+} from "@cvforge/schema/applications/data";
 import { createHash } from "node:crypto";
 import { ORPCError } from "@orpc/client";
 import { and, arrayContains, asc, count, desc, eq, inArray, isNotNull, lt, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { lintResumeForAts } from "@reactive-resume/resume/ats";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { latestStageEntryId } from "@reactive-resume/schema/applications/data";
-import { SUBMITTED_DOCUMENT_LOCKED } from "@reactive-resume/schema/applications/errors";
-import { isDateOnlyFollowUp } from "@reactive-resume/schema/applications/follow-up";
-import { canonicalOpportunityUrl } from "@reactive-resume/schema/applications/posting-url";
-import { careerWorkspaceDataSchema, EMPTY_WORKSPACE } from "@reactive-resume/schema/career";
-import { coverLetterSchema } from "@reactive-resume/schema/cover-letter/data";
-import { generateId } from "@reactive-resume/utils/string";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { lintResumeForAts } from "@cvforge/resume/ats";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { latestStageEntryId } from "@cvforge/schema/applications/data";
+import { SUBMITTED_DOCUMENT_LOCKED } from "@cvforge/schema/applications/errors";
+import { isDateOnlyFollowUp } from "@cvforge/schema/applications/follow-up";
+import { canonicalOpportunityUrl } from "@cvforge/schema/applications/posting-url";
+import { careerWorkspaceDataSchema, EMPTY_WORKSPACE } from "@cvforge/schema/career";
+import { coverLetterSchema } from "@cvforge/schema/cover-letter/data";
+import { generateId } from "@cvforge/utils/string";
 import { requestRunCancellation } from "../agent/cancellation";
 import { prepareRunAt } from "../career/scheduling";
 import { coverLetterService, linkLetterToApplication } from "../cover-letters/service";

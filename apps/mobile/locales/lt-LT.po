@@ -1027,8 +1027,8 @@ msgstr "Leisti"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Leisti {0} naudoti jūsų Reactive Resume?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Leisti {0} naudoti jūsų CVForge?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Įveskite vieną iš išsaugotų atsarginių kodų."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Įveskite adresą, kuriuo atidarote Reactive Resume naršyklėje. Prieš tęsiant programa patikrina, ar tai Reactive Resume serveris, leidžiantis prisijungti prie programos."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Įveskite adresą, kuriuo atidarote CVForge naršyklėje. Prieš tęsiant programa patikrina, ar tai CVForge serveris, leidžiantis prisijungti prie programos."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "Rasta skyrių: {0}"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Rastos skelbimų nuorodas skaito Reactive Resume ir skaitomosios svetainės."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Rastos skelbimų nuorodas skaito CVForge ir skaitomosios svetainės."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Rastos skelbimų nuorodas skaito Reactive Resume ir, prireikus, {reader} bei skaitomosios svetainės. Skaitytojas gali imti mokestį."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Rastos skelbimų nuorodas skaito CVForge ir, prireikus, {reader} bei skaitomosios svetainės. Skaitytojas gali imti mokestį."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Kiekvienai pareigybei ir kvalifikacijai nurodykite datų intervalą."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Eiti į Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Eiti į CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "Importuota paraiškų: {imported}. {0} eilučių trūko įmonės arba pareigų."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Galima importuoti atgal į Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "Galima importuoti atgal į CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Siūlomų pakeitimų dar nėra."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Šiuo adresu neatsiliepė joks Reactive Resume serveris. Patikrinkite rašybą arba paklauskite administratoriaus, ar serveris leidžia prisijungti prie programos."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Šiuo adresu neatsiliepė joks CVForge serveris. Patikrinkite rašybą arba paklauskite administratoriaus, ar serveris leidžia prisijungti prie programos."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "Linija pasikeitė, kai paprašėte, todėl ji nebuvo pakeista."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resume mikrofonas išjungtas. Įveskite atsakymą arba įjunkite jį nustatymuose."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForge mikrofonas išjungtas. Įveskite atsakymą arba įjunkite jį nustatymuose."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

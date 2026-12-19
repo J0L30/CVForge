@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { expect, it } from "vite-plus/test";
-import { compileStylesheet } from "@reactive-resume/resume/stylesheet";
+import { compileStylesheet } from "@cvforge/resume/stylesheet";
 const applyingCustomStylesGuide = fileURLToPath(new URL("../docs/applying-custom-styles.mdx", import.meta.url));
 
 type SemanticCssExample = { label: string; source: string };

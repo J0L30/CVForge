@@ -4,7 +4,7 @@ import { ciEnv, databaseUrl, root } from "../dev/test-db.mjs";
 // One place for the Calm capture setup: where the redesign bundle's working folder is, which ports and database the
 // standing dev server uses, and the instant every capture is frozen at. Nothing here is secret (ciEnv is public).
 export { root };
-export const work = process.env.CALM_WORK ?? resolve(root, "../Reactive-Resume/.agents/handoff/web-redesign/work");
+export const work = process.env.CALM_WORK ?? resolve(root, "../CVForge/.agents/handoff/web-redesign/work");
 
 // The standing server is the default. To try the seed elsewhere, set CALM_DB (a name starting with rr_calm_) and
 // CALM_PORT (web port; the API and AI stub take the next two); its state then lives in <work>/state-<CALM_DB> unless
@@ -34,7 +34,7 @@ export const env = {
 	CALM_NOW: now,
 	// Custom domains on, so Share draws "Short link and domain" (B5, B28). The seeded domain publishes no matching
 	// records, so it stays "not connected yet". Not secrets: the provider secret only guards the Traefik route.
-	CUSTOM_DOMAIN_TARGET: "domains.rxresu.me",
+	CUSTOM_DOMAIN_TARGET: "domains.cvforge.app",
 	CUSTOM_DOMAIN_PROVIDER_SECRET: "calm-capture-traefik-provider-secret",
 };
 

@@ -1,8 +1,8 @@
 import { Combobox as ComboboxPrimitive } from "@base-ui/react";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { InputGroup, InputGroupButton, InputGroupInput } from "@reactive-resume/ui/components/input-group";
-import { popupSlideClassName } from "@reactive-resume/ui/components/menu-styles";
-import { cn } from "@reactive-resume/utils/style";
+import { Icon } from "@cvforge/ui/components/icon";
+import { InputGroup, InputGroupButton, InputGroupInput } from "@cvforge/ui/components/input-group";
+import { popupSlideClassName } from "@cvforge/ui/components/menu-styles";
+import { cn } from "@cvforge/utils/style";
 
 const ComboboxRoot = ComboboxPrimitive.Root;
 const ComboboxGroup = ComboboxPrimitive.Group;

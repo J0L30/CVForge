@@ -10,15 +10,15 @@ import {
 	DropdownMenuItem,
 	DropdownMenuSeparator,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { isolate } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { isolate } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { LetterDownloadMenu } from "./download-sheet";
 import { applicationsListQueryOptions } from "@/features/applications/queries";
 import { showKeyboardShortcuts } from "@/features/keyboard-shortcuts/store";

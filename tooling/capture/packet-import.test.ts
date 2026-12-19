@@ -1,6 +1,6 @@
 // @vitest-environment happy-dom
-import type { ApplicationPacket } from "@reactive-resume/schema/applications/autofill";
-import type { FormFillPlan } from "@reactive-resume/utils/form-fill";
+import type { ApplicationPacket } from "@cvforge/schema/applications/autofill";
+import type { FormFillPlan } from "@cvforge/utils/form-fill";
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { expect, it, vi } from "vite-plus/test";
@@ -8,7 +8,7 @@ import { build } from "esbuild";
 
 const targetUrl = "https://jobs.lever.co/fictional/job";
 const packet = (email: string): ApplicationPacket => ({
-	format: "reactive-resume-application-packet",
+	format: "cvforge-application-packet",
 	version: 1,
 	approvedAt: "2026-11-01T00:00:00.000Z",
 	review: {

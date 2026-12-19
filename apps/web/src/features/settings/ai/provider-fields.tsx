@@ -1,5 +1,5 @@
-import type { AIProviderSetupFields } from "@reactive-resume/ai/defaults";
-import type { AIProvider } from "@reactive-resume/ai/types";
+import type { AIProviderSetupFields } from "@cvforge/ai/defaults";
+import type { AIProvider } from "@cvforge/ai/types";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useId, useState } from "react";
@@ -8,11 +8,11 @@ import {
 	getAIProviderSetupProblem,
 	isAPIKeyOptional,
 	isOpenAICompatibleProvider,
-} from "@reactive-resume/ai/defaults";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@reactive-resume/ui/components/collapsible";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
+} from "@cvforge/ai/defaults";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@cvforge/ui/components/collapsible";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
 import { providerDefaults, providerLabel } from "./catalog";
 import { providerOptions } from "./catalog";
 import { ProviderModel } from "./provider-model";

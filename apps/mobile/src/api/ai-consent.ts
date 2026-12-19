@@ -1,10 +1,10 @@
 import type { client } from "./client";
-import type { AiVoiceOperation } from "@reactive-resume/ai/types";
+import type { AiVoiceOperation } from "@cvforge/ai/types";
 import { t } from "@lingui/core/macro";
 import { ORPCError } from "@orpc/client";
 import { Alert } from "react-native";
-import { aiConfiguredModels, aiModelForTask, aiTaskForOperation } from "@reactive-resume/ai/task-models";
-import { aiDestination, NO_AI_DESTINATION, supportsNativeWebSearch } from "@reactive-resume/ai/types";
+import { aiConfiguredModels, aiModelForTask, aiTaskForOperation } from "@cvforge/ai/task-models";
+import { aiDestination, NO_AI_DESTINATION, supportsNativeWebSearch } from "@cvforge/ai/types";
 import { getAccountScope, getServer } from "@/auth/session";
 import { ensureApproved, providerConnection, recurringStatus, type RecurringApproval } from "@/data/consent";
 
@@ -187,8 +187,8 @@ export async function authorizeAiRequest(
 	const webNotice =
 		scheduled && fields.kind === "discovery"
 			? reader
-				? t`Found posting links are read by Reactive Resume and, when needed, ${reader} and the sites being read. The reader may charge.`
-				: t`Found posting links are read by Reactive Resume and the sites being read.`
+				? t`Found posting links are read by CVForge and, when needed, ${reader} and the sites being read. The reader may charge.`
+				: t`Found posting links are read by CVForge and the sites being read.`
 			: !web || webOnly
 				? ""
 				: webStatus?.searxng !== true

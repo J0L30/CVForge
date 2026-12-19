@@ -1,6 +1,6 @@
 # Chooses a destination in the system folder picker: On My iPhone on iOS, Documents on Android
 # (q1/lib/files.sh creates it).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - runFlow:
     when:

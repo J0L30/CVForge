@@ -1,12 +1,12 @@
 import { isIP } from "node:net";
 import { APIError } from "better-auth/api";
-import { migrateUserStorage } from "@reactive-resume/api/features/storage";
-import { auth, setAccountLinkHook } from "@reactive-resume/auth/config";
-import { env } from "@reactive-resume/env/server";
-import { isSessionIntentPath } from "@reactive-resume/utils/auth-intent";
-import { supportedLocales } from "@reactive-resume/utils/locale";
-import { TRUSTED_IP_HEADERS } from "@reactive-resume/utils/rate-limit";
-import { isAllowedOAuthRedirectUri } from "@reactive-resume/utils/url-security.node";
+import { migrateUserStorage } from "@cvforge/api/features/storage";
+import { auth, setAccountLinkHook } from "@cvforge/auth/config";
+import { env } from "@cvforge/env/server";
+import { isSessionIntentPath } from "@cvforge/utils/auth-intent";
+import { supportedLocales } from "@cvforge/utils/locale";
+import { TRUSTED_IP_HEADERS } from "@cvforge/utils/rate-limit";
+import { isAllowedOAuthRedirectUri } from "@cvforge/utils/url-security.node";
 
 setAccountLinkHook(({ fromUserId, toUserId, excludedStoragePrefixes }) =>
 	migrateUserStorage(fromUserId, toUserId, excludedStoragePrefixes),

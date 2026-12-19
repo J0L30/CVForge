@@ -40,7 +40,7 @@ export function WelcomeScreen() {
 				<Animated.View style={[{ flexDirection: "row", alignItems: "center", gap: 10, paddingTop: 24 }, logo]}>
 					<Logo size={28} />
 					<Text variant="topBarTitle" weight={600} style={{ fontSize: 16 }}>
-						Reactive Resume
+						CVForge
 					</Text>
 				</Animated.View>
 				<Animated.View style={title}>

@@ -10,7 +10,7 @@ import {
 	CommandGroup,
 	CommandInput,
 	CommandList,
-} from "@reactive-resume/ui/components/command";
+} from "@cvforge/ui/components/command";
 import {
 	Dialog,
 	DialogClose,
@@ -18,10 +18,10 @@ import {
 	DialogDescription,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
 import { AskCommandGroup } from "./pages/ask";
 import { CreateItems, JumpItems, MoreItems } from "./pages/navigation";
 import { openShortcutsFromPalette, PreferenceItems, PreferencePages } from "./pages/preferences";

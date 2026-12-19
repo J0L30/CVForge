@@ -6,10 +6,10 @@ import { getConnInfo } from "@hono/node-server/conninfo";
 import { Hono } from "hono";
 import { bodyLimit } from "hono/body-limit";
 import { compress } from "hono/compress";
-import { prepareStagedBody, withStagedBody } from "@reactive-resume/api/features/storage/transport";
-import { env } from "@reactive-resume/env/server";
-import { prepareMcpDiscovery } from "@reactive-resume/mcp";
-import { SITE_PATH_ALIASES } from "@reactive-resume/utils/app-paths";
+import { prepareStagedBody, withStagedBody } from "@cvforge/api/features/storage/transport";
+import { env } from "@cvforge/env/server";
+import { prepareMcpDiscovery } from "@cvforge/mcp";
+import { SITE_PATH_ALIASES } from "@cvforge/utils/app-paths";
 import { handleMcp } from "../mcp/handler";
 import { handleOpenApi, handleOpenApiDocument } from "../openapi/handler";
 import {

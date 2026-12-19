@@ -74,7 +74,7 @@ Dir.mktmpdir do |directory|
   raise "Store readings must be written for the build-number rule" unless File.read(output) == "ios=41\nandroid=40\n"
   raise "TestFlight must be read for this version and overall, defaulting only an empty train to 0" unless
     store.testflight_queries.map { |query| query[:version] } == ["1.0.1", nil] &&
-      store.testflight_queries.all? { |query| query[:app_identifier] == "me.rxresu" && query[:initial_build_number] == 0 }
+      store.testflight_queries.all? { |query| query[:app_identifier] == "app.cvforge" && query[:initial_build_number] == 0 }
   File.delete(output)
   DistributionContract.new(testflight: { "1.0.1" => 3 }, play: []).run(nil, :store_build_numbers, version: "1.0.1")
   raise "An app with no Play releases reads as 0" unless File.read(output) == "ios=3\nandroid=0\n"
@@ -110,7 +110,7 @@ Dir.mktmpdir do |directory|
   contract.run(:android, :upload)
   play = contract.uploads.last
   raise "Play must publish this run's bundle to Internal testing only" unless
-    play[:package_name] == "me.rxresu" && play[:aab] == File.join(directory, "mobile-release/ReactiveResume.aab") &&
+    play[:package_name] == "app.cvforge" && play[:aab] == File.join(directory, "mobile-release/ReactiveResume.aab") &&
       play[:track] == "internal" && play[:release_status] == "completed" && !play[:track_promote_to] &&
       play[:changes_not_sent_for_review] == false && play[:rescue_changes_not_sent_for_review] == false
   localizations = JSON.parse(File.read(File.join(__dir__, "../../apps/mobile/store/metadata.json"))).fetch("localizations").values
@@ -123,7 +123,7 @@ Dir.mktmpdir do |directory|
   contract.run(:ios, :upload)
   testflight = contract.uploads.last
   raise "iOS must upload this run's IPA to TestFlight for internal testers and wait for processing" unless
-    testflight[:app_identifier] == "me.rxresu" && testflight[:ipa] == File.join(directory, "mobile-release/ReactiveResume.ipa") &&
+    testflight[:app_identifier] == "app.cvforge" && testflight[:ipa] == File.join(directory, "mobile-release/ReactiveResume.ipa") &&
       testflight[:distribute_external] == false && testflight[:skip_waiting_for_build_processing] == false
 end
 puts "Store build-number reading, Play Internal testing and TestFlight upload contracts passed"

@@ -6,8 +6,8 @@ import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
 import { createLetterFile, letterFileName } from "@/features/letters/export";
 import { useLetterEditorStore } from "@/features/letters/store";
 import { DownloadSheetFrame } from "@/features/resume/editor/chrome/download-sheet";
@@ -66,7 +66,7 @@ function useLetterFormats(letter: Letter | null): DownloadFormat<LetterFormat>[]
 			: []),
 		...others.map((option) =>
 			option.id === "json"
-				? { ...option, description: t`A backup of this letter. Imports back into Reactive Resume as a letter.` }
+				? { ...option, description: t`A backup of this letter. Imports back into CVForge as a letter.` }
 				: option.id === "md"
 					? // A letter has no headings.
 						{ ...option, description: t`Plain text. Paste into application forms and emails.` }

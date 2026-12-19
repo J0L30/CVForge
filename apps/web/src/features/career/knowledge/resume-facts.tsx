@@ -4,9 +4,9 @@ import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouteContext } from "@tanstack/react-router";
 import { useEffect, useId, useRef, useState } from "react";
-import { MAX_RESUME_FACT_CHARACTERS } from "@reactive-resume/schema/career";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { MAX_RESUME_FACT_CHARACTERS } from "@cvforge/schema/career";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	Dialog,
 	DialogContent,
@@ -14,10 +14,10 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Label } from "@reactive-resume/ui/components/label";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Label } from "@cvforge/ui/components/label";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
 import { CATEGORIES, categoryLabel } from "./fact-categories";
 import { getAccountGeneration, getAccountId } from "@/libs/auth/account-scope";
 import { getOrpcErrorMessage } from "@/libs/error-message";

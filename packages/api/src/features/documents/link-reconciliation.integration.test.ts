@@ -6,16 +6,16 @@ import { RPCLink } from "@orpc/client/fetch";
 import { RPCHandler } from "@orpc/server/fetch";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import { savedItemDataSchema } from "@reactive-resume/schema/career";
+import { savedItemDataSchema } from "@cvforge/schema/career";
 import { truncateCascade } from "../../test-database";
 
 const fixture = vi.hoisted(() => ({ db: undefined as ReturnType<typeof drizzle> | undefined }));
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
 }));
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: { $context: Promise.resolve({ secretConfig: { key: "synthetic-review-key" } }) },
 	isCustomOAuthProviderEnabled: () => false,
 }));

@@ -1,7 +1,7 @@
 // J7 · Move or close, as one sheet with three steps: the stages (tap one to move; no Save button), "What did you
 // send?" (every route to Applied lands here: nothing is recorded until Confirm) and J9's Close with an outcome.
 // A second step slides in from the trailing edge and the sheet grows to its height (BottomSheet `step`).
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useLocalSearchParams, useRouter } from "expo-router";

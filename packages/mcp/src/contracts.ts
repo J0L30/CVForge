@@ -1,8 +1,8 @@
 import z from "zod";
-import { applicationTimelineEntrySchema, postingSourceSchema } from "@reactive-resume/schema/applications/data";
-import { coverLetterStyleSchema } from "@reactive-resume/schema/cover-letter/data";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { writableResumeDataSchema } from "@reactive-resume/schema/resume/write";
+import { applicationTimelineEntrySchema, postingSourceSchema } from "@cvforge/schema/applications/data";
+import { coverLetterStyleSchema } from "@cvforge/schema/cover-letter/data";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { writableResumeDataSchema } from "@cvforge/schema/resume/write";
 
 export const fileInputSchema = z.union([
 	z.object({
@@ -37,7 +37,7 @@ const resumeDataReference: JsonSchemaReference = {
 	type: "object",
 	additionalProperties: true,
 	description:
-		"Reactive Resume data (basics, summary, sections, customSections, metadata). Full JSON Schema: the resume://_meta/schema MCP resource, also served at /schema.json on this server.",
+		"CVForge data (basics, summary, sections, customSections, metadata). Full JSON Schema: the resume://_meta/schema MCP resource, also served at /schema.json on this server.",
 };
 const coverLetterStyleReference: JsonSchemaReference = {
 	type: "object",

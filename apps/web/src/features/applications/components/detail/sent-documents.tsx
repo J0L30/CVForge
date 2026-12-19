@@ -1,23 +1,23 @@
 import type { Application } from "../../types";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
-import { suggestApplicationDocuments } from "@reactive-resume/schema/applications/document-suggestions";
-import { applicationSentAt } from "@reactive-resume/schema/applications/outcomes";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
+import { suggestApplicationDocuments } from "@cvforge/schema/applications/document-suggestions";
+import { applicationSentAt } from "@cvforge/schema/applications/outcomes";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
 import { useInvalidateApplications } from "../../use-application-actions";
 import { useDocumentDownload } from "../../use-document-download";
 import { FileAttachmentField } from "../file-attachment-field";

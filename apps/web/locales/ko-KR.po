@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · 아직 지원 안 함"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {GitHub에서 Reactive Resume에 별표 주기, 별 #개} other {GitHub에서 Reactive Resume에 별표 주기, 별 #개}}"
+msgid "{stars, plural, one {Star CVForge on GitHub, # star} other {Star CVForge on GitHub, # stars}}"
+msgstr "{stars, plural, one {GitHub에서 CVForge에 별표 주기, 별 #개} other {GitHub에서 CVForge에 별표 주기, 별 #개}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "A는 수락하고 R은 집중된 편집을 거부합니다. ↑ 및 ↓는 편집 사이를 이동합니다."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "이 편지의 백업본입니다. 문자로 Reactive Resume에 다시 가져옵니다."
+msgid "A backup of this letter. Imports back into CVForge as a letter."
+msgstr "이 편지의 백업본입니다. 문자로 CVForge에 다시 가져옵니다."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "길이도 적당하고 한 페이지에 딱 맞습니다."
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "전체 백업입니다. Reactive Resume로 다시 가져올 수 있습니다."
+msgid "A complete backup. Imports back into CVForge."
+msgstr "전체 백업입니다. CVForge로 다시 가져올 수 있습니다."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "말하면 약 90초 분량"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "Reactive Resume 정보"
+msgid "About CVForge"
+msgstr "CVForge 정보"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "승인하고 패킷 만들기"
 msgid "Approve change"
 msgstr "변경 승인"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "{appName} 이메일 주소 변경 승인"
@@ -5503,17 +5503,17 @@ msgstr "비밀번호 확인"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "시간, 링크, 만날 사람을 확인하세요. 보낸 이력서와 커버레터를 훑어보세요."
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "이 주소를 확인하면 {appName} 이메일 변경이 완료됩니다. 링크는 1시간 동안 유효합니다."
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "{appName}에서 사용할 이메일 주소가 맞는지 확인하세요. 링크는 1시간 동안 유효합니다."
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "새 {appName} 이메일 주소를 확인하세요"
@@ -6326,8 +6326,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "다음 수정사항을 제안할 수 없습니다: {0}"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "Reactive Resume에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
+msgid "Couldn't reach CVForge. Check your internet connection, then try again."
+msgstr "CVForge에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8124,8 +8124,8 @@ msgid "Edit interview…"
 msgstr "인터뷰 편집…"
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "Reactive Resume에서 편집하기"
+msgid "Edit it in CVForge"
+msgstr "CVForge에서 편집하기"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8617,8 +8617,8 @@ msgid "Exactly the minimum"
 msgstr "정확히 최저 기준"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "이력서 피드백을 주고받고, 질문하고, 커뮤니티와 함께 Reactive Resume를 만들어 가세요."
+msgid "Exchange resume feedback, ask questions, and help shape CVForge with the community."
+msgstr "이력서 피드백을 주고받고, 질문하고, 커뮤니티와 함께 CVForge를 만들어 가세요."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9218,8 +9218,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "Word 파일을 요구하는 포털과 채용 담당자용. 더 단순한 레이아웃."
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "보안을 위해 Reactive Resume에서 보낸 이메일의 링크만 사용하세요."
+msgid "For security, only use links from emails sent by CVForge."
+msgstr "보안을 위해 CVForge에서 보낸 이메일의 링크만 사용하세요."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9296,12 +9296,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "“{0}”(으)로 발견 · 채용 공고 확인 {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "찾은 채용 공고 링크는 Reactive Resume와 해당 사이트에서 읽습니다."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "찾은 채용 공고 링크는 CVForge와 해당 사이트에서 읽습니다."
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "찾은 채용 공고 링크는 Reactive Resume와 필요한 경우 {reader}, 그리고 해당 사이트에서 읽습니다. 리더가 요금을 청구할 수 있습니다."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "찾은 채용 공고 링크는 CVForge와 필요한 경우 {reader}, 그리고 해당 사이트에서 읽습니다. 리더가 요금을 청구할 수 있습니다."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9580,8 +9580,8 @@ msgstr "대시보드로 이동"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resume로 이동"
+msgid "Go to CVForge"
+msgstr "CVForge로 이동"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9596,8 +9596,8 @@ msgstr "게시하면 {0}에서 공개됩니다."
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "행운을 빕니다. Reactive Resume는 사람들이 칩을 사용하기 때문에 무료로 유지됩니다."
+msgid "Good luck out there. CVForge stays free because people chip in."
+msgstr "행운을 빕니다. CVForge는 사람들이 칩을 사용하기 때문에 무료로 유지됩니다."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10443,8 +10443,8 @@ msgid "Is equity part of the offer?"
 msgstr "오퍼에 지분이 포함되나요?"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume는 정말 무료인가요?"
+msgid "Is CVForge really free?"
+msgstr "CVForge는 정말 무료인가요?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11419,12 +11419,12 @@ msgid "Link a fact to practice this story"
 msgstr "이 이야기를 연습하려면 사실을 연결하세요"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "Reactive Resume 연결 (권장)"
+msgid "Link a CVForge (recommended)"
+msgstr "CVForge 연결 (권장)"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "각 요건에 대한 적합도 확인과 맞춤화를 사용하려면 Reactive Resume 이력서를 연결하세요."
+msgid "Link a CVForge to use a fit check against each requirement and tailoring."
+msgstr "각 요건에 대한 적합도 확인과 맞춤화를 사용하려면 CVForge 이력서를 연결하세요."
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11816,12 +11816,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "{1}개 중 {0}개를 공개로 전환했습니다. 레터에는 공개 링크가 없으며, 잠긴 서류는 그대로 둡니다."
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "Reactive Resume로 제작"
+msgid "Made with CVForge"
+msgstr "CVForge로 제작"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "Reactive Resume로 제작되었으며 무료 오픈 소스입니다."
+msgid "Made with CVForge, free and open source"
+msgstr "CVForge로 제작되었으며 무료 오픈 소스입니다."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13298,7 +13298,7 @@ msgstr "경력 섹션을 찾을 수 없습니다."
 msgid "No. {number} · {name}"
 msgstr "번호 {number} · {name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something CVForge doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14758,8 +14758,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "PDF, JSON, LinkedIn 파일은 없어도 이 기기에서 가져옵니다."
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown 그리고 JSON. 그만큼 JSON 수출 수입을 다시 어떤 국가로든 Reactive Resume, 귀하가 직접 호스팅하는 것을 포함하여 귀하의 데이터가 결코 잠겨 있지 않습니다."
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any CVForge, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word (DOCX), Markdown 그리고 JSON. 그만큼 JSON 수출 수입을 다시 어떤 국가로든 CVForge, 귀하가 직접 호스팅하는 것을 포함하여 귀하의 데이터가 결코 잠겨 있지 않습니다."
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15695,16 +15695,16 @@ msgstr "Re: 시니어 프로덕트 디자이너"
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "CVForge {__APP_VERSION__} · MIT"
+msgstr "CVForge {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume는 MIT 라이선스의 오픈 소스입니다. Amruth Pillai와 기여자 커뮤니티가 운영하며, 호스팅과 개발 비용은 기부로 충당합니다. 유료 요금제는 없습니다."
+msgid "CVForge is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "CVForge는 MIT 라이선스의 오픈 소스입니다. Amruth Pillai와 기여자 커뮤니티가 운영하며, 호스팅과 개발 비용은 기부로 충당합니다. 유료 요금제는 없습니다."
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume는 자원봉사자들이 번역합니다."
+msgid "CVForge is translated by volunteers."
+msgstr "CVForge는 자원봉사자들이 번역합니다."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16633,7 +16633,7 @@ msgstr "비밀번호 재설정"
 msgid "Reset width"
 msgstr "너비 초기화"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "{appName} 비밀번호 재설정"
@@ -18482,8 +18482,8 @@ msgid "Show"
 msgstr "펼치기"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "“Reactive Resume로 제작” 표시"
+msgid "Show “Made with CVForge”"
+msgstr "“CVForge로 제작” 표시"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18973,7 +18973,7 @@ msgstr "일부 텍스트가 회전되어 있습니다."
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "일부 업로드한 파일을 건너뛰었습니다. 압축 파일의 upload-manifest.json을 확인하세요."
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: CVForge; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "누군가 {appName} 이메일을 {previousEmail}에서 {newEmail}(으)로 변경하도록 요청했습니다."
@@ -19167,8 +19167,8 @@ msgid "Standard section headings"
 msgstr "표준 섹션 제목"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "GitHub의 스타 Reactive Resume"
+msgid "Star CVForge on GitHub"
+msgstr "GitHub의 스타 CVForge"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20829,8 +20829,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "읽을 수 있는 이미지 파일이 아닙니다. PNG, JPEG, WebP 또는 GIF 사진을 선택하세요."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "이 파일 형식은 가져올 수 없습니다. PDF, Word, Reactive Resume 또는 JSON Resume 파일이나 LinkedIn 내보내기(.zip)를 사용하세요."
+msgid "This file type can't be imported. Use a PDF, Word, CVForge or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "이 파일 형식은 가져올 수 없습니다. PDF, Word, CVForge 또는 JSON Resume 파일이나 LinkedIn 내보내기(.zip)를 사용하세요."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20861,8 +20861,8 @@ msgid "This is not a common resume page size."
 msgstr "일반적인 이력서 페이지 크기가 아닙니다."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "이 JSON은 Reactive Resume 또는 JSON Resume 파일이 아닙니다."
+msgid "This JSON isn't a CVForge or JSON Resume file."
+msgstr "이 JSON은 CVForge 또는 JSON Resume 파일이 아닙니다."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21360,8 +21360,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "지원 중인 공고를 추적하고 보낸 이력서를 연결하세요."
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "Reactive Resume로 추적"
+msgid "Tracked using CVForge"
+msgstr "CVForge로 추적"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21628,8 +21628,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "각각 고유한 통화와 급여 주기를 가진 오퍼 두 개."
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "Reactive Resume로 만든 이력서 두 개"
+msgid "Two resumes made with CVForge"
+msgstr "CVForge로 만든 이력서 두 개"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22339,7 +22339,7 @@ msgstr "그곳에서 인증한 후 다시 시도하세요."
 msgid "Verify your email"
 msgstr "이메일을 인증하세요"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "{appName} 이메일을 인증하세요"
@@ -22524,7 +22524,7 @@ msgstr "AI 없이 가져오는 방법"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "{appName} 비밀번호 재설정 요청을 받았습니다."
@@ -23384,12 +23384,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "네. 추적하는 모든 일자리마다 전용 작업 공간이 있습니다. 채용 공고와의 적합도를 확인하고, 한 번 써 둔 이야기로 답변 초안을 작성하고, 면접 전에 짧은 계획을 받고, 피드백을 받으며 소리 내어 연습하고, 끝난 뒤에는 회고할 수 있습니다. 제안이 오면 나란히 비교하세요. 코칭에는 본인의 AI 키가 사용되며, 비교에는 키가 필요하지 않습니다."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "예. PDF, LinkedIn 데이터 내보내기, JSON Resume 파일 또는 Reactive Resume 내보내기를 가져온 다음 중단된 부분부터 시작하세요. AI 공급자를 설정하면 Word 문서도 작동합니다."
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a CVForge export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "예. PDF, LinkedIn 데이터 내보내기, JSON Resume 파일 또는 CVForge 내보내기를 가져온 다음 중단된 부분부터 시작하세요. AI 공급자를 설정하면 Word 문서도 작동합니다."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "예. Reactive Resume는 MIT License의 오픈 소스이며 Docker 이미지로 제공되므로 자체 데이터베이스와 스토리지를 갖춘 자체 서버에서 실행됩니다."
+msgid "Yes. CVForge is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "예. CVForge는 MIT License의 오픈 소스이며 Docker 이미지로 제공되므로 자체 데이터베이스와 스토리지를 갖춘 자체 서버에서 실행됩니다."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

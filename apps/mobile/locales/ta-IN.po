@@ -1027,8 +1027,8 @@ msgstr "அனுமதிக்கவும்"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "உங்கள் Reactive Resume ஐப் பயன்படுத்த {0} ஐ அனுமதிக்கவா?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "உங்கள் CVForge ஐப் பயன்படுத்த {0} ஐ அனுமதிக்கவா?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "சேமித்த காப்புக் குறியீடுகளில் ஒன்றை உள்ளிடவும்."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "உலாவியில் Reactive Resume ஐ திறக்க நீங்கள் பயன்படுத்தும் முகவரியை உள்ளிடவும். நீங்கள் தொடர்வதற்கு முன், இது மொபைல் உள்நுழைவு இயக்கப்பட்ட Reactive Resume சேவையகம் என்பதை மொபைல் பயன்பாடு சரிபார்க்கிறது."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "உலாவியில் CVForge ஐ திறக்க நீங்கள் பயன்படுத்தும் முகவரியை உள்ளிடவும். நீங்கள் தொடர்வதற்கு முன், இது மொபைல் உள்நுழைவு இயக்கப்பட்ட CVForge சேவையகம் என்பதை மொபைல் பயன்பாடு சரிபார்க்கிறது."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0} பிரிவுகள் கண்டறியப்பட்டன"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "கண்டறியப்பட்ட அறிவிப்பு இணைப்புகள், Reactive Resume மற்றும் படிக்கப்படும் தளங்களால் படிக்கப்படுகின்றன."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "கண்டறியப்பட்ட அறிவிப்பு இணைப்புகள், CVForge மற்றும் படிக்கப்படும் தளங்களால் படிக்கப்படுகின்றன."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "கண்டறியப்பட்ட அறிவிப்பு இணைப்புகள் Reactive Resume மூலமும், தேவைப்பட்டால் {reader} மற்றும் படிக்கப்படும் தளங்கள் மூலமும் படிக்கப்படும். படிக்கும் சேவை கட்டணம் வசூலிக்கலாம்."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "கண்டறியப்பட்ட அறிவிப்பு இணைப்புகள் CVForge மூலமும், தேவைப்பட்டால் {reader} மற்றும் படிக்கப்படும் தளங்கள் மூலமும் படிக்கப்படும். படிக்கும் சேவை கட்டணம் வசூலிக்கலாம்."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "ஒவ்வொரு பணிக்கும் தகுதிக்கும் ஒரு தேதி வரம்பைக் கொடுக்கவும்."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resume-க்குச் செல்லவும்"
+msgid "Go to CVForge"
+msgstr "CVForge-க்குச் செல்லவும்"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported} விண்ணப்பங்கள் இறக்குமதி செய்யப்பட்டன. {0} வரிகளில் நிறுவனம் அல்லது பணியிடம் இல்லை."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Reactive Resume இல் மீண்டும் இறக்குமதி செய்யலாம்"
+msgid "Imports back into CVForge"
+msgstr "CVForge இல் மீண்டும் இறக்குமதி செய்யலாம்"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "இன்னும் பரிந்துரைத்த திருத்தங்கள் இல்லை."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "இந்த முகவரியில் Reactive Resume சேவையகம் இல்லை. எழுத்துப்பிழையைச் சரிபார்க்கவும் அல்லது ஆப்ஸ் உள்நுழைவைச் சேவையகம் அனுமதிக்கிறதா என்று உங்கள் நிர்வாகியிடம் கேட்கவும்."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "இந்த முகவரியில் CVForge சேவையகம் இல்லை. எழுத்துப்பிழையைச் சரிபார்க்கவும் அல்லது ஆப்ஸ் உள்நுழைவைச் சேவையகம் அனுமதிக்கிறதா என்று உங்கள் நிர்வாகியிடம் கேட்கவும்."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "நீங்கள் கேட்டதிலிருந்து வரி மாறிவிட்டது, அதனால் அது மாற்றப்படவில்லை."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resume க்கு ஒலிவாங்கி முடக்கப்பட்டுள்ளது. பதிலை எழுதவும் அல்லது அமைப்புகளில் இயக்கவும்."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForge க்கு ஒலிவாங்கி முடக்கப்பட்டுள்ளது. பதிலை எழுதவும் அல்லது அமைப்புகளில் இயக்கவும்."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

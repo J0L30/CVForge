@@ -3,8 +3,8 @@ import { t } from "@lingui/core/macro";
 import { useRouter } from "expo-router";
 import { useState } from "react";
 import { View } from "react-native";
-import { agentApprovalRequests } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { canRetryWebSearch } from "@reactive-resume/ai/types";
+import { agentApprovalRequests } from "@cvforge/ai/tools/agent-tool-contracts";
+import { canRetryWebSearch } from "@cvforge/ai/types";
 import { useDataBackend, useResource } from "@/data";
 import { Button, Card, ContextChip, Text } from "@/ui";
 

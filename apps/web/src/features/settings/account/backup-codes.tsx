@@ -1,7 +1,7 @@
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useId, useRef, useState } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogContent,
@@ -9,11 +9,11 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Label } from "@reactive-resume/ui/components/label";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Label } from "@cvforge/ui/components/label";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
 import { SettingsRow, TextAction } from "../section";
 import { PasswordInput } from "@/components/input/password-input";
 import { authClient } from "@/libs/auth/client";
@@ -110,7 +110,7 @@ function BackupCodesDialog({ open, onOpenChange }: BackupCodesDialogProps) {
 								onClick={() =>
 									downloadWithAnchor(
 										new Blob([codes.join("\n")], { type: "text/plain" }),
-										"reactive-resume_backup-codes.txt",
+										"cvforge_backup-codes.txt",
 									)
 								}
 							>

@@ -1,7 +1,7 @@
-import { createPublicResumeDocx } from "@reactive-resume/api/features/resume/public-download";
-import { createPublicResumePdf } from "@reactive-resume/api/features/resume/public-pdf";
-import { publicResumePath } from "@reactive-resume/resume/sharing";
-import { contentDisposition } from "@reactive-resume/utils/http";
+import { createPublicResumeDocx } from "@cvforge/api/features/resume/public-download";
+import { createPublicResumePdf } from "@cvforge/api/features/resume/public-pdf";
+import { publicResumePath } from "@cvforge/resume/sharing";
+import { contentDisposition } from "@cvforge/utils/http";
 
 const noStoreResponse = (body: string, status: number) =>
 	new Response(body, { status, headers: { "Cache-Control": "private, no-store" } });

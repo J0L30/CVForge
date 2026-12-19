@@ -16,7 +16,7 @@ const mocks = vi.hoisted(() => ({
 	},
 }));
 
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: {
 		api: {
 			getSession: mocks.getSession,
@@ -30,13 +30,13 @@ vi.mock("@reactive-resume/auth/config", () => ({
 	},
 }));
 
-vi.mock("@reactive-resume/api/features/storage", () => ({
+vi.mock("@cvforge/api/features/storage", () => ({
 	migrateUserStorage: mocks.migrateUserStorage,
 }));
 
-vi.mock("@reactive-resume/db/client", () => ({ db: {} }));
-vi.mock("@reactive-resume/db/schema", () => ({ oauthClient: {}, verification: {} }));
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/db/client", () => ({ db: {} }));
+vi.mock("@cvforge/db/schema", () => ({ oauthClient: {}, verification: {} }));
+vi.mock("@cvforge/env/server", () => ({
 	env: mocks.env,
 }));
 

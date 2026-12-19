@@ -12,16 +12,16 @@ import {
 	shareListState,
 	shortLinkOpens,
 	summarizeViews,
-} from "@reactive-resume/resume/sharing";
-import { WEB_PAGE_CSS_MAX_LENGTH } from "@reactive-resume/schema/resume/data";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Popover, PopoverContent, PopoverTrigger } from "@reactive-resume/ui/components/popover";
-import { Switch } from "@reactive-resume/ui/components/switch";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/resume/sharing";
+import { WEB_PAGE_CSS_MAX_LENGTH } from "@cvforge/schema/resume/data";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Popover, PopoverContent, PopoverTrigger } from "@cvforge/ui/components/popover";
+import { Switch } from "@cvforge/ui/components/switch";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
 import { AddressField } from "./address-field";
 import { CopyLinkButton } from "./copy-link-button";
 import { CustomDomainField } from "./custom-domain-field";
@@ -558,7 +558,7 @@ function CreditRow() {
 					draft.metadata.web = { ...draft.metadata.web, showCredit: checked };
 				})
 			}
-			label={t`Show “Made with Reactive Resume”`}
+			label={t`Show “Made with CVForge”`}
 		/>
 	);
 }

@@ -1,10 +1,10 @@
 # C3 · Forget stays reversible while its Undo toast is up; when the toast runs out the forget is final: the fact
 # stays gone and there is nothing left to restore.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/C3-Facts?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C3-Facts?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

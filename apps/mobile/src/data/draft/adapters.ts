@@ -4,10 +4,10 @@ import type { RouterInput } from "@/api/client";
 import { t } from "@lingui/core/macro";
 import { ORPCError } from "@orpc/client";
 import { produce } from "immer";
-import { aiOperationIdsSchema } from "@reactive-resume/schema/ai-usage";
-import { coverLetterSchema } from "@reactive-resume/schema/cover-letter/data";
-import { resumeDataSchema, withSavedMetadata } from "@reactive-resume/schema/resume/data";
-import { syncResumeDates } from "@reactive-resume/schema/resume/dates";
+import { aiOperationIdsSchema } from "@cvforge/schema/ai-usage";
+import { coverLetterSchema } from "@cvforge/schema/cover-letter/data";
+import { resumeDataSchema, withSavedMetadata } from "@cvforge/schema/resume/data";
+import { syncResumeDates } from "@cvforge/schema/resume/dates";
 import { dataClient as client } from "@/data/client";
 
 function dates(value: unknown) {
@@ -218,7 +218,7 @@ export const letterAdapter: DraftAdapter<LetterDocument, LetterDocument> = {
 			{
 				...(document.aiOperationIds ? { aiOperationIds: document.aiOperationIds } : {}),
 				document: {
-					format: "reactive-resume-cover-letter",
+					format: "cvforge-cover-letter",
 					version: 1,
 					name: t`${document.name} (mine)`.slice(0, 100),
 					recipient: document.recipient,

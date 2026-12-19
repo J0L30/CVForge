@@ -1,37 +1,37 @@
 import type { ReactNode } from "react";
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useState } from "react";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { BrandIcon } from "@reactive-resume/ui/components/brand-icon";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
+import { Badge } from "@cvforge/ui/components/badge";
+import { BrandIcon } from "@cvforge/ui/components/brand-icon";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuSeparator,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { EmptyState } from "@reactive-resume/ui/components/empty-state";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Input } from "@reactive-resume/ui/components/input";
-import { InputGroup, InputGroupAddon, InputGroupInput } from "@reactive-resume/ui/components/input-group";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { Label } from "@reactive-resume/ui/components/label";
+} from "@cvforge/ui/components/dropdown-menu";
+import { EmptyState } from "@cvforge/ui/components/empty-state";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Input } from "@cvforge/ui/components/input";
+import { InputGroup, InputGroupAddon, InputGroupInput } from "@cvforge/ui/components/input-group";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { Label } from "@cvforge/ui/components/label";
 import {
 	menuItemClassName,
 	menuPopupClassName,
 	menuSeparatorClassName,
-} from "@reactive-resume/ui/components/menu-styles";
-import { RadioGroup, RadioGroupItem } from "@reactive-resume/ui/components/radio-group";
-import { SegmentedControl, SegmentedControlItem } from "@reactive-resume/ui/components/segmented-control";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { Switch } from "@reactive-resume/ui/components/switch";
-import { Tabs, TabsCount, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/menu-styles";
+import { RadioGroup, RadioGroupItem } from "@cvforge/ui/components/radio-group";
+import { SegmentedControl, SegmentedControlItem } from "@cvforge/ui/components/segmented-control";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { Switch } from "@cvforge/ui/components/switch";
+import { Tabs, TabsCount, TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { toast } from "@cvforge/ui/components/toast";
+import { cn } from "@cvforge/utils/style";
 import { CategoryStrip } from "@/components/calm/category-strip";
 import { Crumb, CrumbLink } from "@/components/calm/crumb";
 import {
@@ -93,7 +93,7 @@ const TYPE: [className: string, sample: string, note: string][] = [
 	["t-small text-ink-2", "Applied 28 Oct · follow-up due", "small 13/18"],
 	["t-caption text-ink-2", "Draft", "caption 12/16"],
 	["t-eyebrow text-ink-3", "Recent", "eyebrow 12/16"],
-	["t-mono text-ink-2", "rxresu.me/alex/product-designer", "mono 12/16"],
+	["t-mono text-ink-2", "cvforge.app/alex/product-designer", "mono 12/16"],
 ];
 
 const SWATCHES: [token: string, ink?: string][] = [
@@ -655,7 +655,7 @@ function KitPage() {
 								>
 									<div className="mb-2 flex h-9 items-center gap-2.5 px-2 text-[15px]/5 font-semibold">
 										<BrandIcon variant="icon" alt="" className="size-6 shrink-0" />
-										Reactive Resume
+										CVForge
 									</div>
 									<div
 										data-design="srch"

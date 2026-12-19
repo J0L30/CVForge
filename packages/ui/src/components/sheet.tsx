@@ -1,9 +1,9 @@
 import type * as React from "react";
 import { Drawer as SheetPrimitive } from "@base-ui/react/drawer";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { cn } from "@reactive-resume/utils/style";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { cn } from "@cvforge/utils/style";
 
 function Sheet({ ...props }: SheetPrimitive.Root.Props) {
 	return <SheetPrimitive.Root data-slot="sheet" {...props} />;

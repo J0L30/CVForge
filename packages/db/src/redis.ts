@@ -1,5 +1,5 @@
 import { Redis } from "ioredis";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 
 let redis: Redis | undefined;
 
@@ -19,5 +19,5 @@ export function getRedis(): Redis | null {
 }
 
 export function redisKey(...parts: string[]): string {
-	return ["reactive-resume", env.DEPLOYMENT_NAMESPACE, ...parts].join(":");
+	return ["cvforge", env.DEPLOYMENT_NAMESPACE, ...parts].join(":");
 }

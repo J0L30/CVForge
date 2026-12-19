@@ -1,7 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
-import { runCareerJobs } from "@reactive-resume/api/features/career/jobs";
-import { reportStorageCleanupSummary, runStorageCleanup } from "@reactive-resume/api/features/storage/cleanup";
-import { env } from "@reactive-resume/env/server";
+import { runCareerJobs } from "@cvforge/api/features/career/jobs";
+import { reportStorageCleanupSummary, runStorageCleanup } from "@cvforge/api/features/storage/cleanup";
+import { env } from "@cvforge/env/server";
 
 export async function handleCareerJobs(request: Request): Promise<Response> {
 	const headers = { "Cache-Control": "no-store" };

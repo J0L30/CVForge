@@ -1,10 +1,10 @@
-import type { ResumeMatch } from "@reactive-resume/api/features/resume/web-page";
-import type { ResumeWebPage } from "@reactive-resume/pdf/web-page";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeMatch } from "@cvforge/api/features/resume/web-page";
+import type { ResumeWebPage } from "@cvforge/pdf/web-page";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { createHash } from "node:crypto";
-import { loadPublicWebPage, verifyWebPagePassword } from "@reactive-resume/api/features/resume/web-page";
-import { env } from "@reactive-resume/env/server";
-import { renderResumeWebPage, webPageImageUrl } from "@reactive-resume/pdf/web-page";
+import { loadPublicWebPage, verifyWebPagePassword } from "@cvforge/api/features/resume/web-page";
+import { env } from "@cvforge/env/server";
+import { renderResumeWebPage, webPageImageUrl } from "@cvforge/pdf/web-page";
 import {
 	localeFromAcceptLanguage,
 	PASSWORD_PAGE_SCRIPT,
@@ -13,10 +13,10 @@ import {
 	renderWebPageDocument,
 	WEB_PAGE_SCRIPT,
 	webPageMessages,
-} from "@reactive-resume/pdf/web-page-document";
-import { publicResumePath } from "@reactive-resume/resume/sharing";
-import { getResumeSocialMeta } from "@reactive-resume/resume/social-meta";
-import { mistypedAppPath } from "@reactive-resume/utils/app-paths";
+} from "@cvforge/pdf/web-page-document";
+import { publicResumePath } from "@cvforge/resume/sharing";
+import { getResumeSocialMeta } from "@cvforge/resume/social-meta";
+import { mistypedAppPath } from "@cvforge/utils/app-paths";
 import { getPageLocale } from "./locale";
 import { BASE_SECURITY_HEADERS, contentSecurityPolicy } from "./web";
 

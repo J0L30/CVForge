@@ -1,14 +1,14 @@
 import type { ImportKind } from "@/features/resume/import/read-file";
-import type { ImportReview } from "@reactive-resume/import/review";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { ImportReview } from "@cvforge/import/review";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Locale } from "@cvforge/utils/locale";
 import { plural, t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useEffect, useRef, useState } from "react";
-import { reviewImport, withLeftoverSection, withLinkTargets } from "@reactive-resume/import/review";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { localeSchema } from "@reactive-resume/utils/locale";
+import { reviewImport, withLeftoverSection, withLinkTargets } from "@cvforge/import/review";
+import { toast } from "@cvforge/ui/components/toast";
+import { localeSchema } from "@cvforge/utils/locale";
 import { useNewDocumentsStore } from "../new-documents";
 import {
 	detectImportKind,
@@ -50,9 +50,9 @@ function requireImportKind(kind: ImportKind | null, file: File): ImportKind {
 	if (!kind) {
 		// JSON is a supported type: say what's wrong with this JSON, not that the type is.
 		if (file.name.toLowerCase().endsWith(".json"))
-			throw new ImportError(t`This JSON isn't a Reactive Resume or JSON Resume file.`);
+			throw new ImportError(t`This JSON isn't a CVForge or JSON Resume file.`);
 		throw new ImportError(
-			t`This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip).`,
+			t`This file type can't be imported. Use a PDF, Word, CVForge or JSON Resume file, or a LinkedIn export (.zip).`,
 		);
 	}
 	return kind;
@@ -183,7 +183,7 @@ export function useResumeImport({ initialFile, openLetter, applicationId, locale
 				});
 				return;
 			}
-			await create(file, resume, owner, aiOperationIds, kind === "reactive-resume-json", attempt);
+			await create(file, resume, owner, aiOperationIds, kind === "cvforge-json", attempt);
 		} catch (error) {
 			if (current()) fail(file, error);
 		}

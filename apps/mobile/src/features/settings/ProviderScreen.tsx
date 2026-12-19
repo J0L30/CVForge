@@ -12,8 +12,8 @@ import {
 	getAIProviderSetupProblem,
 	isAPIKeyOptional,
 	isOpenAICompatibleProvider,
-} from "@reactive-resume/ai/defaults";
-import { AI_PROVIDER_DISPLAY_NAMES, type AIProvider } from "@reactive-resume/ai/types";
+} from "@cvforge/ai/defaults";
+import { AI_PROVIDER_DISPLAY_NAMES, type AIProvider } from "@cvforge/ai/types";
 import { type Provider, providerCredential, providerName, providerTestError } from "./providers";
 import { useAIProviders, useAIProviderActions, useDataBackend } from "@/data";
 import {

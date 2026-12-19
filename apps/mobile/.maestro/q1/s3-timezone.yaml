@@ -1,10 +1,10 @@
 # S3 · Timezone: the row opens a search list with "Use the phone's timezone" first; choosing a zone saves it and the
 # row shows it; the phone's timezone switches back to automatic; a failed save says so and stays on the list.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S3-Preferences?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S3-Preferences?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -37,7 +37,7 @@ appId: me.rxresu.storyboard
 - tapOn: Use the phone's timezone
 - waitForAnimationToEnd
 - assertVisible: "Timezone, Berlin · automatic"
-- openLink: me.rxresu.storyboard://settings/timezone?state=save-error
+- openLink: app.cvforge.storyboard://settings/timezone?state=save-error
 - waitForAnimationToEnd
 - tapOn: Use the phone's timezone
 - waitForAnimationToEnd

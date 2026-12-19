@@ -1,11 +1,11 @@
 # B2 · A row opens its entry (B3); Add experience opens New entry (B20) and leaving it empty adds nothing; swiping a
 # row toward the start past 40% deletes it with "Entry deleted" and Undo; holding a row opens its actions (B21); ···
 # offers the section options; with every entry gone the section says "Nothing here yet".
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

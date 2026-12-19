@@ -3,13 +3,13 @@ import { describe, expect, it, vi } from "vite-plus/test";
 const secret = "s".repeat(40);
 const mocks = vi.hoisted(() => ({ traefikConfiguration: vi.fn(async () => ({})) }));
 
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: { APP_URL: "https://rxresu.me", CUSTOM_DOMAIN_PROVIDER_SECRET: "s".repeat(40) },
 }));
-vi.mock("@reactive-resume/api/features/custom-domain", () => ({
+vi.mock("@cvforge/api/features/custom-domain", () => ({
 	isCustomDomainsEnabled: () => true,
 	customDomainUsername: vi.fn(),
-	ownHosts: () => new Set(["rxresu.me"]),
+	ownHosts: () => new Set(["cvforge.app"]),
 	traefikConfiguration: mocks.traefikConfiguration,
 }));
 

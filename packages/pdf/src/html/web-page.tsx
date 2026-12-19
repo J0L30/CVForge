@@ -1,9 +1,9 @@
 import type { PdfFontRequest } from "../hooks/use-register-fonts";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { parse } from "node-html-parser";
 import { createElement } from "react";
-import { resolveFontSource } from "@reactive-resume/fonts/sources";
-import { parseResumeData } from "@reactive-resume/schema/resume/data";
+import { resolveFontSource } from "@cvforge/fonts/sources";
+import { parseResumeData } from "@cvforge/schema/resume/data";
 import { ResumeDocument } from "../document";
 import { loadRequestedIcons } from "../forme/icons";
 import { renderHostTree } from "../forme/reconciler";

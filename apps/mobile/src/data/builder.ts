@@ -1,12 +1,12 @@
 import type { MutationInputs, MutationOutput } from "./resources";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
 import { useQuery } from "@tanstack/react-query";
 import { File } from "expo-file-system";
 import { useEffect, useRef, useState } from "react";
 import { useMemo } from "react";
-import { lintResumeForAts } from "@reactive-resume/resume/ats";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
+import { lintResumeForAts } from "@cvforge/resume/ats";
+import { buildMarkdown } from "@cvforge/resume/markdown";
 import { usePlatformActions } from "./actions";
 import { postingTerms } from "./board-fixtures";
 import { dataClient } from "./client";
@@ -22,7 +22,7 @@ export function useJobMatch(data: ResumeData | null, applicationId: string | nul
 	const posting = applicationId ? (app?.jobDescription ?? "") : pasted;
 	const engine = useQuery({
 		queryKey: ["ats-pdf-engine"],
-		queryFn: () => import("@reactive-resume/resume/ats-pdf"),
+		queryFn: () => import("@cvforge/resume/ats-pdf"),
 		enabled: !!posting,
 		staleTime: Infinity,
 	});

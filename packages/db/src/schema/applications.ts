@@ -5,10 +5,10 @@ import type {
 	ApplicationTimelineEntry,
 	Contact,
 	PostingSource,
-} from "@reactive-resume/schema/applications/data";
+} from "@cvforge/schema/applications/data";
 import type { AnyPgColumn } from "drizzle-orm/pg-core";
 import * as pg from "drizzle-orm/pg-core";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { user } from "./auth";
 import { coverLetter, coverLetterVersion } from "./cover-letter";
 import { resume, resumeVersion } from "./resume";
@@ -47,7 +47,7 @@ export const applicationLane = pg.pgTable(
 	],
 );
 
-// A tracked job application. Points at the live Reactive Resume that was sent (resumeId),
+// A tracked job application. Points at the live CVForge that was sent (resumeId),
 // which is the reason this lives inside the product rather than a generic tracker.
 export const application = pg.pgTable(
 	"application",

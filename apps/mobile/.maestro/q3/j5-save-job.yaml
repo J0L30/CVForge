@@ -2,11 +2,11 @@
 # shows "Already tracked" with Open tracked job. Pasted text that is only part of a posting warns it's clipped. Read
 # with AI asks S7 the first time. Save and prepare resume opens a copy of the resume for the job. A posting that can't
 # be read says so; a share-sheet link missing its role warns and says capture does not use AI.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-Blank?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-Blank?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -56,7 +56,7 @@ appId: me.rxresu.storyboard
 # Read posting, then Save job.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-Blank?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-Blank?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -110,7 +110,7 @@ appId: me.rxresu.storyboard
 # Pasted text that is only part of a posting.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-Blank?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-Blank?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -157,7 +157,7 @@ appId: me.rxresu.storyboard
 # Read with AI asks first (S7).
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-Blank?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-Blank?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -213,7 +213,7 @@ appId: me.rxresu.storyboard
 # A posting that can't be read.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-ReadFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-ReadFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -260,7 +260,7 @@ appId: me.rxresu.storyboard
 # From the share sheet with the role missing.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J5-Missing?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J5-Missing?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

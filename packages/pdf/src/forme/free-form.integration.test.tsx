@@ -1,8 +1,8 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { describe, expect, it } from "vite-plus/test";
 import * as forme from "@formepdf/core";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
-import { templateSchema } from "@reactive-resume/schema/templates";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
+import { templateSchema } from "@cvforge/schema/templates";
 import { renderResume } from "./render";
 
 const withFormat = (format: ResumeData["metadata"]["page"]["format"]): ResumeData => ({

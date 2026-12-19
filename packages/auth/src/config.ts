@@ -29,22 +29,22 @@ import { twoFactor } from "better-auth/plugins/two-factor";
 import { username } from "better-auth/plugins/username";
 import { and, desc, eq, gt, inArray, isNull, lt, ne, sql } from "drizzle-orm";
 import { createLocalJWKSet, jwtVerify } from "jose";
-import { createDefaultOwnedApplicationLanes, MAX_APPLICATION_LANES } from "@reactive-resume/db/application-lanes";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
+import { createDefaultOwnedApplicationLanes, MAX_APPLICATION_LANES } from "@cvforge/db/application-lanes";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
 import {
 	confirmNewEmail,
 	resetPasswordEmail,
 	verifyEmail,
 	verifyEmailChange,
-} from "@reactive-resume/email/templates/auth";
-import { sendEmail } from "@reactive-resume/email/transport";
-import { env } from "@reactive-resume/env/server";
-import { defaultLocale, isLocale, localeSchema } from "@reactive-resume/utils/locale";
-import { rateLimitConfig } from "@reactive-resume/utils/rate-limit";
-import { generateId, toUsername } from "@reactive-resume/utils/string";
-import { timezoneSchema } from "@reactive-resume/utils/timezone";
-import { isAllowedOAuthRedirectUri } from "@reactive-resume/utils/url-security.node";
+} from "@cvforge/email/templates/auth";
+import { sendEmail } from "@cvforge/email/transport";
+import { env } from "@cvforge/env/server";
+import { defaultLocale, isLocale, localeSchema } from "@cvforge/utils/locale";
+import { rateLimitConfig } from "@cvforge/utils/rate-limit";
+import { generateId, toUsername } from "@cvforge/utils/string";
+import { timezoneSchema } from "@cvforge/utils/timezone";
+import { isAllowedOAuthRedirectUri } from "@cvforge/utils/url-security.node";
 import { generateBackupCodes } from "./backup-codes";
 import {
 	allocateUniqueUsername,
@@ -230,7 +230,7 @@ async function revokeTokensFromBeforeGrant(oauthQuery: string, headers: Headers 
 }
 
 /**
- * The Reactive Resume apps register their own client with this one callback. Only the signed official app receives it
+ * The CVForge apps register their own client with this one callback. Only the signed official app receives it
  * (verified App Links and Universal Links; the web fallback opens it by package name), so an authorization code sent
  * there can't reach anyone else, and its sign-in skips the consent screen.
  */
@@ -822,7 +822,7 @@ const getAuthConfig = () => {
 	}
 
 	return betterAuth({
-		appName: "Reactive Resume",
+		appName: "CVForge",
 		baseURL: authBaseUrl,
 		secret: env.AUTH_SECRET,
 
@@ -1243,7 +1243,7 @@ const getAuthConfig = () => {
 			passkey(),
 			genericOAuth({ config: authConfigs }),
 			twoFactor({
-				issuer: "Reactive Resume",
+				issuer: "CVForge",
 				// Capitals without look-alike characters; the sign-in form also tries what's typed in capitals.
 				backupCodeOptions: { customBackupCodesGenerate: () => generateBackupCodes() },
 			}),
@@ -1329,7 +1329,7 @@ const getAuthConfig = () => {
 			// after oauthProvider: an OAuth login must not continue with the guest session a failed move restores.
 			twoFactorGuestLink,
 			anonymous({
-				emailDomainName: "reactive-resume.local",
+				emailDomainName: "cvforge.local",
 				generateName: () => "Guest",
 				// Signing up or in from a guest session moves the guest's documents to that account; the plugin then
 				// deletes the guest account, along with anything not moved here (assistant threads, career data).

@@ -1,10 +1,10 @@
 import { describe, expect, it, vi } from "vite-plus/test";
-import { supportedLocales } from "@reactive-resume/utils/locale";
+import { supportedLocales } from "@cvforge/utils/locale";
 
 const mocks = vi.hoisted(() => ({ env: { APP_URL: "https://rxresu.me/" } }));
 
-vi.mock("@reactive-resume/env/server", () => ({ env: mocks.env }));
-vi.mock("@reactive-resume/api/features/resume/web-page", () => ({
+vi.mock("@cvforge/env/server", () => ({ env: mocks.env }));
+vi.mock("@cvforge/api/features/resume/web-page", () => ({
 	listIndexableResumes: async () => [
 		{ username: "tess", slug: "game-dev", isPrimary: true, updatedAt: new Date("2026-10-01T00:00:00Z") },
 		{ username: "tess", slug: "level-design", isPrimary: false, updatedAt: new Date("2026-10-02T00:00:00Z") },

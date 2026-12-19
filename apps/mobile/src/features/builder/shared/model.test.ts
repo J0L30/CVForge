@@ -1,4 +1,4 @@
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { sortEntriesByDate } from "./model";
 
 test("sorts publications newest first and names entries with unreadable dates by title", () => {

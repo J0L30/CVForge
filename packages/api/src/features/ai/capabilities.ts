@@ -1,5 +1,5 @@
-import type { AIProvider } from "@reactive-resume/ai/types";
-import { isDirectAiProvider } from "@reactive-resume/ai/types";
+import type { AIProvider } from "@cvforge/ai/types";
+import { isDirectAiProvider } from "@cvforge/ai/types";
 
 type AiProviderCapabilityInput = {
 	provider: AIProvider;

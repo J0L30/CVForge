@@ -2,11 +2,11 @@
 # page dims the row with "Not on the page" and the sheet then offers Show on page; Duplicate adds the copy under the
 # original with "Entry duplicated" and Undo; from B3's ···, Delete entry goes back to B2 with "Entry deleted", and
 # Undo in the status line brings it back.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

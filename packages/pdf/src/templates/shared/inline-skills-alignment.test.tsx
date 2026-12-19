@@ -1,11 +1,11 @@
 import type { ElementInfo } from "@formepdf/core";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import { describe, expect, it } from "vite-plus/test";
 import * as forme from "@formepdf/core";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { act } from "react";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { ResumeDocument } from "../../document";
 import { renderResume } from "../../forme/render";
 import { renderToBuffer } from "../../forme/testing";

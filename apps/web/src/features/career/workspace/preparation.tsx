@@ -5,19 +5,19 @@ import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { useId, useRef, useState } from "react";
-import { nextPreparationStep } from "@reactive-resume/schema/applications/preparation";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
+import { nextPreparationStep } from "@cvforge/schema/applications/preparation";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Label } from "@reactive-resume/ui/components/label";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Label } from "@cvforge/ui/components/label";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { cn } from "@cvforge/utils/style";
 import { useDefaultProvider, useWorkspace } from "../hooks";
 import { useCareerTime, useNow } from "../shared";
 import { PrepareReview } from "./prepare-review";

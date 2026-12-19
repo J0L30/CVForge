@@ -1,9 +1,9 @@
 # B11 · Share PDF renders the PDF and opens the system share sheet; closing it shows the toast "Good luck out there."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B11-Share?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B11-Share?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

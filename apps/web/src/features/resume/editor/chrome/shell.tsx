@@ -1,5 +1,5 @@
 import type { MobileView } from "@/features/resume/editor/store";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { CSSProperties, ReactNode } from "react";
 import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
@@ -11,11 +11,11 @@ import {
 	ContextMenuItem,
 	ContextMenuSeparator,
 	ContextMenuTrigger,
-} from "@reactive-resume/ui/components/context-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { TabsContent } from "@reactive-resume/ui/components/tabs";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/context-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { TabsContent } from "@cvforge/ui/components/tabs";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { cn } from "@cvforge/utils/style";
 import { MobileTabIndicator } from "@/components/layout/mobile-tab-indicator";
 import { AssistantOverlay } from "@/features/assistant/dock";
 import { useEditorStore } from "@/features/resume/editor/store";

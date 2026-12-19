@@ -36,7 +36,7 @@ Every desktop fill preserves existing values, emits no input/change/click/submit
 Use disposable PostgreSQL and synthetic users for account-backed proof. Follow the browser-test environment recipe; run:
 
 ```sh
-pnpm exec vp run @reactive-resume/api#test src/features/career/service.integration.test.ts src/features/applications/packet-router.test.ts
+pnpm exec vp run @cvforge/api#test src/features/career/service.integration.test.ts src/features/applications/packet-router.test.ts
 pnpm test:e2e:local --build tests/e2e/specs/form-fill-engine.spec.ts
 ```
 
@@ -120,7 +120,7 @@ CRON_SECRET=replace-with-at-least-16-random-characters
 ```
 
 ```sh
-node --env-file=/etc/reactive-resume/career-runner.env tooling/career/run.mjs
+node --env-file=/etc/cvforge/career-runner.env tooling/career/run.mjs
 ```
 
 The CLI rejects redirects, and times out after 250 seconds. The HTTP response waits for the processing result. Monitor unsuccessful native ticks and long gaps between invocations; a successful empty tick alone does not prove a provider or a user's schedule is functioning.
@@ -206,7 +206,7 @@ Account export retains usage and writing reviews within the existing Career back
 Use a disposable PostgreSQL database and synthetic users. These integration suites create an isolated schema, apply the complete migration chain, and remove their schema afterward. Never point test environment variables at production data.
 
 ```sh
-pnpm test:db exec -- vp run @reactive-resume/api#test src/features/career
+pnpm test:db exec -- vp run @cvforge/api#test src/features/career
 pnpm exec vp run server#test src/http/career-jobs.test.ts src/startup/career-scheduler.test.ts src/cloudflare/index.test.ts
 pnpm exec vp run web#test src/features/settings/account/export.test.ts
 ```

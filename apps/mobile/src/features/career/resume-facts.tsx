@@ -3,7 +3,7 @@ import { t } from "@lingui/core/macro";
 import { ORPCError } from "@orpc/client";
 import { useEffect, useRef, useState } from "react";
 import { useWindowDimensions, View } from "react-native";
-import { MAX_RESUME_FACT_CHARACTERS } from "@reactive-resume/schema/career";
+import { MAX_RESUME_FACT_CHARACTERS } from "@cvforge/schema/career";
 import { ResourceState } from "./shared";
 import { useCareerActions, useDocuments } from "@/data";
 import { BottomSheet, Button, Checkbox, FooterBar, ListRow, SheetScrollView, Text, TextField, showToast } from "@/ui";

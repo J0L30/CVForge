@@ -7,7 +7,7 @@ import { I18nProvider } from "@lingui/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 
 const toasts = vi.hoisted(() => ({ add: vi.fn() }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: toasts }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: toasts }));
 import { ConfirmDialogProvider } from "@/hooks/use-confirm";
 
 const oauth2 = vi.hoisted(() => ({ getConsents: vi.fn(), publicClient: vi.fn(), deleteConsent: vi.fn() }));

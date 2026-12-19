@@ -1,15 +1,15 @@
 # S8 · Export a copy first saves the queued changes to a folder chosen in the system picker (On My iPhone); the
 # dialog stays open and reads "Saved to Files".
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S1-Settings?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S1-Settings?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
-- openLink: me.rxresu.storyboard://settings?queued=offline
+- openLink: app.cvforge.storyboard://settings?queued=offline
 - tapOn:
     id: settings-sign-out
 - tapOn: Export a copy first

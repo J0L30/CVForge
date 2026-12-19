@@ -1,9 +1,9 @@
 ---
 title: "Self-hosting with Kubernetes"
-description: "Deploy Reactive Resume on Kubernetes with plain manifests: PostgreSQL, a Secret, persistent uploads, health probes, Ingress, scaling and updates."
+description: "Deploy CVForge on Kubernetes with plain manifests: PostgreSQL, a Secret, persistent uploads, health probes, Ingress, scaling and updates."
 ---
 
-This guide deploys Reactive Resume to a Kubernetes cluster with plain manifests. The result matches the
+This guide deploys CVForge to a Kubernetes cluster with plain manifests. The result matches the
 [Docker setup](/self-hosting/docker): one app Deployment serving everything on port `3000`, a separate PostgreSQL
 database, and persistent storage for uploads. Adapt the storage class and Ingress settings to your cluster.
 
@@ -16,7 +16,7 @@ You need:
 - A DNS name for your instance, for example `resume.example.com`.
 - About 250m CPU and 512 MiB of memory for the app Pod, plus room for PostgreSQL if it runs in the cluster.
 
-The image is `amruthpillai/reactive-resume` on Docker Hub or `ghcr.io/reactive-resume/reactive-resume` on GitHub
+The image is `amruthpillai/cvforge` on Docker Hub or `ghcr.io/cvforge/cvforge` on GitHub
 Container Registry, built for `amd64` and `arm64`. The examples pin the `v6` tag, which gets fixes and new features
 without moving to the next major version.
 
@@ -28,15 +28,15 @@ Save both manifests. The Secret holds every setting and is passed to the app as 
 apiVersion: v1
 kind: Namespace
 metadata:
-  name: reactive-resume
+  name: cvforge
 ```
 
 ```yaml secret.yaml
 apiVersion: v1
 kind: Secret
 metadata:
-  name: reactive-resume
-  namespace: reactive-resume
+  name: cvforge
+  namespace: cvforge
 type: Opaque
 stringData:
   # The public HTTPS address people use. Must match the Ingress host.
@@ -72,7 +72,7 @@ apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
   name: postgres-data
-  namespace: reactive-resume
+  namespace: cvforge
 spec:
   accessModes: ["ReadWriteOnce"]
   resources:
@@ -83,7 +83,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: postgres
-  namespace: reactive-resume
+  namespace: cvforge
 spec:
   replicas: 1
   # Stop the old Pod before a new one mounts the same data.
@@ -110,7 +110,7 @@ spec:
             - name: POSTGRES_PASSWORD
               valueFrom:
                 secretKeyRef:
-                  name: reactive-resume
+                  name: cvforge
                   key: POSTGRES_PASSWORD
           volumeMounts:
             - name: data
@@ -128,7 +128,7 @@ apiVersion: v1
 kind: Service
 metadata:
   name: postgres
-  namespace: reactive-resume
+  namespace: cvforge
 spec:
   selector:
     app.kubernetes.io/name: postgres
@@ -144,12 +144,12 @@ spec:
 
 This file adds the uploads volume, the Deployment, a Service and an Ingress.
 
-```yaml reactive-resume.yaml lines expandable
+```yaml cvforge.yaml lines expandable
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: reactive-resume-data
-  namespace: reactive-resume
+  name: cvforge-data
+  namespace: cvforge
 spec:
   accessModes: ["ReadWriteOnce"]
   resources:
@@ -159,8 +159,8 @@ spec:
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: reactive-resume
-  namespace: reactive-resume
+  name: cvforge
+  namespace: cvforge
 spec:
   replicas: 1
   # The uploads volume is ReadWriteOnce, so the old Pod must stop first.
@@ -168,11 +168,11 @@ spec:
     type: Recreate
   selector:
     matchLabels:
-      app.kubernetes.io/name: reactive-resume
+      app.kubernetes.io/name: cvforge
   template:
     metadata:
       labels:
-        app.kubernetes.io/name: reactive-resume
+        app.kubernetes.io/name: cvforge
     spec:
       # The image runs as the non-root "node" user (UID and GID 1000).
       securityContext:
@@ -181,15 +181,15 @@ spec:
         runAsGroup: 1000
         fsGroup: 1000
       containers:
-        - name: reactive-resume
-          image: ghcr.io/reactive-resume/reactive-resume:v6
+        - name: cvforge
+          image: ghcr.io/cvforge/cvforge:v6
           imagePullPolicy: Always
           ports:
             - name: http
               containerPort: 3000
           envFrom:
             - secretRef:
-                name: reactive-resume
+                name: cvforge
           volumeMounts:
             - name: data
               mountPath: /app/data
@@ -215,16 +215,16 @@ spec:
       volumes:
         - name: data
           persistentVolumeClaim:
-            claimName: reactive-resume-data
+            claimName: cvforge-data
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: reactive-resume
-  namespace: reactive-resume
+  name: cvforge
+  namespace: cvforge
 spec:
   selector:
-    app.kubernetes.io/name: reactive-resume
+    app.kubernetes.io/name: cvforge
   ports:
     - name: http
       port: 80
@@ -233,8 +233,8 @@ spec:
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: reactive-resume
-  namespace: reactive-resume
+  name: cvforge
+  namespace: cvforge
   annotations:
     cert-manager.io/cluster-issuer: letsencrypt
     # For ingress-nginx. Other controllers have equivalent settings.
@@ -252,13 +252,13 @@ spec:
             pathType: Prefix
             backend:
               service:
-                name: reactive-resume
+                name: cvforge
                 port:
                   name: http
   tls:
     - hosts:
         - resume.example.com
-      secretName: reactive-resume-tls
+      secretName: cvforge-tls
 ```
 
 Replace `resume.example.com`, `ingressClassName` and the `cluster-issuer` with your own values, and point your DNS at
@@ -276,13 +276,13 @@ rate limits.
     kubectl apply -f namespace.yaml
     kubectl apply -f secret.yaml
     kubectl apply -f postgres.yaml
-    kubectl -n reactive-resume rollout status deployment/postgres --timeout=300s
-    kubectl apply -f reactive-resume.yaml
-    kubectl -n reactive-resume rollout status deployment/reactive-resume --timeout=600s
+    kubectl -n cvforge rollout status deployment/postgres --timeout=300s
+    kubectl apply -f cvforge.yaml
+    kubectl -n cvforge rollout status deployment/cvforge --timeout=600s
     ```
 
     The app Pod becomes `Ready` once its startup migrations finish and `/api/health` answers `200`. Follow along with
-    `kubectl -n reactive-resume logs -f deployment/reactive-resume`.
+    `kubectl -n cvforge logs -f deployment/cvforge`.
 
   </Step>
 
@@ -295,8 +295,8 @@ rate limits.
     Create a resume from a sample and upload a profile picture. Then replace the Pod:
 
     ```bash
-    kubectl -n reactive-resume rollout restart deployment/reactive-resume
-    kubectl -n reactive-resume rollout status deployment/reactive-resume
+    kubectl -n cvforge rollout restart deployment/cvforge
+    kubectl -n cvforge rollout status deployment/cvforge
     ```
 
     Reload the page. The resume and picture should still be there. Expect a short outage while a single-replica
@@ -327,7 +327,7 @@ See [Check the health endpoint](/self-hosting/docker#check-the-health-endpoint) 
 yourself:
 
 ```bash
-kubectl -n reactive-resume port-forward service/reactive-resume 3000:80
+kubectl -n cvforge port-forward service/cvforge 3000:80
 curl http://localhost:3000/api/health
 ```
 
@@ -349,14 +349,14 @@ Pods that start together are safe: they take turns on migrations, and only one a
 2. Restart the Deployment to pull the newest `v6` image:
 
    ```bash
-   kubectl -n reactive-resume rollout restart deployment/reactive-resume
-   kubectl -n reactive-resume rollout status deployment/reactive-resume
+   kubectl -n cvforge rollout restart deployment/cvforge
+   kubectl -n cvforge rollout status deployment/cvforge
    ```
 
 3. Check the logs while the new version applies its migrations.
 
 For fully reproducible deployments, pin an exact tag such as `v6.0.0` (or an image digest), change it in
-`reactive-resume.yaml`, and run `kubectl apply -f reactive-resume.yaml`. Coming from v5? Read
+`cvforge.yaml`, and run `kubectl apply -f cvforge.yaml`. Coming from v5? Read
 [Migrating from v5](/self-hosting/upgrading-to-v6) first.
 
 Back up PostgreSQL and the uploads (the PVC or the S3 bucket) on a schedule, and keep a copy of the Secret. Update
@@ -366,11 +366,11 @@ PostgreSQL separately from the app, following your operator's or provider's upgr
 
 A community-maintained Helm chart is available from HelmForge:
 
-- Chart source: [helmforgedev/charts](https://github.com/helmforgedev/charts/tree/main/charts/reactive-resume)
-- Documentation: [helmforge.dev](https://helmforge.dev/docs/charts/reactive-resume)
+- Chart source: [helmforgedev/charts](https://github.com/helmforgedev/charts/tree/main/charts/cvforge)
+- Documentation: [helmforge.dev](https://helmforge.dev/docs/charts/cvforge)
 
 <Warning>
-  The Helm chart is maintained outside the Reactive Resume project. Report chart problems in the HelmForge repository.
+  The Helm chart is maintained outside the CVForge project. Report chart problems in the HelmForge repository.
   Check that it supports v6 before using it; the manifests above work without it.
 </Warning>
 
@@ -378,7 +378,7 @@ A community-maintained Helm chart is available from HelmForge:
 
 <AccordionGroup>
   <Accordion title="The app Pod is in CrashLoopBackOff">
-    Read the logs with `kubectl -n reactive-resume logs deployment/reactive-resume --previous`. `Invalid environment
+    Read the logs with `kubectl -n cvforge logs deployment/cvforge --previous`. `Invalid environment
     variables` names a missing or malformed setting. `Database migrations failed` usually means a wrong
     `DATABASE_URL` or PostgreSQL isn't ready. `Local storage path is not writable` means the volume isn't writable by
     UID 1000; keep `fsGroup: 1000` or fix the volume's permissions.

@@ -1,9 +1,9 @@
 import type { SavedData, SavedItem } from "./hooks";
 import type { ApplicationSummary } from "@/features/applications/types";
 import type { RouterOutput } from "@/libs/orpc/client";
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
-import type { OfferTerms } from "@reactive-resume/schema/career";
-import type { careerOfferInputSchema } from "@reactive-resume/schema/career";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
+import type { OfferTerms } from "@cvforge/schema/career";
+import type { careerOfferInputSchema } from "@cvforge/schema/career";
 import type { FormEvent, ReactNode } from "react";
 import type z from "zod";
 import { t } from "@lingui/core/macro";
@@ -12,16 +12,16 @@ import { ORPCError } from "@orpc/client";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link, useNavigate, useRouter, useSearch } from "@tanstack/react-router";
 import { useId, useLayoutEffect, useRef, useState } from "react";
-import { offerTermsSchema } from "@reactive-resume/schema/career";
+import { offerTermsSchema } from "@cvforge/schema/career";
 import {
 	bonusEntry,
 	offerApplications,
 	offerHintFromSalary,
 	parseOfferEntry,
 	previousOfferCurrency,
-} from "@reactive-resume/schema/career-offer";
-import { Button, buttonVariants } from "@reactive-resume/ui/components/button";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@reactive-resume/ui/components/collapsible";
+} from "@cvforge/schema/career-offer";
+import { Button, buttonVariants } from "@cvforge/ui/components/button";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@cvforge/ui/components/collapsible";
 import {
 	Dialog,
 	DialogContent,
@@ -29,16 +29,16 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
-import { SegmentedControl, SegmentedControlItem } from "@reactive-resume/ui/components/segmented-control";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { pendingRequestId, settleRequestId, isolate } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
+import { SegmentedControl, SegmentedControlItem } from "@cvforge/ui/components/segmented-control";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { toast } from "@cvforge/ui/components/toast";
+import { pendingRequestId, settleRequestId, isolate } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { CurrencySelect } from "./currency-select";
 import { CareerLoadError } from "./load-state";
 import { formatMoney } from "./offer-compare";

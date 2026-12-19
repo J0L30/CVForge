@@ -1,10 +1,10 @@
 # J9: close with each outcome from J6's ··· (`success` only for "I accepted this offer"), then Reopen from J6, which
 # puts the application back at its stage. Runs over the real J6 (the J9 storyboard scenario draws a backdrop instead).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -13,12 +13,12 @@ appId: me.rxresu.storyboard
     visible: Work on it
     timeout: 20000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://applications/parcel
+- openLink: app.cvforge.storyboard://applications/parcel
 - extendedWaitUntil:
     visible: Decide on the offer
     timeout: 10000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: More
 - tapOn: Close…
@@ -50,7 +50,7 @@ appId: me.rxresu.storyboard
     timeout: 10000
 - assertNotVisible: This application is closed
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: More
 - tapOn: Close…
@@ -78,7 +78,7 @@ appId: me.rxresu.storyboard
     timeout: 10000
 - assertNotVisible: This application is closed
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: More
 - tapOn: Close…
@@ -106,7 +106,7 @@ appId: me.rxresu.storyboard
     timeout: 10000
 - assertNotVisible: This application is closed
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: More
 - tapOn: Close…
@@ -134,7 +134,7 @@ appId: me.rxresu.storyboard
     timeout: 10000
 - assertNotVisible: This application is closed
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: More
 - tapOn: Close…

@@ -1,5 +1,5 @@
 import type { ConversationMessage, StreamChunk } from "./stream";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { usePlatformActions } from "./actions";
 import { connectionKey, type Connection } from "./consent";
 import { useLocalValue } from "./local-state";

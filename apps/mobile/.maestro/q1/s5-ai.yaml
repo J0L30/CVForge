@@ -1,10 +1,10 @@
 # S5 · AI and developer: tapping a provider opens its edit screen with Test, Make default and Delete (which names
 # what it deletes); load failures say what to do.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S5-AI?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S5-AI?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -27,7 +27,7 @@ appId: me.rxresu.storyboard
 - tapOn:
     id: top-bar-back
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://settings/ai?state=no-secret
+- openLink: app.cvforge.storyboard://settings/ai?state=no-secret
 - assertVisible: AI providers aren't available on this server until ENCRYPTION_SECRET is set.
-- openLink: me.rxresu.storyboard://settings/ai?state=load-error
+- openLink: app.cvforge.storyboard://settings/ai?state=load-error
 - assertVisible: AI providers couldn't be loaded. Reload to try again.

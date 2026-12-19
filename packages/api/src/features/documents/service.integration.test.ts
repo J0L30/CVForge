@@ -5,9 +5,9 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vite-
 import { eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import * as tables from "@reactive-resume/db/schema";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import * as tables from "@cvforge/db/schema";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { truncateCascade } from "../../test-database";
 import { createPublicResumePdf } from "../resume/public-pdf";
 import { runStorageCleanup } from "../storage/cleanup";
@@ -24,7 +24,7 @@ const fixture = vi.hoisted(() => ({
 	>(),
 }));
 
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
@@ -68,12 +68,12 @@ vi.mock("../storage/service", async (importOriginal) => {
 	return actual;
 });
 vi.mock("../resume/events", () => ({ publishResumeUpdated: vi.fn().mockResolvedValue(undefined) }));
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: { $context: Promise.resolve({ secretConfig: { key: "synthetic-test-key" } }) },
 	isCustomOAuthProviderEnabled: () => false,
 }));
 const renderPdf = vi.hoisted(() => vi.fn());
-vi.mock("@reactive-resume/pdf/server", () => ({ createResumePdfFile: renderPdf }));
+vi.mock("@cvforge/pdf/server", () => ({ createResumePdfFile: renderPdf }));
 vi.mock("../resume/public-render-rate-limit", () => ({ publicRenderRateLimiter: { consume: vi.fn() } }));
 
 function getDb() {
@@ -665,7 +665,7 @@ describe.skipIf(!databaseUrl)("Trash batch operations", () => {
 	it("does not copy pending or abandoned erasure prefixes when guest work changes owners", async () => {
 		const { migrateUserStorage } = await import("../storage/service");
 		const { linkAnonymousAccount, setAccountLinkHook } =
-			await vi.importActual<typeof import("@reactive-resume/auth/config")>("@reactive-resume/auth/config");
+			await vi.importActual<typeof import("@cvforge/auth/config")>("@cvforge/auth/config");
 		putResumeFiles("alice", "alice-trashed-1");
 		const sibling = "uploads/alice/pdfs/alice-trashed-10/keep.pdf";
 		const picture = "uploads/alice/pictures/profile.jpg";

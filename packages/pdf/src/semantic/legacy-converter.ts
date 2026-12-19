@@ -5,17 +5,17 @@ import type {
 	StyleIntent,
 	StyleRule,
 	StyleSlot,
-} from "@reactive-resume/schema/resume/data";
-import type { SemanticStylesheet, StylesheetSource } from "@reactive-resume/schema/resume/stylesheet";
+} from "@cvforge/schema/resume/data";
+import type { SemanticStylesheet, StylesheetSource } from "@cvforge/schema/resume/stylesheet";
 import {
 	escapeCssComment,
 	escapeCssString,
 	SEMANTIC_CSS_LIMITS_V1,
 	serializeGeneratedStylesheet,
-} from "@reactive-resume/resume/stylesheet";
-import { styleRulesSchema } from "@reactive-resume/schema/resume/data";
-import { getSectionStyleRuleContext } from "@reactive-resume/schema/resume/style-rules";
-import { rgbaStringToHex } from "@reactive-resume/utils/color";
+} from "@cvforge/resume/stylesheet";
+import { styleRulesSchema } from "@cvforge/schema/resume/data";
+import { getSectionStyleRuleContext } from "@cvforge/schema/resume/style-rules";
+import { rgbaStringToHex } from "@cvforge/utils/color";
 import { resolveStyleRuleSlot } from "../templates/shared/style-rules";
 
 const styleSlots = [

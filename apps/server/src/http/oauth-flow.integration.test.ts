@@ -2,7 +2,7 @@ import { createHash, randomBytes } from "node:crypto";
 import { describe, expect, it, vi } from "vite-plus/test";
 import { APIError } from "better-auth";
 
-vi.mock("@reactive-resume/email/transport", () => ({ sendEmail: vi.fn() }));
+vi.mock("@cvforge/email/transport", () => ({ sendEmail: vi.fn() }));
 
 // Run only against an explicitly supplied disposable database, after applying migrations.
 const databaseURL = process.env.OAUTH_TEST_DATABASE_URL;
@@ -18,7 +18,7 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth, handleOAuth } = await import("./auth");
 		// Better Auth disables origin checks by default in test mode; exercise production behavior.
-		const { auth } = await import("@reactive-resume/auth/config");
+		const { auth } = await import("@cvforge/auth/config");
 		(await auth.$context).skipOriginCheck = false;
 		const origin = process.env.APP_URL;
 		const redirectURI = "http://127.0.0.1:33921/callback";
@@ -187,8 +187,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 			expect(active.status).toBe(200);
 			await expect(active.json()).resolves.toMatchObject({ active: true });
 		}
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const select = db.select.bind(db);
 		const lookup = vi.spyOn(db, "select").mockImplementation(() => {
 			const query = select();
@@ -235,7 +235,7 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth } = await import("./auth");
-		const { verifyOAuthToken } = await import("@reactive-resume/auth/config");
+		const { verifyOAuthToken } = await import("@cvforge/auth/config");
 		const origin = process.env.APP_URL;
 		const appCallback = "https://rxresu.me/auth/native-callback";
 		const post = (path: string, body: object, cookie = "") =>
@@ -248,7 +248,7 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 			);
 		const register = async (redirect_uris: string[]) => {
 			const response = await post("oauth2/register", {
-				client_name: "Reactive Resume for Android",
+				client_name: "CVForge for Android",
 				redirect_uris,
 				token_endpoint_auth_method: "none",
 				application_type: "native",
@@ -381,8 +381,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 			cookie,
 		);
 		expect(updated.status, await updated.clone().text()).toBe(200);
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const { eq } = await import("drizzle-orm");
 		const [row] = await db
 			.select({ skipConsent: schema.oauthClient.skipConsent })
@@ -417,8 +417,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth } = await import("./auth");
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const { eq } = await import("drizzle-orm");
 		const origin = process.env.APP_URL;
 		const appCallback = "https://rxresu.me/auth/native-callback";
@@ -445,7 +445,7 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 			.join("; ");
 
 		const registration = await post("oauth2/register", {
-			client_name: "Reactive Resume for Android",
+			client_name: "CVForge for Android",
 			redirect_uris: [appCallback],
 			token_endpoint_auth_method: "none",
 			application_type: "native",
@@ -490,8 +490,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth } = await import("./auth");
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const { eq } = await import("drizzle-orm");
 		const origin = process.env.APP_URL;
 		const redirectURI = "http://127.0.0.1:33921/callback";
@@ -577,7 +577,7 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth, handleOAuth } = await import("./auth");
-		const { verifyOAuthToken } = await import("@reactive-resume/auth/config");
+		const { verifyOAuthToken } = await import("@cvforge/auth/config");
 		const origin = process.env.APP_URL;
 		const post = (path: string, body: object, cookie = "") =>
 			handleAuth(
@@ -776,8 +776,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth, handleOAuth } = await import("./auth");
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const { eq } = await import("drizzle-orm");
 		const origin = process.env.APP_URL;
 		const redirectURI = "http://127.0.0.1:33921/callback";
@@ -976,8 +976,8 @@ describe.skipIf(!databaseURL)("MCP OAuth flow with PostgreSQL", () => {
 		process.env.APP_URL = "http://localhost:33920";
 		process.env.AUTH_SECRET = "oauth-integration-test-secret-only";
 		const { handleAuth, handleOAuth } = await import("./auth");
-		const { db } = await import("@reactive-resume/db/client");
-		const schema = await import("@reactive-resume/db/schema");
+		const { db } = await import("@cvforge/db/client");
+		const schema = await import("@cvforge/db/schema");
 		const { eq } = await import("drizzle-orm");
 		const origin = process.env.APP_URL;
 		const redirectURI = "http://127.0.0.1:33921/callback";

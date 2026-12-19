@@ -1,5 +1,5 @@
 {
-	"name": "@reactive-resume/mcp",
+	"name": "@cvforge/mcp",
 	"version": "0.0.0",
 	"type": "module",
 	"private": true,
@@ -17,14 +17,14 @@
 	"dependencies": {
 		"@modelcontextprotocol/sdk": "^1.32.2",
 		"@orpc/server": "catalog:",
-		"@reactive-resume/ai": "workspace:*",
-		"@reactive-resume/api": "workspace:*",
-		"@reactive-resume/env": "workspace:*",
-		"@reactive-resume/schema": "workspace:*",
+		"@cvforge/ai": "workspace:*",
+		"@cvforge/api": "workspace:*",
+		"@cvforge/env": "workspace:*",
+		"@cvforge/schema": "workspace:*",
 		"zod": "catalog:"
 	},
 	"devDependencies": {
-		"@reactive-resume/config": "workspace:*",
+		"@cvforge/config": "workspace:*",
 		"tsrs": "catalog:",
 		"typescript": "catalog:",
 		"vite-plus": "catalog:"

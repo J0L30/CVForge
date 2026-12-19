@@ -1,10 +1,10 @@
 # S5 › API keys: Revoke asks first with the spec's dialog and a danger Revoke key button, and the key goes at once
 # (no Undo). S2/S5 › Connected applications list each app with what it can do and Disconnect.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/S5-AI?theme=light
+- openLink: app.cvforge.storyboard://storyboard/S5-AI?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -60,9 +60,9 @@ appId: me.rxresu.storyboard
 - assertNotVisible:
     id: disconnect-connection-0
 # S2's Connected apps row opens the same list.
-- openLink: me.rxresu.storyboard://settings/account
+- openLink: app.cvforge.storyboard://settings/account
 - waitForAnimationToEnd
 - tapOn: Connected apps
 - waitForAnimationToEnd
 - assertVisible: Connected applications
-- assertVisible: Reactive Resume
+- assertVisible: CVForge

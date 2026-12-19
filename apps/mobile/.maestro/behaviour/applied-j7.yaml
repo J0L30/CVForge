@@ -1,10 +1,10 @@
 # Applied means sent: J7's Applied opens "What did you send?"; closing it changes nothing.
 # Opens J7 from J6's Stage row (the J7 storyboard scenario draws a backdrop under the sheet).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

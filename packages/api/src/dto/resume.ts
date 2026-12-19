@@ -1,13 +1,13 @@
 import { createSelectSchema } from "drizzle-zod";
 import z from "zod";
-import * as schema from "@reactive-resume/db/schema";
-import { jsonPatchOperationSchema } from "@reactive-resume/resume/patch";
-import { aiOperationIdsSchema, aiUsageSummarySchema } from "@reactive-resume/schema/ai-usage";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { slugSchema } from "@reactive-resume/schema/resume/slug";
-import { writableResumeDataSchema } from "@reactive-resume/schema/resume/write";
-import { templateSchema } from "@reactive-resume/schema/templates";
-import { localeSchema } from "@reactive-resume/utils/locale";
+import * as schema from "@cvforge/db/schema";
+import { jsonPatchOperationSchema } from "@cvforge/resume/patch";
+import { aiOperationIdsSchema, aiUsageSummarySchema } from "@cvforge/schema/ai-usage";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { slugSchema } from "@cvforge/schema/resume/slug";
+import { writableResumeDataSchema } from "@cvforge/schema/resume/write";
+import { templateSchema } from "@cvforge/schema/templates";
+import { localeSchema } from "@cvforge/utils/locale";
 import { paginationShape } from "../pagination";
 import { proposalApplicationsSchema, proposalSafetySchema } from "./proposals";
 

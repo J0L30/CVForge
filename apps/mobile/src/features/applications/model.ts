@@ -5,11 +5,11 @@ import type {
 	ApplicationClosedReason,
 	ApplicationStatus,
 	InterviewTimelineEntry,
-} from "@reactive-resume/schema/applications/data";
+} from "@cvforge/schema/applications/data";
 import { i18n } from "@lingui/core";
 import { t } from "@lingui/core/macro";
-import { applicationStageSince, getNextStep, latestOfferHints } from "@reactive-resume/schema/applications/next-step";
-import { computeOutcomes } from "@reactive-resume/schema/applications/outcomes";
+import { applicationStageSince, getNextStep, latestOfferHints } from "@cvforge/schema/applications/next-step";
+import { computeOutcomes } from "@cvforge/schema/applications/outcomes";
 
 export type Application = RouterOutput["applications"]["getById"];
 export type ApplicationRow = RouterOutput["applications"]["list"][number];

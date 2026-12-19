@@ -1,4 +1,4 @@
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { pageRenderer } from "@/render/page-renderer";
 export { lumenPosting as atsSamplePosting, postingTerms as atsSampleTerms } from "./board-fixtures";
 

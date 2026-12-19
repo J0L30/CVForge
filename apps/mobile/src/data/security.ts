@@ -36,7 +36,7 @@ export function useAccountActions() {
 			assertDataScope(scope);
 			const folder = await Directory.pickDirectoryAsync();
 			assertDataScope(scope);
-			const file = createFileIn(folder, "reactive-resume-account.json", "application/json");
+			const file = createFileIn(folder, "cvforge-account.json", "application/json");
 			file.write(JSON.stringify(data));
 			return { uri: file.uri, data };
 		},

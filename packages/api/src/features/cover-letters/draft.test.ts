@@ -22,7 +22,7 @@ vi.mock("../applications/service", () => ({
 	assertApplicationVersion: vi.fn(),
 }));
 vi.mock("../documents/ownership", () => ({ assertDocumentVersion: vi.fn() }));
-vi.mock("@reactive-resume/resume/markdown", () => ({ buildMarkdown: vi.fn(() => "resume markdown") }));
+vi.mock("@cvforge/resume/markdown", () => ({ buildMarkdown: vi.fn(() => "resume markdown") }));
 vi.mock("ai", () => ({ streamText: service.streamText }));
 
 const { draftLetterBody } = await import("./draft");

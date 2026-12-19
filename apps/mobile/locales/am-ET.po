@@ -1027,8 +1027,8 @@ msgstr "ፍቀድ"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "{0} Reactive Resumeዎን እንዲጠቀም ይፈቅዳሉ?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "{0} CVForgeዎን እንዲጠቀም ይፈቅዳሉ?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "ከተቀመጡ የመጠባበቂያ ኮዶችዎ አንዱን ያስገቡ።"
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "በአሳሽ ውስጥ Reactive Resume የከፈቱትን አድራሻ ያስገቡ። መተግበሪያው ከመቀጠልዎ በፊት ወደ መተግበሪያ መግባትን የሚፈቅድ የReactive Resume አገልጋይ መሆኑን ያረጋግጣል።"
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "በአሳሽ ውስጥ CVForge የከፈቱትን አድራሻ ያስገቡ። መተግበሪያው ከመቀጠልዎ በፊት ወደ መተግበሪያ መግባትን የሚፈቅድ የCVForge አገልጋይ መሆኑን ያረጋግጣል።"
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0} ክፍሎች ተገኝተዋል"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "የተገኙ የማስታወቂያ አገናኞች በReactive Resume እና በሚነበቡት ጣቢያዎች ይነበባሉ።"
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "የተገኙ የማስታወቂያ አገናኞች በCVForge እና በሚነበቡት ጣቢያዎች ይነበባሉ።"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "የተገኙ የማስታወቂያ አገናኞች በReactive Resume እና፣ ሲያስፈልግ፣ በ{reader} እና በሚነበቡት ጣቢያዎች ይነበባሉ። አንባቢው ሊያስከፍል ይችላል።"
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "የተገኙ የማስታወቂያ አገናኞች በCVForge እና፣ ሲያስፈልግ፣ በ{reader} እና በሚነበቡት ጣቢያዎች ይነበባሉ። አንባቢው ሊያስከፍል ይችላል።"
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "ለእያንዳንዱ ሚና እና ብቃት የቀን ክልል ይስጡ።"
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "ወደ Reactive Resume ይሂዱ"
+msgid "Go to CVForge"
+msgstr "ወደ CVForge ይሂዱ"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported} ማመልከቻዎች ገብተዋል። {0} ረድፎች ድርጅት ወይም የሥራ መደብ አልነበራቸውም።"
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "ወደ Reactive Resume ተመልሶ ይገባል"
+msgid "Imports back into CVForge"
+msgstr "ወደ CVForge ተመልሶ ይገባል"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "ገና የተጠቆሙ ለውጦች የሉም።"
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "በዚህ አድራሻ ምንም የReactive Resume አገልጋይ መልስ አልሰጠም። አጻጻፉን ያረጋግጡ፣ ወይም አገልጋዩ የመተግበሪያ መግባትን ይፈቅድ እንደሆነ አስተዳዳሪዎን ይጠይቁ።"
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "በዚህ አድራሻ ምንም የCVForge አገልጋይ መልስ አልሰጠም። አጻጻፉን ያረጋግጡ፣ ወይም አገልጋዩ የመተግበሪያ መግባትን ይፈቅድ እንደሆነ አስተዳዳሪዎን ይጠይቁ።"
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "ከጠየቁ በኋላ መስመሩ ተለውጧል፣ ስለዚህ አልተተካም።"
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "ለReactive Resume ማይክሮፎኑ ጠፍቷል። መልስዎን ይጻፉ ወይም በቅንብሮች ያብሩት።"
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "ለCVForge ማይክሮፎኑ ጠፍቷል። መልስዎን ይጻፉ ወይም በቅንብሮች ያብሩት።"
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

@@ -1,7 +1,7 @@
 import type { ImproveLine } from "./improve";
 import type { ImproveKind } from "./improve";
 import type { Menu } from "@base-ui/react/menu";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { Editor } from "@tiptap/react";
 import type { ReactNode } from "react";
 import { Toolbar } from "@base-ui/react/toolbar";
@@ -22,12 +22,12 @@ import {
 	DropdownMenuRadioItem,
 	DropdownMenuSeparator,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { useKeyboardInset } from "@reactive-resume/ui/hooks/use-keyboard-inset";
-import { stripHtml } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { useKeyboardInset } from "@cvforge/ui/hooks/use-keyboard-inset";
+import { stripHtml } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { ImprovePanel, lineAtCaret } from "./improve";
 import { acceptImproveLine, improveSourceChanges } from "./improve-history";
 import { cleanPastedHtml } from "@/components/input/pasted-html";

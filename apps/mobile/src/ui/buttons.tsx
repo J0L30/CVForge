@@ -216,7 +216,7 @@ export function TextLink({
 }
 
 /**
- * A quiet line that ends in an accent link ("Server: rxresu.me · Change", "New here? Create an account"), or a link
+ * A quiet line that ends in an accent link ("Server: cvforge.app · Change", "New here? Create an account"), or a link
  * alone inside running text or a row. The whole line is the target, with a 48 dp tall hit area.
  */
 export function InlineLink({

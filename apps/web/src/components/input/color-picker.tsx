@@ -4,10 +4,10 @@ import { Trans } from "@lingui/react/macro";
 import { hsvaToRgbaString, rgbaStringToHsva } from "@uiw/color-convert";
 import ReactColorColorful from "@uiw/react-color-colorful";
 import { useRef } from "react";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Popover, PopoverContent, PopoverTrigger } from "@reactive-resume/ui/components/popover";
-import { Separator } from "@reactive-resume/ui/components/separator";
-import { cn } from "@reactive-resume/utils/style";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Popover, PopoverContent, PopoverTrigger } from "@cvforge/ui/components/popover";
+import { Separator } from "@cvforge/ui/components/separator";
+import { cn } from "@cvforge/utils/style";
 import { useControlledState } from "@/hooks/use-controlled-state";
 
 const presetColors = [

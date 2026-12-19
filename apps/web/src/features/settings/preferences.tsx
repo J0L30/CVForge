@@ -1,17 +1,17 @@
 import type { Theme } from "@/libs/theme";
 import type { MessageDescriptor } from "@lingui/core";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import { msg, t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import { useRouteContext } from "@tanstack/react-router";
 import { useId, useMemo, useState } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { RadioGroup, RadioGroupItem } from "@reactive-resume/ui/components/radio-group";
-import { Switch } from "@reactive-resume/ui/components/switch";
-import { cn } from "@reactive-resume/utils/style";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { RadioGroup, RadioGroupItem } from "@cvforge/ui/components/radio-group";
+import { Switch } from "@cvforge/ui/components/switch";
+import { cn } from "@cvforge/utils/style";
 import { SettingsRow, SettingsSection } from "./section";
 import { deviceTimeZone, useSaveTimezone } from "./use-save-timezone";
 import { List, ListRow } from "@/components/calm/list-row";
@@ -56,9 +56,9 @@ export function PreferencesSettings() {
 					<TimezoneSetting id={timezoneId} />
 				</List>
 				<p className="pt-2.5 text-[13px]/[18px] text-ink-3">
-					<Trans>Reactive Resume is translated by volunteers.</Trans>{" "}
+					<Trans>CVForge is translated by volunteers.</Trans>{" "}
 					<a
-						href="https://crowdin.com/project/reactive-resume"
+						href="https://crowdin.com/project/cvforge"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="inline-block font-medium text-accent-text hover:underline"

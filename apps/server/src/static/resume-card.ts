@@ -2,11 +2,11 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { initWasm, Resvg } from "@resvg/resvg-wasm";
-import { getPublicResumeCardData } from "@reactive-resume/api/features/resume/social-meta";
-import { env } from "@reactive-resume/env/server";
-import { CARD_WIDTH, resumeCardSvg } from "@reactive-resume/pdf/web-page-card";
-import { publicResumePath } from "@reactive-resume/resume/sharing";
-import { matchesIfNoneMatch } from "@reactive-resume/utils/http";
+import { getPublicResumeCardData } from "@cvforge/api/features/resume/social-meta";
+import { env } from "@cvforge/env/server";
+import { CARD_WIDTH, resumeCardSvg } from "@cvforge/pdf/web-page-card";
+import { publicResumePath } from "@cvforge/resume/sharing";
+import { matchesIfNoneMatch } from "@cvforge/utils/http";
 
 let ready: Promise<void> | undefined;
 // A built server carries the file beside its bundle (a Vercel Function has no node_modules entry for a file that is
@@ -58,7 +58,7 @@ export async function handleResumeCard(request: Request, username: string, slug:
 	if (!png) {
 		try {
 			// Loaded with the first card: the PDF engine and its fonts are heavy, and most requests never need them.
-			const { loadResumeCardAssets } = await import("@reactive-resume/pdf/server");
+			const { loadResumeCardAssets } = await import("@cvforge/pdf/server");
 			const assets = await loadResumeCardAssets(data, env.APP_URL);
 			const svg = resumeCardSvg({
 				...text,

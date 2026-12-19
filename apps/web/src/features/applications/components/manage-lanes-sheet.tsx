@@ -1,6 +1,6 @@
 import type { ApplicationLane } from "../lanes";
-import type { ApplicationClosedReason, ApplicationStatus } from "@reactive-resume/schema/applications/data";
-import type { ApplicationPipeline } from "@reactive-resume/schema/applications/lanes";
+import type { ApplicationClosedReason, ApplicationStatus } from "@cvforge/schema/applications/data";
+import type { ApplicationPipeline } from "@cvforge/schema/applications/lanes";
 import { closestCenter, DndContext, PointerSensor, useSensor, useSensors } from "@dnd-kit/core";
 import { arrayMove, SortableContext, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
@@ -9,10 +9,10 @@ import { Plural, Trans } from "@lingui/react/macro";
 import { ORPCError } from "@orpc/client";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useId, useLayoutEffect, useRef, useState } from "react";
-import { APPLICATION_STATUSES } from "@reactive-resume/schema/applications/data";
-import { MAX_APPLICATION_LANES } from "@reactive-resume/schema/applications/lanes";
-import { Alert, AlertDescription } from "@reactive-resume/ui/components/alert";
-import { Button } from "@reactive-resume/ui/components/button";
+import { APPLICATION_STATUSES } from "@cvforge/schema/applications/data";
+import { MAX_APPLICATION_LANES } from "@cvforge/schema/applications/lanes";
+import { Alert, AlertDescription } from "@cvforge/ui/components/alert";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogContent,
@@ -20,14 +20,14 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { Label } from "@reactive-resume/ui/components/label";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
-import { Popover, PopoverContent, PopoverTrigger } from "@reactive-resume/ui/components/popover";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Input } from "@cvforge/ui/components/input";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { Label } from "@cvforge/ui/components/label";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
+import { Popover, PopoverContent, PopoverTrigger } from "@cvforge/ui/components/popover";
 import {
 	Sheet,
 	SheetContent,
@@ -35,9 +35,9 @@ import {
 	SheetFooter,
 	SheetHeader,
 	SheetTitle,
-} from "@reactive-resume/ui/components/sheet";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/sheet";
+import { toast } from "@cvforge/ui/components/toast";
+import { cn } from "@cvforge/utils/style";
 import { getDisplayLane, getLaneLabel, LANE_COLORS } from "../lanes";
 import { applicationsListQueryKey, applicationsListQueryOptions } from "../queries";
 import { CLOSED_REASONS, getClosedReasonLabel, getStageLabel } from "../stages";

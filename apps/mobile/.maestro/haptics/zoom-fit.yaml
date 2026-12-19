@@ -1,8 +1,8 @@
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B18-Preview?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B18-Preview?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -10,7 +10,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Page 1 of 1
 - doubleTapOn:
     point: 50%, 40%
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: Fit
 - assertVisible:

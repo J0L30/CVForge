@@ -2,7 +2,7 @@ import { defineConfig } from "vite-plus";
 
 const workspaceImportPatterns = [
 	{
-		regex: "@reactive-resume/[^/]+/src(?:/|$)|(?:^|/)(?:apps|packages)/[^/]+/src(?:/|$)",
+		regex: "@cvforge/[^/]+/src(?:/|$)|(?:^|/)(?:apps|packages)/[^/]+/src(?:/|$)",
 		message:
 			"Use the workspace package export map instead of private src paths, including re-exports and dynamic imports.",
 	},
@@ -112,7 +112,7 @@ export default defineConfig({
 							patterns: [
 								...workspaceImportPatterns,
 								{
-									group: ["@reactive-resume/api", "@reactive-resume/api/*"],
+									group: ["@cvforge/api", "@cvforge/api/*"],
 									allowTypeImports: true,
 									message:
 										"The app may only import types from the server API (it is a type-only peer dependency); call it through src/api/client.ts.",
@@ -153,7 +153,7 @@ export default defineConfig({
 				},
 				{
 					groupName: "workspace",
-					elementNamePattern: ["@reactive-resume/**"],
+					elementNamePattern: ["@cvforge/**"],
 				},
 			],
 			groups: [

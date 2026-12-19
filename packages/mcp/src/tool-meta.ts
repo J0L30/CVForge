@@ -4,17 +4,17 @@
  */
 import type { BehaviorAnnotations } from "./annotations";
 import z from "zod";
-import { resumePatchOperationsSchema } from "@reactive-resume/ai/tools/resume-tool-contracts";
-import { applicationDto } from "@reactive-resume/api/dto/application";
-import { coverLetterDto } from "@reactive-resume/api/dto/cover-letter";
-import { resumeDto } from "@reactive-resume/api/dto/resume";
-import { aiOperationIdsSchema, aiUsageSummarySchema } from "@reactive-resume/schema/ai-usage";
+import { resumePatchOperationsSchema } from "@cvforge/ai/tools/resume-tool-contracts";
+import { applicationDto } from "@cvforge/api/dto/application";
+import { coverLetterDto } from "@cvforge/api/dto/cover-letter";
+import { resumeDto } from "@cvforge/api/dto/resume";
+import { aiOperationIdsSchema, aiUsageSummarySchema } from "@cvforge/schema/ai-usage";
 import {
 	applicationStatusSchema,
 	interviewDetailsSchema,
 	interviewKindSchema,
-} from "@reactive-resume/schema/applications/data";
-import { coverLetterDocumentSchema } from "@reactive-resume/schema/cover-letter/data";
+} from "@cvforge/schema/applications/data";
+import { coverLetterDocumentSchema } from "@cvforge/schema/cover-letter/data";
 import { READ_IDEMPOTENT, WRITE_DESTRUCTIVE_EXTERNAL, WRITE_NON_IDEMPOTENT, WRITE_DESTRUCTIVE } from "./annotations";
 import { toWireObjectSchema, toWireSchema } from "./contracts";
 import { MCP_TOOL_NAME as T } from "./mcp-tool-names";
@@ -276,7 +276,7 @@ export const TOOL_META = withAnnotationTitles({
 	[T.importResume]: {
 		title: "Import Resume",
 		description: [
-			"Create a new resume from a full ResumeData JSON object (e.g. an exported file from Reactive Resume).",
+			"Create a new resume from a full ResumeData JSON object (e.g. an exported file from CVForge).",
 			"A random name and slug are assigned automatically, like the web importer.",
 			`For small edits to an existing resume, prefer \`${T.patchResume}\` instead of re-importing.`,
 			"Large payloads may exceed MCP client message limits; in that case, use the web UI or the HTTP API.",
@@ -510,7 +510,7 @@ export const TOOL_META = withAnnotationTitles({
 	},
 	[T.exportCoverLetter]: {
 		title: "Export Cover Letter",
-		description: ["Export an independent library cover letter as versioned Reactive Resume cover-letter JSON."].join(
+		description: ["Export an independent library cover letter as versioned CVForge cover-letter JSON."].join(
 			"\n",
 		),
 		outputSchema: toWireObjectSchema(coverLetterDto.export.output),
@@ -520,7 +520,7 @@ export const TOOL_META = withAnnotationTitles({
 	[T.importCoverLetter]: {
 		title: "Import Cover Letter",
 		description: [
-			"Import a versioned Reactive Resume cover-letter JSON document as a new independent library letter.",
+			"Import a versioned CVForge cover-letter JSON document as a new independent library letter.",
 			"Use `export_cover_letter` to obtain the accepted document format.",
 		].join("\n"),
 		outputSchema: toWireObjectSchema(coverLetterDto.import.output),

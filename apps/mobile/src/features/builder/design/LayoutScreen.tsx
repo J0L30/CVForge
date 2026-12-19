@@ -1,12 +1,12 @@
 // B8 · Layout: columns first, then each page as a serif heading with its sections as a plain list. Press and hold a
 // section to drag it; tap it for Move up, Move down, Move to Main or Sidebar, Move to page, Hide from page. Fit to
 // one page sits in each page heading; Add page under the last page.
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
 import { useLocalSearchParams } from "expo-router";
 import { useState } from "react";
 import { View } from "react-native";
-import { templateLayouts } from "@reactive-resume/schema/templates";
+import { templateLayouts } from "@cvforge/schema/templates";
 import { Anchor, useAnchoredMenu, useAnchorRef } from "../shared/anchored-menu";
 import { BuilderScreen, editResume, useBuilderParams, useLocked, useResumeData, useSaveWord } from "../shared/document";
 import { getSectionObject, isSectionInUse, placeSection, resolveSection, sectionName } from "../shared/model";

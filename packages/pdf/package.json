@@ -1,5 +1,5 @@
 {
-	"name": "@reactive-resume/pdf",
+	"name": "@cvforge/pdf",
 	"version": "0.0.0",
 	"type": "module",
 	"private": true,
@@ -29,10 +29,10 @@
 	"dependencies": {
 		"@formepdf/core": "0.34.1",
 		"@formepdf/react": "0.34.1",
-		"@reactive-resume/fonts": "workspace:*",
-		"@reactive-resume/resume": "workspace:*",
-		"@reactive-resume/schema": "workspace:*",
-		"@reactive-resume/utils": "workspace:*",
+		"@cvforge/fonts": "workspace:*",
+		"@cvforge/resume": "workspace:*",
+		"@cvforge/schema": "workspace:*",
+		"@cvforge/utils": "workspace:*",
 		"fast-png": "^8.0.0",
 		"harfbuzzjs": "1.6.4",
 		"node-html-parser": "^9.0.22",
@@ -42,7 +42,7 @@
 	},
 	"devDependencies": {
 		"@napi-rs/canvas": "1.2.1",
-		"@reactive-resume/config": "workspace:*",
+		"@cvforge/config": "workspace:*",
 		"@types/react": "catalog:",
 		"@types/react-reconciler": "^0.34.1",
 		"pdfjs-dist": "6.5.438",

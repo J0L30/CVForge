@@ -1,7 +1,7 @@
 jest.mock("immer", () =>
 	jest.requireActual(require.resolve("immer").replace(/immer\.legacy-esm\.js$/, "cjs/index.js")),
 );
-jest.mock("@reactive-resume/utils/string", () => ({ generateId: () => "session" }));
+jest.mock("@cvforge/utils/string", () => ({ generateId: () => "session" }));
 import { createDraftStore, type DraftAdapter } from "./store";
 type Document = { id: string; isLocked: boolean; value: string; revision: number };
 function environment() {

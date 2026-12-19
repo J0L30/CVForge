@@ -1,4 +1,4 @@
-import { escapeHtml } from "@reactive-resume/utils/string";
+import { escapeHtml } from "@cvforge/utils/string";
 /**
  * Converts a plain-text summary and optional highlights array into an escaped HTML description.
  * Each summary line becomes its own block, since HTML collapses newlines; highlights become a <ul> list.

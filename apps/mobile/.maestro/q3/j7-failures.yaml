@@ -1,11 +1,11 @@
 # J7 · "Couldn't update the application. Try again." keeps the sheet open; stages changed elsewhere: "Your stages
 # changed somewhere else. They've been refreshed; try again." J9 · "Couldn't close the application. Try again." keeps
 # the choice and the note.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J7-MoveFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J7-MoveFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -22,7 +22,7 @@ appId: me.rxresu.storyboard
 # A fresh app: the earlier refused write stays queued on the device.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J7-StagesChanged?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J7-StagesChanged?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -39,7 +39,7 @@ appId: me.rxresu.storyboard
 # A fresh app: the earlier refused write stays queued on the device.
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J9-CloseFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J9-CloseFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

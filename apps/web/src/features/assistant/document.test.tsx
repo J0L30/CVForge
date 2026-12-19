@@ -1,19 +1,19 @@
 // @vitest-environment happy-dom
-import type { Proposal } from "@reactive-resume/resume/proposals";
-import type { CoverLetter } from "@reactive-resume/schema/cover-letter/data";
+import type { Proposal } from "@cvforge/resume/proposals";
+import type { CoverLetter } from "@cvforge/schema/cover-letter/data";
 import { act, cleanup, renderHook } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { ORPCError } from "@orpc/client";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const mocks = vi.hoisted(() => ({ toast: vi.fn(), save: vi.fn() }));
 vi.mock("@tanstack/react-query", () => ({ useQuery: () => ({ data: [] }) }));
 vi.mock("@tanstack/react-router", () => ({ useSearch: () => ({}) }));
 vi.mock("@/features/applications/queries", () => ({ applicationsListQueryOptions: () => ({}) }));
 vi.mock("@/libs/orpc/client", () => ({ client: { coverLetters: { update: mocks.save } }, streamClient: {} }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: mocks.toast } }));
 vi.mock("@/features/resume/builder/draft", () => ({
 	useCurrentResume: vi.fn(),
 	useResumeStore: { getState: vi.fn() },
@@ -295,7 +295,7 @@ it("never vouches for letter edits an older app kept: they go out unchecked unti
 	act(() => store().reset());
 	// An older app's recovery record: no proposalSafety.
 	window.localStorage.setItem(
-		"reactive-resume:unsaved:letter:letter:older-visit",
+		"cvforge:unsaved:letter:letter:older-visit",
 		JSON.stringify({
 			letter,
 			pending: { content: "<p>Older app</p>" },
@@ -326,7 +326,7 @@ it("never vouches for letter edits an older app kept: they go out unchecked unti
 it("keeps an older app's letter edits unchecked after a refusal, so Reload keeps them aside", async () => {
 	act(() => store().reset());
 	window.localStorage.setItem(
-		"reactive-resume:unsaved:letter:letter:older-visit",
+		"cvforge:unsaved:letter:letter:older-visit",
 		JSON.stringify({ letter, pending: { content: "<p>Older app</p>" }, storedAt: Date.now() }),
 	);
 	act(() => store().load(letter));
@@ -337,7 +337,7 @@ it("keeps an older app's letter edits unchecked after a refusal, so Reload keeps
 	expect(store().status).toBe("conflict");
 	expect(store().letter?.content).toBe("<p>Older app</p>");
 	const kept = Object.entries(window.localStorage).filter(([key]) =>
-		key.startsWith("reactive-resume:unsaved:letter:letter:"),
+		key.startsWith("cvforge:unsaved:letter:letter:"),
 	);
 	expect(kept.length).toBeGreaterThan(0);
 	for (const [, raw] of kept) expect(JSON.parse(raw)).not.toHaveProperty("proposalSafety");

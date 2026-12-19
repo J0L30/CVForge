@@ -1,4 +1,4 @@
-# Reactive Resume: agent instructions
+# CVForge: agent instructions
 
 This is the index for coding agents. It holds hard rules and pointers; detail lives in the linked files. The other area
 guide is `apps/mobile/AGENTS.md` (read it before mobile work). Agent reference docs are in `.agents/docs/` (start at
@@ -57,7 +57,7 @@ Boundaries: code/commits/PRs written normal.
 
 ```sh
 pnpm check:affected                              # changed packages: typecheck, tests (DB suites included), boundaries, lint, format
-pnpm test:db exec -- vp run @reactive-resume/api#test   # DB suites on per-worktree databases, no silent skips
+pnpm test:db exec -- vp run @cvforge/api#test   # DB suites on per-worktree databases, no silent skips
 pnpm test:e2e:local --build [spec]               # Playwright on a per-worktree DB, port and storage
 pnpm exec vp run mobile#test                        # mobile Jest tests (jest-expo, not Vitest)
 pnpm lingui:extract                              # web, mobile and PDF catalogs; run before building
@@ -69,7 +69,7 @@ pnpm docs:gen                                    # regenerate the OpenAPI spec a
 ```
 
 - One package: `pnpm exec vp run <name>#test [file]` (paths relative to the package; no extra `--`). Package names come
-  from each `package.json`: apps are `web`, `server`, `mobile`; shared packages are `@reactive-resume/<name>`.
+  from each `package.json`: apps are `web`, `server`, `mobile`; shared packages are `@cvforge/<name>`.
 - `pnpm exec vp run <pkg>#test <file> -t "<name>"` runs one test. Most scripts use `--passWithNoTests`, so a green
   run with zero tests proves nothing.
 - `check:affected` compares against `BASE_REF` (default `origin/main`; fetch first if stale) and needs the local
@@ -100,15 +100,15 @@ pnpm docs:gen                                    # regenerate the OpenAPI spec a
 | Other support packages                                     | `packages/{fonts,email,import,ai,utils,config}`; `packages/dsh-plugin` is a separately published plugin                                                    |
 | Dev-only scripts                                           | `tooling/`, never `packages/`                                                                                                                              |
 
-`packages/utils` takes a helper only when no domain package owns it: JSON Patch belongs in `@reactive-resume/resume`,
-DOCX builders in `@reactive-resume/docx`.
+`packages/utils` takes a helper only when no domain package owns it: JSON Patch belongs in `@cvforge/resume`,
+DOCX builders in `@cvforge/docx`.
 
 ## Package boundaries
 
 `pnpm check:boundaries` enforces them. Import other workspaces by package name and export map, never through a
-`src` path or path alias. Runtime-specific code sits behind explicit subpaths (`@reactive-resume/pdf/browser`,
-`@reactive-resume/pdf/server`, `@reactive-resume/env/server`); root exports stay environment-neutral. Wildcard exports
-are only for file-like leaf surfaces (`@reactive-resume/ui/components/*`, `@reactive-resume/ui/hooks/*`, schema model
+`src` path or path alias. Runtime-specific code sits behind explicit subpaths (`@cvforge/pdf/browser`,
+`@cvforge/pdf/server`, `@cvforge/env/server`); root exports stay environment-neutral. Wildcard exports
+are only for file-like leaf surfaces (`@cvforge/ui/components/*`, `@cvforge/ui/hooks/*`, schema model
 files).
 
 ## Changes that touch several places

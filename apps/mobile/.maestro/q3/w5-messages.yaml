@@ -2,11 +2,11 @@
 # To shows "Add a contact", which opens J6. A failed log says "Couldn't log the follow-up…". Debrief: typed what
 # happened gets Remember / Not now rows; an offer message offers to save its terms in Career → Offers. Library lists
 # saved work newest first and opens one read-only with Back to current.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/W5-Messages?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W5-Messages?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -63,7 +63,7 @@ appId: me.rxresu.storyboard
     waitToSettleTimeoutMs: 1
 - assertVisible: Followed up
 # No contact.
-- openLink: me.rxresu.storyboard://applications/kiln/messages
+- openLink: app.cvforge.storyboard://applications/kiln/messages
 - extendedWaitUntil:
     visible: ".*Add a contact.*"
     timeout: 10000
@@ -72,7 +72,7 @@ appId: me.rxresu.storyboard
     visible: Work on it
     timeout: 10000
 # Library.
-- openLink: me.rxresu.storyboard://applications/lumen/library
+- openLink: app.cvforge.storyboard://applications/lumen/library
 - extendedWaitUntil:
     visible: Library
     timeout: 10000
@@ -84,7 +84,7 @@ appId: me.rxresu.storyboard
     timeout: 10000
 - tapOn: Back to current
 # Debrief.
-- openLink: me.rxresu.storyboard://applications/lumen/debrief
+- openLink: app.cvforge.storyboard://applications/lumen/debrief
 - extendedWaitUntil:
     visible: What happened\?
     timeout: 10000
@@ -125,7 +125,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Remember
 - assertVisible: Not now
 # A failed log.
-- openLink: me.rxresu.storyboard://storyboard/W5-LogFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W5-LogFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

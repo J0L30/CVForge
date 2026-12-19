@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vite-plus/test";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { parseReactiveResumeJSON } from "./reactive-resume-json";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { parseReactiveResumeJSON } from "./cvforge-json";
 
 describe("parseReactiveResumeJSON", () => {
 	it("creates a default layout page when the imported data has no pages", () => {

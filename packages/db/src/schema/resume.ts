@@ -1,9 +1,9 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { AnyPgColumn } from "drizzle-orm/pg-core";
 import { sql } from "drizzle-orm";
 import * as pg from "drizzle-orm/pg-core";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { generateId } from "@reactive-resume/utils/string";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { generateId } from "@cvforge/utils/string";
 import { application } from "./applications";
 import { user } from "./auth";
 

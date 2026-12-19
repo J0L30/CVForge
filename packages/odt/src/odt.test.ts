@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vite-plus/test";
 import { strFromU8, unzipSync } from "fflate";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { buildOdtFiles, ODT_MIME_TYPE } from "./builder";
 import { htmlToOdtBlocks } from "./html-to-odt";
 import { buildOdt } from "./index";

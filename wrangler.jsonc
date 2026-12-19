@@ -1,6 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "reactive-resume",
+	"name": "cvforge",
 	"main": "apps/server/dist-cloudflare/index.js",
 	"compatibility_date": "2026-10-02",
 	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
@@ -41,7 +41,7 @@
 		"APP_URL": "http://localhost:8787",
 	},
 	"hyperdrive": [{ "binding": "HYPERDRIVE", "id": "00000000000000000000000000000000" }],
-	"r2_buckets": [{ "binding": "BUCKET", "bucket_name": "reactive-resume" }],
+	"r2_buckets": [{ "binding": "BUCKET", "bucket_name": "cvforge" }],
 	"durable_objects": { "bindings": [{ "name": "COORDINATION", "class_name": "Coordination" }] },
 	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["Coordination"] }],
 	"limits": { "cpu_ms": 30000 },

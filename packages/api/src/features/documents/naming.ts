@@ -1,7 +1,7 @@
 import { ORPCError } from "@orpc/client";
 import { and, eq } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import { coverLetter, resume } from "@reactive-resume/db/schema";
+import { db } from "@cvforge/db/client";
+import { coverLetter, resume } from "@cvforge/db/schema";
 import { isLive } from "./live";
 
 /** A name-only lookup across the owner's whole library, independent of the visible page and filters. */

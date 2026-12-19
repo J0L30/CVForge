@@ -1,6 +1,6 @@
 import type { ResourceOutput, MutationInputs } from "./resources";
 import { t } from "@lingui/core/macro";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { usePlatformActions } from "./actions";
 import { now } from "./clock";
 import { readLocal, writeLocal } from "./local-state";
@@ -68,9 +68,9 @@ export function interviewCalendar(application: ResourceOutput<"application">, in
 	const lines = [
 		"BEGIN:VCALENDAR",
 		"VERSION:2.0",
-		"PRODID:-//Reactive Resume//Interviews//EN",
+		"PRODID:-//CVForge//Interviews//EN",
 		"BEGIN:VEVENT",
-		`UID:${escapeICS(`${application.id}-${entry.id}@rxresu.me`)}`,
+		`UID:${escapeICS(`${application.id}-${entry.id}@cvforge.app`)}`,
 		`DTSTAMP:${stamp(now())}`,
 		`DTSTART:${stamp(at)}`,
 		`DTEND:${stamp(new Date(at.getTime() + entry.durationMinutes * 60_000))}`,

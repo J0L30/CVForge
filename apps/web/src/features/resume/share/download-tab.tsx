@@ -1,6 +1,6 @@
 import type { Resume } from "@/features/resume/builder/draft";
 import type { ExportFormat } from "@/features/resume/export/use-resume-export";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { ReactNode } from "react";
 import { Radio } from "@base-ui/react/radio";
 import { RadioGroup } from "@base-ui/react/radio-group";
@@ -8,14 +8,14 @@ import { t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useQuery } from "@tanstack/react-query";
 import { useId, useState } from "react";
-import { EXPORT_FILE_NAME_MAX_LENGTH } from "@reactive-resume/schema/resume/data";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
+import { EXPORT_FILE_NAME_MAX_LENGTH } from "@cvforge/schema/resume/data";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
 import { useResumeFileName } from "./file-name";
 import { applicationsListQueryOptions } from "@/features/applications/queries";
 import { createLetterFile, letterFileName } from "@/features/letters/export";
@@ -70,7 +70,7 @@ export const getExportFormats = (): DownloadFormat[] => [
 		label: "JSON",
 		extension: ".json",
 		icon: "brackets-curly",
-		description: t`A complete backup. Imports back into Reactive Resume.`,
+		description: t`A complete backup. Imports back into CVForge.`,
 	},
 ];
 
@@ -225,9 +225,9 @@ export function DownloadActions({ state, label, onDownload, onDownloadPdf }: Dow
 				<p className={cn(ENTER_CLASS, "flex items-start gap-2 text-[13px] leading-[19px] text-ink-2")}>
 					<Icon name="hand-heart" size={18} className="shrink-0 text-ink-3" />
 					<span>
-						<Trans>Good luck out there. Reactive Resume stays free because people chip in.</Trans>{" "}
+						<Trans>Good luck out there. CVForge stays free because people chip in.</Trans>{" "}
 						<a
-							href="https://opencollective.com/reactive-resume/donate"
+							href="https://opencollective.com/cvforge/donate"
 							target="_blank"
 							rel="noopener noreferrer"
 							className="font-medium text-accent-text underline underline-offset-2 hover:text-accent-hover"

@@ -1,6 +1,6 @@
 import type { DraftStore, UpdateOptions } from "./types";
-import type { ProposalApplications, ProposalSnapshot } from "@reactive-resume/resume/proposals";
-import type { AiUsageSummary } from "@reactive-resume/schema/ai-usage";
+import type { ProposalApplications, ProposalSnapshot } from "@cvforge/resume/proposals";
+import type { AiUsageSummary } from "@cvforge/schema/ai-usage";
 import type { WritableDraft } from "immer";
 import { produce } from "immer";
 import { create } from "zustand";
@@ -11,8 +11,8 @@ import {
 	readProposalApplications,
 	restoreProposalApplications,
 	proposalAiOperationIds,
-} from "@reactive-resume/resume/proposals";
-import { generateId } from "@reactive-resume/utils/string";
+} from "@cvforge/resume/proposals";
+import { generateId } from "@cvforge/utils/string";
 import { now as clockNow } from "@/data/clock";
 
 type Document = {
@@ -111,7 +111,7 @@ export function createDraftStore<D extends Document, T>(adapter: DraftAdapter<D,
 	let undo: Snapshot<T>[] = [];
 	let redo: Snapshot<T>[] = [];
 	let last: { at: number; key: string | undefined; coalesce: boolean } | null = null;
-	const prefix = (owner: string) => `reactive-resume:unsaved:${encodeURIComponent(owner)}:${adapter.kind}:`;
+	const prefix = (owner: string) => `cvforge:unsaved:${encodeURIComponent(owner)}:${adapter.kind}:`;
 	const key = () => {
 		if (!scope || !record) throw new Error("No draft is open.");
 		return `${prefix(scope)}${record.document.id}`;

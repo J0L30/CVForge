@@ -21,7 +21,7 @@ const port = await new Promise((resolvePort, reject) => {
 });
 
 const database = databaseName("e2e");
-const storage = resolve(tmpdir(), `reactive-resume-e2e-${checkout}`);
+const storage = resolve(tmpdir(), `cvforge-e2e-${checkout}`);
 const env = {
 	...process.env,
 	// Fail if another process took the chosen port, instead of testing against it.

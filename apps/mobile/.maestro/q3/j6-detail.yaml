@@ -1,11 +1,11 @@
 # J6 · Rows push their workspace screen and Back shows the row's new status (Fit after a check). ⋯ has Edit details,
 # Add interview, Link a resume or letter, Close…, Move to Trash. The hero follows the stage: Saved → Check fit,
 # Applied → Follow up, Offer → Compare offers. Load failure: "Couldn't load this…" with Try again.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J1-KilnSaved?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J1-KilnSaved?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -13,7 +13,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Kiln Studio
     timeout: 20000
-- openLink: me.rxresu.storyboard://applications/kiln
+- openLink: app.cvforge.storyboard://applications/kiln
 - extendedWaitUntil:
     visible: Check your fit
     timeout: 10000
@@ -115,12 +115,12 @@ appId: me.rxresu.storyboard
     visible: Applications
     timeout: 10000
 # Applied → Follow up; Offer → Compare offers.
-- openLink: me.rxresu.storyboard://applications/fieldnote
+- openLink: app.cvforge.storyboard://applications/fieldnote
 - extendedWaitUntil:
     visible: Draft a follow-up
     timeout: 10000
 - assertVisible: Follow up
-- openLink: me.rxresu.storyboard://applications/parcel
+- openLink: app.cvforge.storyboard://applications/parcel
 - extendedWaitUntil:
     visible: Decide on the offer
     timeout: 10000
@@ -129,7 +129,7 @@ appId: me.rxresu.storyboard
     visible: Compare offers
     timeout: 10000
 # Load failure.
-- openLink: me.rxresu.storyboard://storyboard/J6-LoadError?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-LoadError?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

@@ -1,6 +1,6 @@
 # Agent docs
 
-Tracked reference for coding agents working on Reactive Resume. Everything here is in git, so it exists in every
+Tracked reference for coding agents working on CVForge. Everything here is in git, so it exists in every
 worktree. `pnpm check:agent-docs` checks that repo paths named in these docs exist.
 
 | Path               | Holds                                                                                |
@@ -19,7 +19,7 @@ worktree. `pnpm check:agent-docs` checks that repo paths named in these docs exi
   `AGENTS.md`.
 - **Ticket notes** (delivery logs, handoffs, review results, evidence): a comment on the Linear issue.
 - **Private maintainer notes** (store accounts, secret locations, production topology, personal data): outside the
-  repository, in `~/Projects/reactive-resume-private/` on the maintainer's machine. Never commit them here.
+  repository, in `~/Projects/cvforge-private/` on the maintainer's machine. Never commit them here.
 - **Repo skills**: `.agents/skills/<name>/SKILL.md`. Only skills allow-listed in `.gitignore` are tracked.
 
 New decision records take the next number: `decisions/<NNNN>-<topic>.md` with a `Status:` line and dated decision.

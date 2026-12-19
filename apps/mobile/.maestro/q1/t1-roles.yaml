@@ -1,6 +1,6 @@
 # T1 · New roles open the posting with Track in Applications and Not for me; Select and long-press choose several;
 # re-tapping the Today tab scrolls back to the top.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true

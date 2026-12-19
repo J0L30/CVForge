@@ -1,8 +1,8 @@
 # Container publishing
 
-The repository is `reactive-resume/reactive-resume`. Docker Hub remains
-`docker.io/amruthpillai/reactive-resume`; GHCR follows the repository as
-`ghcr.io/reactive-resume/reactive-resume`. Do not derive Docker Hub's image name from `github.repository`.
+The repository is `cvforge/cvforge`. Docker Hub remains
+`docker.io/amruthpillai/cvforge`; GHCR follows the repository as
+`ghcr.io/cvforge/cvforge`. Do not derive Docker Hub's image name from `github.repository`.
 
 ## Builds and release safety
 
@@ -71,7 +71,7 @@ its own alias and skips production integrations). Use it to republish a release 
 that landed after its Git tag, without rebuilding:
 
 ```bash
-gh workflow run docker-publish.yml --repo reactive-resume/reactive-resume --ref main -f release=true
+gh workflow run docker-publish.yml --repo cvforge/cvforge --ref main -f release=true
 ```
 
 To re-promote an existing stable release, select its Git tag. This updates `latest` and
@@ -79,7 +79,7 @@ that release's full/minor/major semver aliases. The tag must match the built `pa
 version. Prerelease tags update only their prerelease alias and skip production integrations.
 
 ```bash
-gh workflow run docker-publish.yml --repo reactive-resume/reactive-resume --ref v6.0.1 -f release=true
+gh workflow run docker-publish.yml --repo cvforge/cvforge --ref v6.0.1 -f release=true
 ```
 
 SSH redeployment requires `SSH_KEY`, `SSH_HOST`, and `SSH_USER`; Cloudflare purging requires
@@ -90,7 +90,7 @@ Manual canaries build, publish, merge, and sign images in enabled registries wit
 running production integrations:
 
 ```bash
-gh workflow run docker-publish.yml --repo reactive-resume/reactive-resume --ref main -f release=false
+gh workflow run docker-publish.yml --repo cvforge/cvforge --ref main -f release=false
 ```
 
 Published images retain SBOMs, maximum provenance, and Cosign signatures. GHCR always uses
@@ -124,16 +124,16 @@ Docker configuration with explicit empty registry credentials to prove anonymous
 (a completely empty directory can still discover a system credential helper):
 
 ```bash
-docker buildx imagetools inspect ghcr.io/reactive-resume/reactive-resume:v5.3.0
+docker buildx imagetools inspect ghcr.io/cvforge/cvforge:v5.3.0
 registry_config=$(mktemp -d)
 printf '%s\n' '{"auths":{"ghcr.io":{}}}' > "$registry_config/config.json"
-docker --config "$registry_config" pull --platform linux/amd64 ghcr.io/reactive-resume/reactive-resume:v5.3.0
-docker --config "$registry_config" pull --platform linux/arm64 ghcr.io/reactive-resume/reactive-resume:v5.3.0
+docker --config "$registry_config" pull --platform linux/amd64 ghcr.io/cvforge/cvforge:v5.3.0
+docker --config "$registry_config" pull --platform linux/arm64 ghcr.io/cvforge/cvforge:v5.3.0
 rm -r "$registry_config"
 ```
 
 On September 11, 2026, `latest`, `v5`, `v5.3`, and `v5.3.0` were copied to the then-current
-public GHCR package, `ghcr.io/reactive-resume/app`. Both architectures were pulled anonymously; the original Cosign signature,
+public GHCR package, `ghcr.io/cvforge/app`. Both architectures were pulled anonymously; the original Cosign signature,
 SBOMs, provenance, and image digest were verified. The signed canary
 [`canary-34582818410-1`](https://github.com/reactive-resume/reactive-resume/actions/runs/34582818410)
 also passed on both registries without deploying production.
@@ -158,23 +158,23 @@ historical v5.3.0 with its original workflow identity, even at its new registry 
 
 ```bash
 cosign verify \
-  --certificate-identity https://github.com/amruthpillai/reactive-resume/.github/workflows/docker-build.yml@refs/heads/main \
+  --certificate-identity https://github.com/amruthpillai/cvforge/.github/workflows/docker-build.yml@refs/heads/main \
   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-  ghcr.io/reactive-resume/app@sha256:c487ec5edcfe054bcb312fcd498f868e56f274756d0046b01c83f210855017ab
+  ghcr.io/cvforge/app@sha256:c487ec5edcfe054bcb312fcd498f868e56f274756d0046b01c83f210855017ab
 ```
 
 After the rename, GitHub reports `use_immutable_subject: true` and subject prefix
-`repo:reactive-resume@245328954/reactive-resume@249995750`. Inspect actual claims when updating external
+`repo:cvforge@245328954/cvforge@249995750`. Inspect actual claims when updating external
 OIDC trust policies; the repository URL alone does not describe the subject.
 
 ## Independent migration items
 
-- GitHub Sponsors stays `AmruthPillai`; Open Collective stays `reactive-resume`.
-- `server.json` keeps MCP registry identifier `io.github.amruthpillai/reactive-resume`.
+- GitHub Sponsors stays `AmruthPillai`; Open Collective stays `cvforge`.
+- `server.json` keeps MCP registry identifier `io.github.amruthpillai/cvforge`.
   Changing that identifier creates a separate registry identity and requires its own migration.
 - The old GitHub repository redirects to the new repository. Never recreate the old repository.
-- The old Pages address `https://amruthpillai.github.io/reactive-resume/` returned 404 on
-  September 11, 2026. GitHub now reports `https://reactive-resume.github.io/reactive-resume/`; repository
+- The old Pages address `https://amruthpillai.github.io/cvforge/` returned 404 on
+  September 11, 2026. GitHub now reports `https://cvforge.github.io/cvforge/`; repository
   redirects do not redirect Pages traffic. No active repository references use the old Pages URL.
 - Confirm documentation hosting, Crowdin, Docker Hub source metadata, sponsorship access
   rewards, and any external OIDC policies in their owning accounts. Repository transfer alone

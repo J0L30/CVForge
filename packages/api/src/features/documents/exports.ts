@@ -1,15 +1,15 @@
-import type { CoverLetterContent } from "@reactive-resume/schema/cover-letter/data";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { CoverLetterContent } from "@cvforge/schema/cover-letter/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { ORPCError } from "@orpc/server";
 import z from "zod";
-import { env } from "@reactive-resume/env/server";
-import { composeCoverLetter, createCoverLetterResumeData } from "@reactive-resume/resume/cover-letter";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
-import { coverLetterContentSchema } from "@reactive-resume/schema/cover-letter/data";
-import { writableResumeDataSchema } from "@reactive-resume/schema/resume/write";
-import { getExportFileName } from "@reactive-resume/utils/file";
-import { contentDisposition } from "@reactive-resume/utils/http";
+import { env } from "@cvforge/env/server";
+import { composeCoverLetter, createCoverLetterResumeData } from "@cvforge/resume/cover-letter";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
+import { buildMarkdown } from "@cvforge/resume/markdown";
+import { coverLetterContentSchema } from "@cvforge/schema/cover-letter/data";
+import { writableResumeDataSchema } from "@cvforge/schema/resume/write";
+import { getExportFileName } from "@cvforge/utils/file";
+import { contentDisposition } from "@cvforge/utils/http";
 import { protectedProcedure } from "../../context";
 import { pdfExportRateLimit, pdfRenderRateLimit } from "../../middleware/rate-limit";
 import { coverLetterService } from "../cover-letters/service";
@@ -67,7 +67,7 @@ export async function fileResponse(
 	try {
 		if (format === "json") body = new File([JSON.stringify(json, null, 2)], filename, { type: "application/json" });
 		else if (format === "pdf") {
-			const { createResumePdfFile } = await import("@reactive-resume/pdf/server");
+			const { createResumePdfFile } = await import("@cvforge/pdf/server");
 			body = await createResumePdfFile({
 				data,
 				filename,
@@ -75,14 +75,14 @@ export async function fileResponse(
 				renderOptions: { includeCoverLetterHeader },
 			});
 		} else {
-			const { getResumeSectionTitle } = await import("@reactive-resume/pdf/section-title");
+			const { getResumeSectionTitle } = await import("@cvforge/pdf/section-title");
 			const resolveTitle = (id: string) => getResumeSectionTitle(data, id);
 			if (format === "md") body = new File([buildMarkdown(data, resolveTitle)], filename, { type: "text/markdown" });
 			else {
 				const blob =
 					format === "odt"
-						? await (await import("@reactive-resume/odt")).buildOdt(data, resolveTitle, { includeCoverLetterHeader })
-						: await (await import("@reactive-resume/docx")).buildDocx(data, resolveTitle, { includeCoverLetterHeader });
+						? await (await import("@cvforge/odt")).buildOdt(data, resolveTitle, { includeCoverLetterHeader })
+						: await (await import("@cvforge/docx")).buildDocx(data, resolveTitle, { includeCoverLetterHeader });
 				body = new File([blob], filename, { type: blob.type });
 			}
 		}

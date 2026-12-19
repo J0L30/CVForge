@@ -1,13 +1,13 @@
-import type { Website } from "@reactive-resume/schema/resume/data";
+import type { Website } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
-import { Icon } from "@reactive-resume/ui/components/icon";
+import { Icon } from "@cvforge/ui/components/icon";
 import {
 	InputGroup,
 	InputGroupAddon,
 	InputGroupInput,
 	InputGroupText,
-} from "@reactive-resume/ui/components/input-group";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/input-group";
+import { cn } from "@cvforge/utils/style";
 
 const DEFAULT_PREFIX = "https://";
 const HTTP_PREFIX = /^https?:\/\//i;

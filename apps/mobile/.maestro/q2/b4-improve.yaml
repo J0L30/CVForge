@@ -1,11 +1,11 @@
 # B4 · Replace swaps the line with "Line replaced" and Undo; Keep mine closes the card; Improve opens the line actions
 # (Shorter, Stronger verb, Add a result, Tie to the posting, Ask for something else…); Add a result asks "What changed
 # because of this?" first.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B4-Improve?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B4-Improve?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

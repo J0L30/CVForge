@@ -1,15 +1,15 @@
 // Job match (B10), ported from apps/web/src/features/resume/editor/check/job-match.tsx: the posting of the linked
 // application (or one chosen or pasted for this visit), its terms sorted into found and missing. Terms hidden as
 // "Not true for me" are left out. It isn't part of the score.
-import type { JdTermMatch } from "@reactive-resume/resume/ats-pdf";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { JdTermMatch } from "@cvforge/resume/ats-pdf";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { useQuery } from "@tanstack/react-query";
 import { useMemo } from "react";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
+import { buildMarkdown } from "@cvforge/resume/markdown";
 import { useApplication, useDataBackend } from "@/data";
 
 export type MatchedTerm = JdTermMatch & { label: string };
-const loadEngine = () => import("@reactive-resume/resume/ats-pdf");
+const loadEngine = () => import("@cvforge/resume/ats-pdf");
 
 function termAsWritten(forms: readonly string[], posting: string): string | undefined {
 	for (const form of forms) {

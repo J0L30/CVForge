@@ -1,8 +1,8 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { ReactNode } from "react";
 import { act, fireEvent, render } from "@testing-library/react-native";
 import { i18n } from "@lingui/core";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { DownloadScreen } from "./download-screen";
 
 let mockDocument: { id: string; isLocked: boolean; data: ResumeData };

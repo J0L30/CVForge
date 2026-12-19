@@ -1,9 +1,9 @@
 # Authoring only. Pinch and end-to-end scroll verification need lead completion; see README. No performance claim from this YAML alone.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -41,7 +41,7 @@ appId: me.rxresu.storyboard
     element: Lumen
     direction: UP
 - tapOn: Career
-- openLink: me.rxresu.storyboard://storyboard/B8-Layout?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B8-Layout?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -63,7 +63,7 @@ appId: me.rxresu.storyboard
           start: "108,1005"
           end: "108,1389"
           duration: 1500
-- openLink: me.rxresu.storyboard://storyboard/B18-Preview?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B18-Preview?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -73,7 +73,7 @@ appId: me.rxresu.storyboard
 - doubleTapOn:
     point: 50%, 40%
 - tapOn: Fit
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

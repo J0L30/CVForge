@@ -1,5 +1,5 @@
 import type { ComponentProps } from "react";
-import { cn } from "@reactive-resume/utils/style";
+import { cn } from "@cvforge/utils/style";
 
 type DocumentThumbProps = Omit<ComponentProps<"span">, "children"> & {
 	kind?: "resume" | "letter";

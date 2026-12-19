@@ -1,9 +1,9 @@
-import type { PdfFinding, PdfSeverity } from "@reactive-resume/resume/ats-pdf";
+import type { PdfFinding, PdfSeverity } from "@cvforge/resume/ats-pdf";
 import { i18n } from "@lingui/core";
 import { Trans } from "@lingui/react/macro";
 import { match } from "ts-pattern";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { cn } from "@reactive-resume/utils/style";
+import { Badge } from "@cvforge/ui/components/badge";
+import { cn } from "@cvforge/utils/style";
 import { getPdfFindingMessage, getPdfSeverityLabel } from "../messages";
 
 function severityDotClass(severity: PdfSeverity) {

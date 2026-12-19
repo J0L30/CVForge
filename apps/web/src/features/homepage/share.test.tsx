@@ -32,7 +32,7 @@ describe("landing share address", () => {
 		expect(html).toContain(`<span class="sr-only">${address}</span>`);
 	});
 
-	it("falls back to rxresu.me when prerendering without deployment configuration", () => {
+	it("falls back to cvforge.app when prerendering without deployment configuration", () => {
 		const router = createRouter({
 			routeTree: createRootRoute(),
 			history: createMemoryHistory({ initialEntries: ["/"] }),
@@ -47,6 +47,6 @@ describe("landing share address", () => {
 			</RouterContextProvider>,
 		);
 
-		expect(html).toContain('<span class="sr-only">rxresu.me/alex-morgan</span>');
+		expect(html).toContain('<span class="sr-only">cvforge.app/alex-morgan</span>');
 	});
 });

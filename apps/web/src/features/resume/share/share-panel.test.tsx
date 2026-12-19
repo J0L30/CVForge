@@ -25,7 +25,7 @@ vi.mock("./custom-domain-field", () => ({ CustomDomainField: () => null }));
 vi.mock("./feedback-links", () => ({ FeedbackLinksSection: () => null }));
 vi.mock("@/features/resume/builder/password-dialog", () => ({ ResumePasswordDialog: () => null }));
 vi.mock("@/hooks/use-confirm", () => ({ useConfirm: () => vi.fn() }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
 vi.mock("@/features/resume/builder/draft", () => ({
 	useCurrentResume: () => state.resume,
 	useResumeData: () => ({ metadata: {} }),

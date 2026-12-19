@@ -60,7 +60,7 @@ jest.mock("expo-file-system", () => {
 	}
 	return { Directory, File, Paths: { cache: "file://cache" } };
 });
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { pageRenderer } from "./page-renderer";
 test("signed-out public resume data renders and last good pages remain available offline", async () => {
 	await expect(pageRenderer.render({ kind: "resume", id: "private", revision: 1 })).rejects.toThrow("Sign in");

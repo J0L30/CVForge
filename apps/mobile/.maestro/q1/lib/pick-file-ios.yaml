@@ -1,5 +1,5 @@
 # iOS half of pick-file.yaml: ${FILE} (resource id "<name>, <type>") from Files › On My iPhone.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - extendedWaitUntil:
     visible: Browse

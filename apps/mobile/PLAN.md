@@ -1,6 +1,6 @@
 # Mobile app: build plan
 
-The new Reactive Resume phone app (Expo / React Native), built from the final storyboard (v4, 9 Nov 2026). It
+The new CVForge phone app (Expo / React Native), built from the final storyboard (v4, 9 Nov 2026). It
 replaced the first Expo app, which was removed in `814aebe44` (read it from git history).
 
 ## Decisions
@@ -10,10 +10,10 @@ replaced the first Expo app, which was removed in `814aebe44` (read it from git 
 | Expo SDK        | 58 (React Native 0.88.2, Reanimated 4.8.1, Gesture Handler 3.5, worklets 0.14.2)                                                                    | The repo's current SDK; the bundle's reference code is type-checked against exactly these                                                                                           |
 | Stack navigator | `Stack` from `expo-router/js-stack` with `stackOptions()` from `src/ui/motion.tsx`                                                                  | Expo Router 58 vendors React Navigation and ships its own JS stack; the external `@react-navigation/stack` package no longer shares its contexts. Same JS stack, same interpolators |
 | Docks           | `Tabs` from `expo-router/js-tabs` with the design-system `Dock` as `tabBar`                                                                         | Custom dock, fade-through owned by `FadeThroughProvider`                                                                                                                            |
-| API client      | The typed oRPC client (`@orpc/client` + `@orpc/tanstack-query`, router types from `@reactive-resume/api`)                                           | Follow the repo's client where one exists. The first app's `src/api/client.ts` already solved 401 handling and SSE with it                                                          |
+| API client      | The typed oRPC client (`@orpc/client` + `@orpc/tanstack-query`, router types from `@cvforge/api`)                                           | Follow the repo's client where one exists. The first app's `src/api/client.ts` already solved 401 handling and SSE with it                                                          |
 | Server state    | TanStack Query; offline queue and drafts in `expo-sqlite`                                                                                           | As the first app's `src/draft`                                                                                                                                                      |
 | Preferences     | `expo-sqlite/kv-store`                                                                                                                              | Already in the dependency set; no MMKV                                                                                                                                              |
-| Identifiers     | Production: `me.rxresu` (same as the first app). Development: `me.rxresu.dev`. Storyboard: `me.rxresu.storyboard`. The scheme equals the identifier | Suffixed variants install beside the production app                                                                                                                                 |
+| Identifiers     | Production: `app.cvforge` (same as the first app). Development: `app.cvforge.dev`. Storyboard: `app.cvforge.storyboard`. The scheme equals the identifier | Suffixed variants install beside the production app                                                                                                                                 |
 | Unit tests      | Jest (`jest-expo`) under `src/**/*.test.ts(x)`                                                                                                      |                                                                                                                                                                                     |
 | UI flows        | Maestro flows in `.maestro/`                                                                                                                        |                                                                                                                                                                                     |
 | Devices         | One simulator or emulator at a time, machine-wide                                                                                                   | The build machine's memory; device runs are serialised through a lock (below)                                                                                                       |
@@ -79,7 +79,7 @@ Merge order: foundation → navigation → screens A–F in parallel on disjoint
 
 ## Rules for every sub-agent
 
-1. Work in `/Users/amruth/Projects/reactive-resume/apps/mobile` on branch `feat/mobile-next`. Never commit, stash,
+1. Work in `/Users/amruth/Projects/cvforge/apps/mobile` on branch `feat/mobile-next`. Never commit, stash,
    switch branches or run `pnpm install`; the lead does those. Never edit files another agent owns. A missing component, motion primitive, data hook or dependency is a request to the lead in your
    report, never a local look-alike.
 2. Node 26: prefix commands with `mise exec node@26 --`. Typecheck: `mise exec node@26 -- pnpm typecheck` in the app
@@ -89,7 +89,7 @@ Merge order: foundation → navigation → screens A–F in parallel on disjoint
 4. One simulator or emulator runs at a time on this machine. Before any `xcrun simctl`, `adb` or emulator use, take the lock `mkdir /tmp/rr-device.lock` (retry every 20 s while it exists), and `rmdir` it as soon
    as your device run finishes. Hold it for minutes, not for a whole task. The lock file `owner` inside says who has it.
    Metro for the storyboard variant runs on port 8081 from the lead's shell; reuse it, never start a second one.
-5. Repo rules (`/Users/amruth/Projects/reactive-resume/CLAUDE.md`): no AI attribution, no credentials or personal
+5. Repo rules (`/Users/amruth/Projects/cvforge/CLAUDE.md`): no AI attribution, no credentials or personal
    data in source, user-facing strings through Lingui macros with copy from the web app and `GLOSSARY.md`.
 6. Use current documentation (the `ctx7` CLI: `npx ctx7@latest library <name> "<question>"` then
    `npx ctx7@latest docs <id> "<question>"`) before writing against Expo, Expo Router, Reanimated, Gesture Handler,
@@ -131,7 +131,7 @@ screen action steps (`record({ undo, redo })`, canUndo/canRedo, undo/redo); moun
 | `useSearch(query)`                                                                                                                                       | D5                                                   | documents.list + application filtering                                           |
 | `useTrash()`                                                                                                                                             | D6                                                   | documents.list (trashed) + applications.listTrash                                |
 | `usePublicResume({username,slug})`                                                                                                                       | P1                                                   | resume.getBySlug (public; no account required)                                   |
-| `useATSCheck(data?)`, `usePDFATSCheck()`                                                                                                                 | B9, P2                                               | @reactive-resume/resume/ats local lint; clock injected                           |
+| `useATSCheck(data?)`, `usePDFATSCheck()`                                                                                                                 | B9, P2                                               | @cvforge/resume/ats local lint; clock injected                           |
 | `useResumeVersions(id)`, `useLetterVersions(id)`                                                                                                         | B15, letter history                                  | resume.listVersions / coverLetters.listVersions                                  |
 | `useQueuedWrites()`, `usePendingChanges()`, `pendingCounts()`, `saveQueuedBundle()`, `exportQueued()`, `restoreQueued(bundle)`                           | S8, D4                                               | account-scoped SQLite queue + validated draft records                            |
 | `moveToTrash(ref)`, `restore(ref)`, `deletePermanently(ref)`, `emptyDocumentTrash()`, `emptyApplicationTrash()`                                          | D2, D6, J6                                           | documents lifecycle; applications lifecycle carries exact trashedAt              |

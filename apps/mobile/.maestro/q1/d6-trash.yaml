@@ -1,15 +1,15 @@
 # D6 · Trash: long-press and swipe both open Delete permanently for that one item; Restore folds the row and plays
 # success; Empty deletes what it counts and leaves the empty state.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D6-Trash?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D6-Trash?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - longPressOn:
     id: trash-resume-junior
@@ -27,7 +27,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Delete 1 document permanently?
 - tapOn: Cancel
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn:
     text: Restore

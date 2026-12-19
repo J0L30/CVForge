@@ -1,10 +1,10 @@
 import type { RouterOutput } from "@/api/client";
 import { Directory, File, Paths } from "expo-file-system";
 import { shareAsync } from "expo-sharing";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
-import { buildMarkdown, htmlToMarkdown } from "@reactive-resume/resume/markdown";
-import { sanitizeFileName } from "@reactive-resume/utils/file";
-import { generateId, fnv1a } from "@reactive-resume/utils/string";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
+import { buildMarkdown, htmlToMarkdown } from "@cvforge/resume/markdown";
+import { sanitizeFileName } from "@cvforge/utils/file";
+import { generateId, fnv1a } from "@cvforge/utils/string";
 import { letterBackup } from "./export-model";
 import { createFileIn } from "@/data/save-file";
 import { pageRenderer } from "@/render/page-renderer";
@@ -39,7 +39,7 @@ export async function prepareExport(
 		if ("content" in document)
 			file.write([document.greeting, htmlToMarkdown(document.content), document.signOff].filter(Boolean).join("\n\n"));
 		else {
-			const { getResumeSectionTitle } = await import("@reactive-resume/pdf/section-title");
+			const { getResumeSectionTitle } = await import("@cvforge/pdf/section-title");
 			const data = getResumeExportData(document.data, "resume");
 			file.write(buildMarkdown(data, (section) => getResumeSectionTitle(data, section)));
 		}

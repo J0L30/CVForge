@@ -26,7 +26,7 @@ import * as Network from "expo-network";
 import * as SecureStore from "expo-secure-store";
 import * as WebBrowser from "expo-web-browser";
 import { useSyncExternalStore } from "react";
-import { fnv1a } from "@reactive-resume/utils/string";
+import { fnv1a } from "@cvforge/utils/string";
 import {
 	discover,
 	forgetClient,

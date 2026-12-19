@@ -1,9 +1,9 @@
-import { applicationPacketSchema, packetFillPlan } from "@reactive-resume/schema/applications/autofill";
+import { applicationPacketSchema, packetFillPlan } from "@cvforge/schema/applications/autofill";
 import {
 	captureInstallation,
 	capturePostingUrl,
 	postingCaptureSchema,
-} from "@reactive-resume/schema/applications/capture";
+} from "@cvforge/schema/applications/capture";
 const $ = (id) => document.getElementById(id);
 const status = $("status");
 let installation = null;

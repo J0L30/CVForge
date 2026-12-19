@@ -1,4 +1,4 @@
-import { savedItemDataSchema } from "@reactive-resume/schema/career";
+import { savedItemDataSchema } from "@cvforge/schema/career";
 import texts from "./storyboard-texts.json";
 export function fixtureArtifact(task: Record<string, unknown>) {
 	const prep = texts["W3-Prep"];

@@ -5,7 +5,7 @@ export default defineConfig({
 		tasks: {
 			bundle: {
 				command: "vp pack",
-				dependsOn: ["@reactive-resume/tooling#pdf:translations"],
+				dependsOn: ["@cvforge/tooling#pdf:translations"],
 				cache: {
 					input: [
 						{ auto: true },

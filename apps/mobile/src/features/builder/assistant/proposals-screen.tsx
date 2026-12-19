@@ -3,8 +3,8 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { View } from "react-native";
 import Animated from "react-native-reanimated";
-import { blockText, withEditedText, type Proposal } from "@reactive-resume/resume/proposals";
-import { wordDiff } from "@reactive-resume/resume/word-diff";
+import { blockText, withEditedText, type Proposal } from "@cvforge/resume/proposals";
+import { wordDiff } from "@cvforge/resume/word-diff";
 import { useDocumentId, useBuilderDocument } from "../share/document";
 import {
 	storyboardProposals,

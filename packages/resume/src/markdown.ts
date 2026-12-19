@@ -1,14 +1,14 @@
-import type { FactCategory } from "@reactive-resume/schema/career";
+import type { FactCategory } from "@cvforge/schema/career";
 import type {
 	CustomSection,
 	CustomSectionType,
 	LayoutPage,
 	ResumeData,
 	SectionType,
-} from "@reactive-resume/schema/resume/data";
-import { MAX_RESUME_FACT_CHARACTERS } from "@reactive-resume/schema/career";
-import { assertResumeRenderBudget, assertRichTextComplexity } from "@reactive-resume/schema/resume/limits";
-import { toSafeLink } from "@reactive-resume/utils/link";
+} from "@cvforge/schema/resume/data";
+import { MAX_RESUME_FACT_CHARACTERS } from "@cvforge/schema/career";
+import { assertResumeRenderBudget, assertRichTextComplexity } from "@cvforge/schema/resume/limits";
+import { toSafeLink } from "@cvforge/utils/link";
 import { isCoverLetterOnlyDocument } from "./export-sections";
 
 type Sections = ResumeData["sections"];

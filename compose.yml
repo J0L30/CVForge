@@ -1,4 +1,4 @@
-name: reactive_resume
+name: cvforge
 
 # Keep PostgreSQL on major 19 for new volumes. Other services track latest.
 services:
@@ -76,8 +76,8 @@ services:
       - AWS_DEFAULT_REGION=us-east-1
     entrypoint: >
       /bin/sh -c "
-        aws --endpoint-url http://seaweedfs:8333 s3api head-bucket --bucket reactive-resume 2>/dev/null ||
-        aws --endpoint-url http://seaweedfs:8333 s3 mb s3://reactive-resume
+        aws --endpoint-url http://seaweedfs:8333 s3api head-bucket --bucket cvforge 2>/dev/null ||
+        aws --endpoint-url http://seaweedfs:8333 s3 mb s3://cvforge
       "
     networks:
       - storage_network
@@ -85,8 +85,8 @@ services:
       seaweedfs:
         condition: service_healthy
 
-  reactive_resume:
-    # image: ghcr.io/reactive-resume/reactive-resume:latest
+  cvforge:
+    # image: ghcr.io/cvforge/cvforge:latest
     build:
       context: .
       dockerfile: Dockerfile

@@ -1,9 +1,9 @@
 # B3: Undo in the status line reverts the last field edit; Redo appears after an Undo and restores it.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B3-Entry?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B3-Entry?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

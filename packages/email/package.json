@@ -1,5 +1,5 @@
 {
-	"name": "@reactive-resume/email",
+	"name": "@cvforge/email",
 	"version": "0.0.0",
 	"type": "module",
 	"private": true,
@@ -16,15 +16,15 @@
 		"test:ci": "vp test run --reporter=default --reporter=github-actions --reporter=json --reporter=junit --outputFile.json=reports/vitest-results.json --outputFile.junit=reports/vitest-junit.xml --passWithNoTests"
 	},
 	"dependencies": {
-		"@reactive-resume/env": "workspace:*",
-		"@reactive-resume/utils": "workspace:*",
+		"@cvforge/env": "workspace:*",
+		"@cvforge/utils": "workspace:*",
 		"nodemailer": "^10.6.7",
 		"react": "catalog:",
 		"react-email": "^6.11.21"
 	},
 	"devDependencies": {
 		"@react-email/ui": "^6.11.21",
-		"@reactive-resume/config": "workspace:*",
+		"@cvforge/config": "workspace:*",
 		"@types/nodemailer": "^8.0.2",
 		"@types/react": "catalog:",
 		"tsrs": "catalog:",

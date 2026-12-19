@@ -1,10 +1,10 @@
 # B14 · Word failing: "Download failed. Try again." with "Download PDF instead", which picks PDF; offline, Word and
 # text are dimmed ("Connect to make this format.") while PDF and JSON stay available.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B14-Download?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B14-Download?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -20,7 +20,7 @@ appId: me.rxresu.storyboard
     visible: .pdf
     timeout: 5000
 - assertNotVisible: Download failed. Try again.
-- openLink: me.rxresu.storyboard://builder/resume-product/download?preset=offline
+- openLink: app.cvforge.storyboard://builder/resume-product/download?preset=offline
 # Word and text are dimmed (their line says "Connect to make this format."; a row's second line is an
 # accessibility hint Maestro can't read).
 - extendedWaitUntil:

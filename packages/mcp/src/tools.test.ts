@@ -4,17 +4,17 @@ import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { ORPCError } from "@orpc/server";
 import { TOOL_META } from "./tool-meta";
 
-vi.mock("@reactive-resume/api/context", () => ({
+vi.mock("@cvforge/api/context", () => ({
 	resolveUserFromRequestHeaders: vi.fn(),
 }));
 
 vi.mock("./files", () => ({ readMcpFile: vi.fn() }));
 
-vi.mock("@reactive-resume/api/features/resume/export", () => ({
+vi.mock("@cvforge/api/features/resume/export", () => ({
 	createResumePdfDownloadUrl: vi.fn(),
 }));
 
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: {
 		APP_URL: "https://example.com",
 	},
@@ -110,7 +110,7 @@ describe("registerTools", () => {
 	it("attaches and removes posting PDFs through the public MCP contract", async () => {
 		const file = new File(["%PDF-1.7"], "posting.pdf", { type: "application/pdf" });
 		const { readMcpFile } = await import("./files");
-		const { resolveUserFromRequestHeaders } = await import("@reactive-resume/api/context");
+		const { resolveUserFromRequestHeaders } = await import("@cvforge/api/context");
 		vi.mocked(resolveUserFromRequestHeaders).mockResolvedValue({ id: "owner" } as never);
 		vi.mocked(readMcpFile).mockResolvedValue(file);
 		clientMock.applications.attachDocument.mockResolvedValue({ id: "application" });

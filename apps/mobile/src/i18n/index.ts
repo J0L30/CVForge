@@ -1,7 +1,7 @@
 // Local language choices win; unconfigured devices restore the account language or follow expo-localization.
 // Catalogs are apps/mobile/locales/*.po, seeded from the web catalogs by scripts/seed-locales.mjs.
 import type { Messages } from "@lingui/core";
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { Locale } from "@cvforge/utils/locale";
 import { i18n } from "@lingui/core";
 import { getLocales } from "expo-localization";
 import Storage from "expo-sqlite/kv-store";
@@ -13,7 +13,7 @@ import {
 	isRTL,
 	localeSchema,
 	supportedLocales,
-} from "@reactive-resume/utils/locale";
+} from "@cvforge/utils/locale";
 
 const storageKey = "locale";
 let activation = 0;

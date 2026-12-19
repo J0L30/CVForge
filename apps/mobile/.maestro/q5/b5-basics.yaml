@@ -1,11 +1,11 @@
 # B5 · The email field explains a missing domain inline after the first visit, as the web does, and the message stays
 # in view above the keyboard while Return moves on to the next field; a photo chosen from the library uploads (`success`); a file that can't be read says
 # which photos work. `photo=fixture` and `photo=unreadable` stand in for the system picker.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B5-Basics?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B5-Basics?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -30,8 +30,8 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Sections
     timeout: 10000
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
-- openLink: me.rxresu.storyboard://builder/resume-product/basics?photo=fixture
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://builder/resume-product/basics?photo=fixture
 - extendedWaitUntil:
     visible: Change photo
     timeout: 10000
@@ -52,7 +52,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Sections
     timeout: 10000
-- openLink: me.rxresu.storyboard://builder/resume-product/basics?photo=unreadable
+- openLink: app.cvforge.storyboard://builder/resume-product/basics?photo=unreadable
 - extendedWaitUntil:
     visible: Change photo
     timeout: 10000

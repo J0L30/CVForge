@@ -1,9 +1,9 @@
 # Toasts pause while touched: an action toast (8 s) that is held stays past its lifetime.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

@@ -1,10 +1,10 @@
 # A1 · Welcome: Create an account opens A2 in register mode, Sign in opens A2, the quiet link opens P2 signed out;
 # Change server with an address nobody answers at says so.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -15,7 +15,7 @@ appId: me.rxresu.storyboard
 - assertVisible: Start your resume
 - assertVisible: Username
 - assertVisible: Sign up
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -25,7 +25,7 @@ appId: me.rxresu.storyboard
 - waitForAnimationToEnd
 - assertVisible: Email or username
 - assertVisible: Forgot password?
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -33,7 +33,7 @@ appId: me.rxresu.storyboard
 - tapOn: Check a resume PDF without an account
 - waitForAnimationToEnd
 - assertVisible: Choose a PDF
-- openLink: me.rxresu.storyboard://storyboard/A1-Welcome?theme=light
+- openLink: app.cvforge.storyboard://storyboard/A1-Welcome?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

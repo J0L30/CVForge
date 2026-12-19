@@ -4,10 +4,10 @@ import { createRouterClient } from "@orpc/server";
 import { symmetricDecrypt } from "better-auth/crypto";
 import { eq } from "drizzle-orm";
 import { Pool } from "pg";
-import { auth, linkAnonymousAccount, setAccountLinkHook } from "@reactive-resume/auth/config";
-import { db, withDatabasePool } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
+import { auth, linkAnonymousAccount, setAccountLinkHook } from "@cvforge/auth/config";
+import { db, withDatabasePool } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
 import { authRouter } from "./router";
 
 // Like the OAuth CI checks, this uses a disposable, migrated database, with isolated fixture tables.
@@ -363,7 +363,7 @@ describe.skipIf(!process.env.OAUTH_TEST_DATABASE_URL)("account wrapper ownership
 	const startGuest = async (id: string, credentials: { email: string; password: string }) => {
 		const authContext = await auth.$context;
 		const guest = await authContext.internalAdapter.createUser(
-			{ email: `${id}@reactive-resume.local`, name: "Guest", emailVerified: false, isAnonymous: true },
+			{ email: `${id}@cvforge.local`, name: "Guest", emailVerified: false, isAnonymous: true },
 			{ method: "anonymous" },
 		);
 		const session = await authContext.internalAdapter.createSession(guest.id);
@@ -531,7 +531,7 @@ describe.skipIf(!process.env.OAUTH_TEST_DATABASE_URL)("account wrapper ownership
 		await withDatabasePool(pool, async () => {
 			const { applicationProfileService: profiles } = await import("../application-profile/service");
 			const { reviewedAnswers: answers } = await import("../career/answers");
-			const { applicationProfileDataSchema } = await import("@reactive-resume/schema/application-profile");
+			const { applicationProfileDataSchema } = await import("@cvforge/schema/application-profile");
 			const owner = await signUpWithTwoFactor("private-link-owner");
 			const pending = await startGuest("private-link-guest", owner.credentials);
 			const guestProfile = await profiles.save(pending.guest.id, {

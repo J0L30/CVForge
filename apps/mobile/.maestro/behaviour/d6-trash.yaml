@@ -1,10 +1,10 @@
 # D6 · Trash: Empty counts exactly what it destroys by kind; tapping a row offers Restore or Delete permanently;
 # Restore puts the item back with an Open toast.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D6-Trash?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D6-Trash?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

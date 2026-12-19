@@ -2,8 +2,8 @@ import { plural, t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useRef, useState } from "react";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { cn } from "@reactive-resume/utils/style";
+import { Icon } from "@cvforge/ui/components/icon";
+import { cn } from "@cvforge/utils/style";
 import { goToScene, prefersReducedMotion, SCENE, useLanding } from "./scroll";
 import { LanguageDoorway } from "./sections";
 import { CtaLink, SignInLink } from "./ui";
@@ -61,7 +61,7 @@ export function LandingHeader({ story = true }: LandingHeaderProps) {
 					className={cn("hidden size-[30px] dark:block", night && "block")}
 				/>
 				{/* The wordmark stays in the DOM for screen readers and crawlers; the logomark is what shows. */}
-				<span className="sr-only">Reactive Resume</span>
+				<span className="sr-only">CVForge</span>
 			</a>
 
 			{story && (
@@ -142,10 +142,10 @@ function GithubLink() {
 
 	const label =
 		stars == null
-			? t`Star Reactive Resume on GitHub`
+			? t`Star CVForge on GitHub`
 			: plural(stars, {
-					one: "Star Reactive Resume on GitHub, # star",
-					other: "Star Reactive Resume on GitHub, # stars",
+					one: "Star CVForge on GitHub, # star",
+					other: "Star CVForge on GitHub, # stars",
 				});
 
 	return (

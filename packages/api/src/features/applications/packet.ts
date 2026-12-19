@@ -1,14 +1,14 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { ApplicationPacket, PacketSelection } from "@reactive-resume/schema/applications/autofill";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { ApplicationPacket, PacketSelection } from "@cvforge/schema/applications/autofill";
 import { createHash, createHmac } from "node:crypto";
 import { ORPCError } from "@orpc/server";
 import { and, eq } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as tables from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
-import { packetReviewSchema } from "@reactive-resume/schema/applications/autofill";
+import { db } from "@cvforge/db/client";
+import * as tables from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
+import { buildMarkdown } from "@cvforge/resume/markdown";
+import { packetReviewSchema } from "@cvforge/schema/applications/autofill";
 import { consumePdfExportLimit } from "../../middleware/rate-limit";
 import { applicationProfileService } from "../application-profile/service";
 import { reviewedAnswers } from "../career/answers";
@@ -253,7 +253,7 @@ export const applicationPackets = {
 				});
 			}
 			return {
-				format: "reactive-resume-application-packet",
+				format: "cvforge-application-packet",
 				version: 1,
 				approvedAt: new Date().toISOString(),
 				review: captured.review,

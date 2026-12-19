@@ -1,7 +1,7 @@
 {
 	"$schema": "https://mintlify.com/docs.json",
 	"theme": "mint",
-	"name": "Reactive Resume",
+	"name": "CVForge",
 	"favicon": "/favicon.svg",
 	"description": "A privacy-minded resume builder that is customizable, portable, open-source, and free to use.",
 	"redirects": [
@@ -205,23 +205,23 @@
 					{
 						"group": "Comparisons",
 						"pages": [
-							"comparisons/reactive-resume-vs-canva",
-							"comparisons/reactive-resume-vs-adobe-express",
-							"comparisons/reactive-resume-vs-overleaf",
-							"comparisons/reactive-resume-vs-resume-com",
-							"comparisons/reactive-resume-vs-myperfectresume",
-							"comparisons/reactive-resume-vs-resume-now",
-							"comparisons/reactive-resume-vs-resume-io",
-							"comparisons/reactive-resume-vs-zety",
-							"comparisons/reactive-resume-vs-kickresume",
-							"comparisons/reactive-resume-vs-resumegemini",
-							"comparisons/reactive-resume-vs-jobscan",
-							"comparisons/reactive-resume-vs-resumod",
-							"comparisons/reactive-resume-vs-rezi",
-							"comparisons/reactive-resume-vs-careercircle",
-							"comparisons/reactive-resume-vs-novoresume",
-							"comparisons/reactive-resume-vs-livecareer",
-							"comparisons/reactive-resume-vs-freesumes"
+							"comparisons/cvforge-vs-canva",
+							"comparisons/cvforge-vs-adobe-express",
+							"comparisons/cvforge-vs-overleaf",
+							"comparisons/cvforge-vs-resume-com",
+							"comparisons/cvforge-vs-myperfectresume",
+							"comparisons/cvforge-vs-resume-now",
+							"comparisons/cvforge-vs-resume-io",
+							"comparisons/cvforge-vs-zety",
+							"comparisons/cvforge-vs-kickresume",
+							"comparisons/cvforge-vs-resumegemini",
+							"comparisons/cvforge-vs-jobscan",
+							"comparisons/cvforge-vs-resumod",
+							"comparisons/cvforge-vs-rezi",
+							"comparisons/cvforge-vs-careercircle",
+							"comparisons/cvforge-vs-novoresume",
+							"comparisons/cvforge-vs-livecareer",
+							"comparisons/cvforge-vs-freesumes"
 						]
 					},
 					{
@@ -287,7 +287,7 @@
 			"anchors": [
 				{
 					"icon": "link",
-					"anchor": "Reactive Resume",
+					"anchor": "CVForge",
 					"href": "https://rxresu.me"
 				},
 				{

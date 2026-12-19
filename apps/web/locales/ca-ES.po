@@ -1824,8 +1824,8 @@ msgid "{stage} · not applied yet"
 msgstr "{stage} · encara sense candidatura"
 
 #: src/features/homepage/header.tsx
-msgid "{stars, plural, one {Star Reactive Resume on GitHub, # star} other {Star Reactive Resume on GitHub, # stars}}"
-msgstr "{stars, plural, one {Doneu una estrella a Reactive Resume a GitHub, # estrella} other {Doneu una estrella a Reactive Resume a GitHub, # estrelles}}"
+msgid "{stars, plural, one {Star CVForge on GitHub, # star} other {Star CVForge on GitHub, # stars}}"
+msgstr "{stars, plural, one {Doneu una estrella a CVForge a GitHub, # estrella} other {Doneu una estrella a CVForge a GitHub, # estrelles}}"
 
 #: src/features/documents/page-navigation.tsx
 msgid "{start}–{end} of {total}"
@@ -2129,8 +2129,8 @@ msgid "A accepts and R rejects the focused edit. ↑ and ↓ move between edits.
 msgstr "A accepta i R rebutja l'edició enfocada. ↑ i ↓ es mouen entre edicions."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
-msgid "A backup of this letter. Imports back into Reactive Resume as a letter."
-msgstr "Una còpia de seguretat d'aquesta carta. Torna a importar a Reactive Resume com a carta."
+msgid "A backup of this letter. Imports back into CVForge as a letter."
+msgstr "Una còpia de seguretat d'aquesta carta. Torna a importar a CVForge com a carta."
 
 #: src/routes/builder/$resumeId/-components/design-panel.tsx
 msgid "A bullet"
@@ -2145,8 +2145,8 @@ msgid "A comfortable length, and it fits on one page."
 msgstr "Una llargada còmoda i encaixa en una pàgina."
 
 #: src/features/resume/share/download-tab.tsx
-msgid "A complete backup. Imports back into Reactive Resume."
-msgstr "Una còpia de seguretat completa. Es pot tornar a importar a Reactive Resume."
+msgid "A complete backup. Imports back into CVForge."
+msgstr "Una còpia de seguretat completa. Es pot tornar a importar a CVForge."
 
 #: src/features/career/workspace/practise.tsx
 msgid "A connection bills speech separately and may use tokens on your account. Your browser's speech is free, but its maker may process the audio. The server keeps transcripts, never recordings."
@@ -2458,8 +2458,8 @@ msgid "About 90 seconds when spoken"
 msgstr "Uns 90 segons en veu alta"
 
 #: src/features/settings/root.tsx
-msgid "About Reactive Resume"
-msgstr "Quant a Reactive Resume"
+msgid "About CVForge"
+msgstr "Quant a CVForge"
 
 #: src/features/applications/components/application-detail-sheet.tsx
 msgid "About the job"
@@ -3653,7 +3653,7 @@ msgstr "Aprova i crea el paquet"
 msgid "Approve change"
 msgstr "Aprova el canvi"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Approve changing your {appName} email address"
 msgstr "Aprova el canvi de la teva adreça de correu de {appName}"
@@ -5503,17 +5503,17 @@ msgstr "Confirmeu la contrasenya"
 msgid "Confirm the time, link and who you'll meet. Glance at the resume and letter you sent."
 msgstr "Confirmeu l'hora, l'enllaç i amb qui us reunireu. Doneu un cop d'ull al currículum i a la carta que vau enviar."
 
-#. Email sent to a new address to finish an email change. appName: Reactive Resume
+#. Email sent to a new address to finish an email change. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this address to finish changing your {appName} email. The link works for 1 hour."
 msgstr "Confirma aquesta adreça per acabar de canviar el teu correu de {appName}. L'enllaç funciona durant 1 hora."
 
-#. Verification email. appName: Reactive Resume
+#. Verification email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm this is your email address for {appName}. The link works for 1 hour."
 msgstr "Confirma que aquesta és la teva adreça de correu de {appName}. L'enllaç funciona durant 1 hora."
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Confirm your new {appName} email address"
 msgstr "Confirma la teva nova adreça de correu de {appName}"
@@ -6326,8 +6326,8 @@ msgid "Couldn't propose these edits: {0}"
 msgstr "No s'han pogut proposar aquestes modificacions: {0}"
 
 #: src/libs/error-message.ts
-msgid "Couldn't reach Reactive Resume. Check your internet connection, then try again."
-msgstr "No s'ha pogut contactar amb Reactive Resume. Comprova la connexió a internet i torna-ho a provar."
+msgid "Couldn't reach CVForge. Check your internet connection, then try again."
+msgstr "No s'ha pogut contactar amb CVForge. Comprova la connexió a internet i torna-ho a provar."
 
 #: src/features/documents/import/use-resume-import.ts
 msgid "Couldn't reach the AI provider. Try again in a moment."
@@ -8124,8 +8124,8 @@ msgid "Edit interview…"
 msgstr "Edita l'entrevista..."
 
 #: src/features/ats-checker/checker.tsx
-msgid "Edit it in Reactive Resume"
-msgstr "Edita'l a Reactive Resume"
+msgid "Edit it in CVForge"
+msgstr "Edita'l a CVForge"
 
 #: src/components/input/chip-input.tsx
 msgid "Edit keyword"
@@ -8617,8 +8617,8 @@ msgid "Exactly the minimum"
 msgstr "Exactament el mínim"
 
 #: src/features/homepage/sections.tsx
-msgid "Exchange resume feedback, ask questions, and help shape Reactive Resume with the community."
-msgstr "Intercanvia opinions sobre currículums, fes preguntes i ajuda a donar forma a Reactive Resume amb la comunitat."
+msgid "Exchange resume feedback, ask questions, and help shape CVForge with the community."
+msgstr "Intercanvia opinions sobre currículums, fes preguntes i ajuda a donar forma a CVForge amb la comunitat."
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -9218,8 +9218,8 @@ msgid "For portals and recruiters that ask for Word. Simpler layout."
 msgstr "Per a portals i reclutadors que demanen Word. Disseny més senzill."
 
 #: src/features/auth/email-text.ts
-msgid "For security, only use links from emails sent by Reactive Resume."
-msgstr "Per seguretat, utilitza només enllaços de correus enviats per Reactive Resume."
+msgid "For security, only use links from emails sent by CVForge."
+msgstr "Per seguretat, utilitza només enllaços de correus enviats per CVForge."
 
 #: src/features/career/workspace/debrief.tsx
 msgid "For the next round:"
@@ -9296,12 +9296,12 @@ msgid "Found for “{0}” · posting checked {1}"
 msgstr "Trobat per a «{0}» · anunci comprovat {1}"
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Els enllaços d'anuncis trobats els llegeixen Reactive Resume i els llocs que es llegeixen."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Els enllaços d'anuncis trobats els llegeixen CVForge i els llocs que es llegeixen."
 
 #: src/libs/orpc/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Els enllaços d'anuncis trobats els llegeixen Reactive Resume i, si cal, {reader} i els llocs que es llegeixen. El lector pot cobrar."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Els enllaços d'anuncis trobats els llegeixen CVForge i, si cal, {reader} i els llocs que es llegeixen. El lector pot cobrar."
 
 #: src/features/applications/components/add-application-dialog.tsx
 msgid "Found the role and company on the page. Review the details before saving."
@@ -9580,8 +9580,8 @@ msgstr "Ves al tauler"
 
 #: src/features/feedback/review-page.tsx
 #: src/features/resume/share/web-page-text.ts
-msgid "Go to Reactive Resume"
-msgstr "Ves a Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Ves a CVForge"
 
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
@@ -9596,8 +9596,8 @@ msgstr "Es publica a {0} quan publiquis."
 
 #: src/features/resume/share/download-menu.tsx
 #: src/features/resume/share/download-tab.tsx
-msgid "Good luck out there. Reactive Resume stays free because people chip in."
-msgstr "Molta sort per aquí. Reactive Resume es manté gratuïta perquè la gent entra."
+msgid "Good luck out there. CVForge stays free because people chip in."
+msgstr "Molta sort per aquí. CVForge es manté gratuïta perquè la gent entra."
 
 #. Authentication provider display name in account settings
 #. Brand name label for Google social sign-in button
@@ -10443,8 +10443,8 @@ msgid "Is equity part of the offer?"
 msgstr "L'oferta inclou accions?"
 
 #: src/features/homepage/faq.tsx
-msgid "Is Reactive Resume really free?"
-msgstr "Reactive Resume és realment gratuït?"
+msgid "Is CVForge really free?"
+msgstr "CVForge és realment gratuït?"
 
 #: src/features/career/offers.tsx
 msgid "Is there a bonus, and what does it depend on?"
@@ -11419,12 +11419,12 @@ msgid "Link a fact to practice this story"
 msgstr "Vincula un fet per practicar aquesta història"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume (recommended)"
-msgstr "Enllaça un Reactive Resume (recomanat)"
+msgid "Link a CVForge (recommended)"
+msgstr "Enllaça un CVForge (recomanat)"
 
 #: src/features/applications/components/application-form-sheet.tsx
-msgid "Link a Reactive Resume to use a fit check against each requirement and tailoring."
-msgstr "Enllaça un currículum de Reactive Resume per fer una comprovació d'encaix amb cada requisit i per adaptar-lo."
+msgid "Link a CVForge to use a fit check against each requirement and tailoring."
+msgstr "Enllaça un currículum de CVForge per fer una comprovació d'encaix amb cada requisit i per adaptar-lo."
 
 #: src/features/resume/editor/write/basics-card.tsx
 #: src/features/resume/editor/write/rich-text-editor-field.tsx
@@ -11816,12 +11816,12 @@ msgid "Made {0} of {1} public. Letters have no public link, and locked documents
 msgstr "S'han fet públics {0} de {1}. Les cartes no tenen enllaç públic i els documents bloquejats no es modifiquen."
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume"
-msgstr "Fet amb Reactive Resume"
+msgid "Made with CVForge"
+msgstr "Fet amb CVForge"
 
 #: src/features/resume/share/web-page-text.ts
-msgid "Made with Reactive Resume, free and open source"
-msgstr "Fet amb Reactive Resume, de codi obert i gratuït"
+msgid "Made with CVForge, free and open source"
+msgstr "Fet amb CVForge, de codi obert i gratuït"
 
 #: src/dialogs/resume/template/data.ts
 msgctxt "Template style tag"
@@ -13298,7 +13298,7 @@ msgstr "No s'ha trobat cap secció d'experiència laboral."
 msgid "No. {number} · {name}"
 msgstr "Núm. {number} · {name}"
 
-#. Receipt line amount for something Reactive Resume doesn't have, e.g. ads.
+#. Receipt line amount for something CVForge doesn't have, e.g. ads.
 #: src/features/assistant/tool-approvals.tsx
 #: src/features/homepage/sections.tsx
 msgid "none"
@@ -14758,8 +14758,8 @@ msgid "PDF, JSON and LinkedIn files import on this device without it."
 msgstr "Els fitxers PDF, JSON i de LinkedIn s'importen en aquest dispositiu sense això."
 
 #: src/features/homepage/faq.tsx
-msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any Reactive Resume, including one you host yourself, so your data is never locked in."
-msgstr "PDF, Word (DOCX), Markdown i JSON. L'exportació JSON torna a importar a qualsevol Reactive Resume, inclòs un que allotjeu vosaltres mateixos, de manera que les vostres dades no es tanquen mai."
+msgid "PDF, Word (DOCX), Markdown and JSON. The JSON export imports back into any CVForge, including one you host yourself, so your data is never locked in."
+msgstr "PDF, Word (DOCX), Markdown i JSON. L'exportació JSON torna a importar a qualsevol CVForge, inclòs un que allotjeu vosaltres mateixos, de manera que les vostres dades no es tanquen mai."
 
 #: src/features/documents/documents-page.tsx
 #: src/features/documents/import/import-page.tsx
@@ -15695,16 +15695,16 @@ msgstr "Re: Senior Product Designer"
 
 #: src/features/settings/root.tsx
 #: src/routes/dashboard/settings/route.tsx
-msgid "Reactive Resume {__APP_VERSION__} · MIT"
-msgstr "Reactive Resume {__APP_VERSION__} · MIT"
+msgid "CVForge {__APP_VERSION__} · MIT"
+msgstr "CVForge {__APP_VERSION__} · MIT"
 
 #: src/features/homepage/sections.tsx
-msgid "Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
-msgstr "Reactive Resume és de codi obert amb la llicència MIT. Amruth Pillai i una comunitat de col·laboradors el mantenen en marxa, i les donacions paguen l'allotjament i el desenvolupament. No hi ha cap pla de pagament."
+msgid "CVForge is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier."
+msgstr "CVForge és de codi obert amb la llicència MIT. Amruth Pillai i una comunitat de col·laboradors el mantenen en marxa, i les donacions paguen l'allotjament i el desenvolupament. No hi ha cap pla de pagament."
 
 #: src/features/settings/preferences.tsx
-msgid "Reactive Resume is translated by volunteers."
-msgstr "Reactive Resume el tradueixen voluntaris."
+msgid "CVForge is translated by volunteers."
+msgstr "CVForge el tradueixen voluntaris."
 
 #: src/features/applications/components/add-application-dialog.tsx
 #: src/features/applications/components/application-detail-sheet.tsx
@@ -16633,7 +16633,7 @@ msgstr "Restableix la contrasenya"
 msgid "Reset width"
 msgstr "Restableix l'amplada"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Reset your {appName} password"
 msgstr "Restableix la teva contrasenya de {appName}"
@@ -18482,8 +18482,8 @@ msgid "Show"
 msgstr "Mostra"
 
 #: src/features/resume/share/share-panel.tsx
-msgid "Show “Made with Reactive Resume”"
-msgstr "Mostra «Fet amb Reactive Resume»"
+msgid "Show “Made with CVForge”"
+msgstr "Mostra «Fet amb CVForge»"
 
 #. placeholder {0}: i18n.number(Math.min(remaining, COLUMN_PAGE_SIZE))
 #: src/features/applications/components/board.tsx
@@ -18973,7 +18973,7 @@ msgstr "Part del text està girat."
 msgid "Some uploaded files were skipped. Check upload-manifest.json in the archive."
 msgstr "S'han omès alguns fitxers pujats. Consulta upload-manifest.json dins de l'arxiu."
 
-#. Email change approval. appName: Reactive Resume; previousEmail and newEmail are email addresses
+#. Email change approval. appName: CVForge; previousEmail and newEmail are email addresses
 #: src/features/auth/email-text.ts
 msgid "Someone asked to change your {appName} email from {previousEmail} to {newEmail}."
 msgstr "Algú ha demanat canviar el teu correu de {appName} de {previousEmail} a {newEmail}."
@@ -19167,8 +19167,8 @@ msgid "Standard section headings"
 msgstr "Encapçalaments de secció estàndard"
 
 #: src/features/homepage/header.tsx
-msgid "Star Reactive Resume on GitHub"
-msgstr "Estrella Reactive Resume a GitHub"
+msgid "Star CVForge on GitHub"
+msgstr "Estrella CVForge a GitHub"
 
 #: src/features/homepage/sections.tsx
 msgid "Stars on GitHub"
@@ -20829,8 +20829,8 @@ msgid "This file isn't a readable image. Choose a PNG, JPEG, WebP or GIF photo."
 msgstr "Aquest fitxer no és una imatge llegible. Tria una foto PNG, JPEG, WebP o GIF."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This file type can't be imported. Use a PDF, Word, Reactive Resume or JSON Resume file, or a LinkedIn export (.zip)."
-msgstr "Aquest tipus de fitxer no es pot importar. Utilitzeu un fitxer PDF, Word, Reactive Resume o JSON Resume o una exportació LinkedIn (.zip)."
+msgid "This file type can't be imported. Use a PDF, Word, CVForge or JSON Resume file, or a LinkedIn export (.zip)."
+msgstr "Aquest tipus de fitxer no es pot importar. Utilitzeu un fitxer PDF, Word, CVForge o JSON Resume o una exportació LinkedIn (.zip)."
 
 #: src/features/ats-checker/messages.ts
 msgid "This file uses a lot of different fonts."
@@ -20861,8 +20861,8 @@ msgid "This is not a common resume page size."
 msgstr "Aquesta no és una mida de pàgina habitual per a un currículum."
 
 #: src/features/documents/import/use-resume-import.ts
-msgid "This JSON isn't a Reactive Resume or JSON Resume file."
-msgstr "Aquest JSON no és un fitxer de Reactive Resume ni de JSON Resume."
+msgid "This JSON isn't a CVForge or JSON Resume file."
+msgstr "Aquest JSON no és un fitxer de CVForge ni de JSON Resume."
 
 #: src/routes/builder/letter/-components/download-sheet.tsx
 msgid "This letter and “{resumeName}” as two PDFs, named to match."
@@ -21360,8 +21360,8 @@ msgid "Track a job you're applying to and link the resume you sent."
 msgstr "Fes un seguiment de la feina a la qual estàs sol·licitant i enllaça el currículum que has enviat."
 
 #: src/features/applications/components/insights-view.tsx
-msgid "Tracked using Reactive Resume"
-msgstr "Seguiment fet amb Reactive Resume"
+msgid "Tracked using CVForge"
+msgstr "Seguiment fet amb CVForge"
 
 #: src/features/homepage/sections.tsx
 msgid "Tracking"
@@ -21628,8 +21628,8 @@ msgid "Two offers, each in its own currency and pay period."
 msgstr "Dues ofertes, cadascuna en la seva moneda i període de pagament."
 
 #: src/features/auth/layout.tsx
-msgid "Two resumes made with Reactive Resume"
-msgstr "Dos currículums fets amb Reactive Resume"
+msgid "Two resumes made with CVForge"
+msgstr "Dos currículums fets amb CVForge"
 
 #: src/features/resume/editor/design/entries-group.tsx
 msgid "Two rows: company, then position"
@@ -22339,7 +22339,7 @@ msgstr "Verifica-ho allà i torna-ho a provar."
 msgid "Verify your email"
 msgstr "Verifica el teu correu"
 
-#. Email preview text. appName: Reactive Resume
+#. Email preview text. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "Verify your email for {appName}"
 msgstr "Verifica el teu correu de {appName}"
@@ -22524,7 +22524,7 @@ msgstr "Maneres d'entrar sense IA"
 msgid "WCAG 2.1 AA"
 msgstr "WCAG 2.1 AA"
 
-#. Password reset email. appName: Reactive Resume
+#. Password reset email. appName: CVForge
 #: src/features/auth/email-text.ts
 msgid "We received a request to reset your {appName} password."
 msgstr "Hem rebut una sol·licitud per restablir la teva contrasenya de {appName}."
@@ -23384,12 +23384,12 @@ msgid "Yes. Every job you track gets its own workspace: check your fit against t
 msgstr "Sí. Cada feina de la qual feu el seguiment té el seu propi espai de treball: comproveu el vostre encaix amb l'anunci, redacteu respostes a partir d'històries que heu escrit una vegada, obteniu un pla breu abans de l'entrevista, assageu en veu alta amb comentaris i feu balanç després. Quan arribin ofertes, compareu-les una al costat de l'altra. L'orientació fa servir la vostra pròpia clau d'IA; la comparació no en necessita cap."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a Reactive Resume export, then pick up where it left off. With an AI provider set up, Word documents work too."
-msgstr "Sí. Importeu una exportació PDF, una exportació de dades LinkedIn, un fitxer JSON Resume o una exportació Reactive Resume i, a continuació, repreneu-ho on ho va deixar. Amb un proveïdor d'IA configurat, els documents Word també funcionen."
+msgid "Yes. Import a PDF, a LinkedIn data export, a JSON Resume file or a CVForge export, then pick up where it left off. With an AI provider set up, Word documents work too."
+msgstr "Sí. Importeu una exportació PDF, una exportació de dades LinkedIn, un fitxer JSON Resume o una exportació CVForge i, a continuació, repreneu-ho on ho va deixar. Amb un proveïdor d'IA configurat, els documents Word també funcionen."
 
 #: src/features/homepage/faq.tsx
-msgid "Yes. Reactive Resume is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
-msgstr "Sí. Reactive Resume és de codi obert sota el MIT License i s'envia com a imatge Docker, de manera que s'executa al vostre propi servidor amb la vostra pròpia base de dades i emmagatzematge."
+msgid "Yes. CVForge is open source under the MIT License and ships as a Docker image, so it runs on your own server with your own database and storage."
+msgstr "Sí. CVForge és de codi obert sota el MIT License i s'envia com a imatge Docker, de manera que s'executa al vostre propi servidor amb la vostra pròpia base de dades i emmagatzematge."
 
 #: src/features/career/coach-thread.tsx
 msgid "Yesterday"

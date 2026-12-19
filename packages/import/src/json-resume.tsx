@@ -1,9 +1,9 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { z } from "zod";
-import { getNetworkIcon } from "@reactive-resume/resume/icons";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { generateId } from "@reactive-resume/utils/string";
+import { getNetworkIcon } from "@cvforge/resume/icons";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { generateId } from "@cvforge/utils/string";
 import { toRangeDates, toSingleDates } from "./date";
 import { rethrowAsImportError, summarizeOtherIssues } from "./error";
 import { arrayToHtmlList, toHtmlDescription } from "./html";

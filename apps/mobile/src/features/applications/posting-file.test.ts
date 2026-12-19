@@ -31,8 +31,8 @@ jest.mock("expo-sharing", () => ({
 	isAvailableAsync: () => mockAvailable(),
 	shareAsync: (...args: unknown[]) => mockShare(...args),
 }));
-jest.mock("@reactive-resume/utils/file", () => ({ sanitizeFileName: (name: string) => name }));
-jest.mock("@reactive-resume/utils/http", () => ({ readResponseBytes: (...args: unknown[]) => mockReadBytes(...args) }));
+jest.mock("@cvforge/utils/file", () => ({ sanitizeFileName: (name: string) => name }));
+jest.mock("@cvforge/utils/http", () => ({ readResponseBytes: (...args: unknown[]) => mockReadBytes(...args) }));
 jest.mock("@/api/client", () => ({ privateUpload: (...args: unknown[]) => mockPrivateUpload(...args) }));
 jest.mock("@/data/client", () => ({ dataClient: {} }));
 jest.mock("@/data/fixtures", () => ({ isFake: () => false }));

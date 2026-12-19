@@ -1,7 +1,7 @@
 import { ORPCError } from "@orpc/server";
 import { isbot } from "isbot";
-import * as schema from "@reactive-resume/db/schema";
-import { getResumeExportData } from "@reactive-resume/resume/export-sections";
+import * as schema from "@cvforge/db/schema";
+import { getResumeExportData } from "@cvforge/resume/export-sections";
 import {
 	assertCanView,
 	isOwner,

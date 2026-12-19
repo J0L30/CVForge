@@ -1,11 +1,11 @@
 import type { EditableFields } from "../../dto/application";
 import type { DocumentFilters, DocumentSummary } from "../../dto/documents";
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import type { SQL } from "drizzle-orm";
 import { ORPCError } from "@orpc/client";
 import { and, asc, count, eq, gte, inArray, isNotNull, isNull, lt, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
 import { activeApplications } from "../applications/access";
 import { applicationService, insertApplication } from "../applications/service";
 import { coverLetterService } from "../cover-letters/service";

@@ -1,9 +1,9 @@
 # C3 · + opens Add a fact: one text field and a group picker; Save adds the fact under its group.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/C3-Facts?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C3-Facts?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

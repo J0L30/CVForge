@@ -1,7 +1,7 @@
 jest.mock("uuid", () => ({ validate: () => false, v5: () => "test-id", v7: () => "test-id" }));
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { coverLetterSchema, coverLetterDocumentSchema } from "@reactive-resume/schema/cover-letter/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { coverLetterSchema, coverLetterDocumentSchema } from "@cvforge/schema/cover-letter/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { differsOnlyInFileName, letterBackup, resumeExportName, savedResumeFileName } from "./export-model";
 
 test("letter backup round trips content and design without account or source identifiers", () => {

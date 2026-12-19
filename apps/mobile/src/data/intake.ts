@@ -1,7 +1,7 @@
 import type { DocumentPickerAsset } from "expo-document-picker";
 import { t } from "@lingui/core/macro";
 import { Directory, File, Paths } from "expo-file-system";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { activeDataScope } from "./scope";
 import Storage from "./storage";
 

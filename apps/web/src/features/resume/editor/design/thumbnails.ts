@@ -1,11 +1,11 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import type { QueryClient } from "@tanstack/react-query";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect } from "react";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { fnv1a } from "@reactive-resume/utils/string";
+import { buildMarkdown } from "@cvforge/resume/markdown";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { fnv1a } from "@cvforge/utils/string";
 import { createResumePdfBlob } from "@/features/resume/export/pdf-document";
 import { createPdfFirstPageImage, releaseThumbnailUrls } from "@/features/resume/preview/pdf-thumbnail";
 import { enqueueThumbnailRender } from "@/features/resume/preview/resume-thumbnail.shared";

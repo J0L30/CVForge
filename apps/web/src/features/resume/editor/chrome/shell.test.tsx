@@ -5,12 +5,12 @@ import { afterEach, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { I18nProvider } from "@lingui/react";
 import { useState } from "react";
-import { Tabs } from "@reactive-resume/ui/components/tabs";
+import { Tabs } from "@cvforge/ui/components/tabs";
 import { EditorFrame, PanelResizer } from "./shell";
 import { useEditorStore } from "@/features/resume/editor/store";
 
 vi.mock("@/features/assistant/dock", () => ({ AssistantOverlay: () => null }));
-vi.mock("@reactive-resume/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "desktop" }));
+vi.mock("@cvforge/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "desktop" }));
 
 function Harness({ initial, onCommit }: { initial: number; onCommit?: ((width: number) => void) | undefined }) {
 	const [width, setWidth] = useState(initial);

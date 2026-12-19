@@ -1,6 +1,6 @@
 // J1 List, J2 Board and J3 Calendar: the Applications tab, one view at a time under a three-option segmented
 // control. The content crossfades (d2) when the view changes; Segmented plays `selection`.
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
 import { useQueryClient } from "@tanstack/react-query";
 import { useLocalSearchParams, useRouter } from "expo-router";

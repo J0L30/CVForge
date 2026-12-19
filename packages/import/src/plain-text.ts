@@ -1,8 +1,8 @@
-import type { ResumeData, SectionType } from "@reactive-resume/schema/resume/data";
-import { parseResumeData } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { parsePeriod, parseSingleDate } from "@reactive-resume/schema/resume/period";
-import { generateId } from "@reactive-resume/utils/string";
+import type { ResumeData, SectionType } from "@cvforge/schema/resume/data";
+import { parseResumeData } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { parsePeriod, parseSingleDate } from "@cvforge/schema/resume/period";
+import { generateId } from "@cvforge/utils/string";
 import { BULLET_PATTERN, toHtmlBlocks as toHtml } from "./html";
 
 type SectionKey = SectionType | "summary";

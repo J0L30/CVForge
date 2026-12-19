@@ -1,14 +1,14 @@
 import z from "zod";
-import { COVER_LETTER_VERSION_KINDS } from "@reactive-resume/db/schema";
-import { aiOperationIdsSchema, aiUsageSummarySchema } from "@reactive-resume/schema/ai-usage";
+import { COVER_LETTER_VERSION_KINDS } from "@cvforge/db/schema";
+import { aiOperationIdsSchema, aiUsageSummarySchema } from "@cvforge/schema/ai-usage";
 import {
 	coverLetterContentSchema,
 	coverLetterDocumentSchema,
 	coverLetterLayoutSchema,
 	coverLetterSchema,
 	coverLetterStyleSchema,
-} from "@reactive-resume/schema/cover-letter/data";
-import { templateSchema } from "@reactive-resume/schema/templates";
+} from "@cvforge/schema/cover-letter/data";
+import { templateSchema } from "@cvforge/schema/templates";
 import { paginationShape } from "../pagination";
 import { proposalApplicationsSchema, proposalSafetySchema } from "./proposals";
 

@@ -29,7 +29,7 @@ jest.mock("@/render/page-renderer", () => ({
 	pageRenderer: { render: jest.fn(async () => ({ pdfFile: "file:///sample.pdf" })) },
 }));
 import { act, renderHook } from "@testing-library/react-native";
-import { pendingOpportunities } from "@reactive-resume/schema/career-schedule";
+import { pendingOpportunities } from "@cvforge/schema/career-schedule";
 import { completeStep, undoStep, isStepComplete, interviewCalendar, hadNoResponse } from "./application-tools";
 import { atsSampleFile } from "./ats-sample";
 import { validatePhoto, useImprove } from "./builder";

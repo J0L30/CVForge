@@ -6,14 +6,14 @@ import type { InferRouterInputs, InferRouterOutputs, RouterClient } from "@orpc/
 // The server router is a type-only peer dependency, so the runtime:server deny rule for app:mobile still holds;
 // the mobile override in the root vite.config.ts rejects value imports from it.
 // @boundaries-ignore type-only import of the server router
-import type router from "@reactive-resume/api/routers";
-import type { DeferredFetch } from "@reactive-resume/utils/deferred-request";
+import type router from "@cvforge/api/routers";
+import type { DeferredFetch } from "@cvforge/utils/deferred-request";
 import { createORPCClient, onError } from "@orpc/client";
 import { RPCLink } from "@orpc/client/fetch";
 import { createTanstackQueryUtils } from "@orpc/tanstack-query";
 import { fetch as expoFetch } from "expo/fetch";
-import { prepareRequest } from "@reactive-resume/utils/deferred-request";
-import { privateUploadUrl } from "@reactive-resume/utils/http";
+import { prepareRequest } from "@cvforge/utils/deferred-request";
+import { privateUploadUrl } from "@cvforge/utils/http";
 import { authorizeAiRequest } from "./ai-consent";
 import { getAccountScope, getCredentials, recoverFromUnauthorized, rejectCredentials } from "@/auth/session";
 import { timeZone } from "@/data/clock";

@@ -6,7 +6,7 @@ import { useLingui } from "@lingui/react/macro";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { View } from "react-native";
-import { applicationProfileDataSchema } from "@reactive-resume/schema/application-profile";
+import { applicationProfileDataSchema } from "@cvforge/schema/application-profile";
 import { emptyProfile, fromFields, type ProfileData, type ProfileFields, toFields } from "./profile-fields";
 import { useStoryboardView } from "./storyboard-view";
 import { useDataActions, useProfile } from "@/data";

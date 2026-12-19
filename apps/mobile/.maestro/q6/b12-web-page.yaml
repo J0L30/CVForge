@@ -1,11 +1,11 @@
 # B12 · An address another resume uses is refused ("Another of your resumes uses this address."); a valid one saves
 # on blur; Primary resume asks first; a password can be removed after asking; a failing write says "Couldn't update
 # sharing. Try again." and the switch stays as saved.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B12-WebPage?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B12-WebPage?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -44,7 +44,7 @@ appId: me.rxresu.storyboard
     visible: product-designer-alex
     timeout: 10000
 # Primary resume asks first (another resume is primary).
-- openLink: me.rxresu.storyboard://builder/resume-lumen/share/web-page
+- openLink: app.cvforge.storyboard://builder/resume-lumen/share/web-page
 - extendedWaitUntil:
     visible: Primary resume
     timeout: 10000
@@ -86,7 +86,7 @@ appId: me.rxresu.storyboard
     visible: Password removed
     timeout: 10000
 # A failing write: the switch returns to its saved state.
-- openLink: me.rxresu.storyboard://builder/resume-product/share/web-page?preset=write-fail
+- openLink: app.cvforge.storyboard://builder/resume-product/share/web-page?preset=write-fail
 - extendedWaitUntil:
     visible: Hide contact details
     timeout: 10000

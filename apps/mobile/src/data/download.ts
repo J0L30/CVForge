@@ -2,7 +2,7 @@ import type { DocumentRef } from "./lifecycle";
 import type { Directory } from "expo-file-system";
 import { t } from "@lingui/core/macro";
 import { File } from "expo-file-system";
-import { sanitizeFileName } from "@reactive-resume/utils/file";
+import { sanitizeFileName } from "@cvforge/utils/file";
 import { dataClient } from "./client";
 import { isFake } from "./fixtures";
 import { activeDataScope, assertDataScope } from "./scope";

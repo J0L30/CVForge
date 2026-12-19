@@ -4,8 +4,8 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vite-
 import { createRouterClient } from "@orpc/server";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import { createCoverLetterResumeData } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { createCoverLetterResumeData } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { truncateCascade } from "../../test-database";
 import { coverLettersRouter } from "./router";
 import { coverLetterService as service } from "./service";
@@ -14,7 +14,7 @@ const fixture = vi.hoisted(() => ({
 	db: undefined as ReturnType<typeof drizzle> | undefined,
 	pool: undefined as Pool | undefined,
 }));
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
@@ -329,7 +329,7 @@ describe.skipIf(!process.env.COVER_LETTER_TEST_DATABASE_URL)("cover-letter owned
 	it("saves structural proposal snapshots and their explicit Undo/Redo through the resume router", async () => {
 		const { crudRouter } = await import("../resume/crud");
 		const { documentView, loadDocument, resolveDocumentEdits } = await import("../agent/document");
-		const { createEntry } = await import("@reactive-resume/resume/entries");
+		const { createEntry } = await import("@cvforge/resume/entries");
 		const { buildAgentTools } = await import("../agent/tools");
 		const { pruneAgentModelContext } = await import("../agent/context");
 		const { ToolLoopAgent, isStepCount, convertToModelMessages } = await import("ai");
@@ -353,7 +353,7 @@ describe.skipIf(!process.env.COVER_LETTER_TEST_DATABASE_URL)("cover-letter owned
 		seeded.metadata.notes = "PRIVATE_NOTES";
 		seeded.picture.url = "https://fictional.invalid/PRIVATE_PICTURE";
 		await getPool().query("UPDATE resume SET data=$1 WHERE id='alice-resume'", [seeded]);
-		const { applyResumeProposals } = await import("@reactive-resume/resume/proposals");
+		const { applyResumeProposals } = await import("@cvforge/resume/proposals");
 		const document = await loadDocument("alice", { kind: "resume", id: "alice-resume" });
 		if (!document.resume) throw new Error("Missing resume");
 		const original = structuredClone(document.resume);

@@ -1,12 +1,12 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import type { SQL } from "drizzle-orm";
 import type { SelectedFields } from "drizzle-orm/pg-core";
 import type { SelectResultFields } from "drizzle-orm/query-builders/select.types";
 import { and, desc, eq, exists, gt, inArray, like, ne, or, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { isValidSlug, MAX_SLUG_LENGTH } from "@reactive-resume/schema/resume/slug";
-import { slugifyStem } from "@reactive-resume/utils/slug";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { isValidSlug, MAX_SLUG_LENGTH } from "@cvforge/schema/resume/slug";
+import { slugifyStem } from "@cvforge/utils/slug";
 import { isLive } from "../documents/live";
 import { ownerIsNotBanned } from "./access-policy";
 

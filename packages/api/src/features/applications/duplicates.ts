@@ -1,7 +1,7 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import { ORPCError } from "@orpc/client";
-import * as tables from "@reactive-resume/db/schema";
-import { canonicalOpportunityUrl } from "@reactive-resume/schema/applications/posting-url";
+import * as tables from "@cvforge/db/schema";
+import { canonicalOpportunityUrl } from "@cvforge/schema/applications/posting-url";
 import { activeApplications } from "./access";
 
 export async function findTrackedPosting(

@@ -1,10 +1,10 @@
 # D1 · Documents: tap opens the editor; + opens D3; search opens D5; pull to refresh keeps the list; a search
 # with no match offers Clear filters.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -43,7 +43,7 @@ appId: me.rxresu.storyboard
     duration: 500
 - assertVisible:
     id: document-resume-lead
-- openLink: me.rxresu.storyboard://documents?q=zzzz
+- openLink: app.cvforge.storyboard://documents?q=zzzz
 - extendedWaitUntil:
     visible: No matching documents
     timeout: 10000
@@ -53,7 +53,7 @@ appId: me.rxresu.storyboard
     visible:
       id: document-resume-lead
     timeout: 10000
-- openLink: me.rxresu.storyboard://documents?state=error
+- openLink: app.cvforge.storyboard://documents?state=error
 - extendedWaitUntil:
     visible: Couldn't load your documents. Try again.
     timeout: 10000

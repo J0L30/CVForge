@@ -35,7 +35,7 @@ for (const [directory] of packages) {
 		// Mobile's API dependency supplies the router type. Oxlint restricts its imports to types.
 		if (
 			directory === "apps/mobile" &&
-			dependency === "@reactive-resume/api" &&
+			dependency === "@cvforge/api" &&
 			manifests.get(directory).peerDependencies?.[dependency]
 		)
 			continue;

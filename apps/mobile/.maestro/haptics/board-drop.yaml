@@ -1,17 +1,17 @@
 # J2: a Saved card held 500 ms lifts (`medium`); held at the board's end edge it pages (`selection` per column);
 # dropped over a new column it moves there (`rigid` and "Moved to …"). The swipe is slow so the card holds still
 # long enough to lift, and ends just inside the 48 dp edge zone.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J2-KilnSaved?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J2-KilnSaved?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - assertVisible: "Kiln Studio.*"
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - runFlow:
     when:

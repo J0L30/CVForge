@@ -24,7 +24,7 @@ const databaseName = `cloudflare_smoke_${randomBytes(8).toString("hex")}`;
 const databaseUrl = new URL(adminUrl);
 databaseUrl.pathname = `/${databaseName}`;
 const admin = new Pool({ connectionString: adminUrl.href });
-const temporary = await mkdtemp(resolve(tmpdir(), "reactive-resume-cloudflare-"));
+const temporary = await mkdtemp(resolve(tmpdir(), "cvforge-cloudflare-"));
 let harness;
 let created = false;
 let ai;
@@ -32,7 +32,7 @@ const origin = "http://localhost";
 try {
 	await admin.query(`CREATE DATABASE "${databaseName}"`);
 	created = true;
-	execFileSync("vp", ["run", "@reactive-resume/db#db:migrate"], {
+	execFileSync("vp", ["run", "@cvforge/db#db:migrate"], {
 		cwd: root,
 		env: { ...process.env, DATABASE_URL: databaseUrl.href, CLOUDFLARE: "0" },
 		stdio: "pipe",

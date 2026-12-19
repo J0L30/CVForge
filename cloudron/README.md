@@ -1,11 +1,11 @@
 # Cloudron package
 
-Installs Reactive Resume on [Cloudron](https://cloudron.io) as a community app. It runs the official image unchanged: on Cloudron (`CLOUDRON=1`), the app reads the PostgreSQL, Redis, email and OpenID Connect addon variables itself, and the image entrypoint generates `AUTH_SECRET` and `ENCRYPTION_SECRET` once in `/app/data`.
+Installs CVForge on [Cloudron](https://cloudron.io) as a community app. It runs the official image unchanged: on Cloudron (`CLOUDRON=1`), the app reads the PostgreSQL, Redis, email and OpenID Connect addon variables itself, and the image entrypoint generates `AUTH_SECRET` and `ENCRYPTION_SECRET` once in `/app/data`.
 
 Install it from the Cloudron dashboard under **App Store → Community apps** with this URL:
 
 ```
-https://raw.githubusercontent.com/reactive-resume/reactive-resume/main/cloudron/CloudronVersions.json
+https://raw.githubusercontent.com/cvforge/cvforge/main/cloudron/CloudronVersions.json
 ```
 
 ## Publish a new version
@@ -17,7 +17,7 @@ After a release image is on GHCR:
 
    ```sh
    cd cloudron
-   npx cloudron versions add --image ghcr.io/reactive-resume/reactive-resume:v<version>
+   npx cloudron versions add --image ghcr.io/cvforge/cvforge:v<version>
    npx cloudron versions verify
    ```
 

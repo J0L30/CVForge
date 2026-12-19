@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { View } from "react-native";
 import Animated from "react-native-reanimated";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
-import { pendingOpportunities } from "@reactive-resume/schema/career-schedule";
+import { pendingOpportunities } from "@cvforge/schema/career-schedule";
 import { AccountAvatar, CollectionState, DocumentPlaceholders, useOpenDocument } from "../documents/shared";
 import { zoneCity } from "../settings/PreferencesScreen";
 import { chooseHero, todaySteps } from "./model";

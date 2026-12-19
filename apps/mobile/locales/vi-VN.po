@@ -1027,8 +1027,8 @@ msgstr "Cho phép"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Cho phép {0} dùng Reactive Resume của bạn?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Cho phép {0} dùng CVForge của bạn?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Nhập một mã dự phòng đã lưu."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Nhập địa chỉ bạn sử dụng để mở Reactive Resume trong trình duyệt. Trước khi bạn tiếp tục, ứng dụng di động sẽ xác minh rằng đây là máy chủ Reactive Resume đã bật đăng nhập trên thiết bị di động."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Nhập địa chỉ bạn sử dụng để mở CVForge trong trình duyệt. Trước khi bạn tiếp tục, ứng dụng di động sẽ xác minh rằng đây là máy chủ CVForge đã bật đăng nhập trên thiết bị di động."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "Tìm thấy {0} phần"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Reactive Resume và các trang web đang được đọc xử lý."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Các liên kết tin tuyển dụng tìm được sẽ được CVForge và các trang web đang được đọc xử lý."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Các liên kết tin tuyển dụng tìm được sẽ được Reactive Resume và, khi cần, {reader} cùng các trang web đang được đọc xử lý. Trình đọc có thể tính phí."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Các liên kết tin tuyển dụng tìm được sẽ được CVForge và, khi cần, {reader} cùng các trang web đang được đọc xử lý. Trình đọc có thể tính phí."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Ghi khoảng thời gian cho mỗi vai trò và bằng cấp."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Đến Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Đến CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "Đã nhập {imported} đơn ứng tuyển. {0} hàng thiếu công ty hoặc vị trí việc làm."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Nhập lại vào Reactive Resume được"
+msgid "Imports back into CVForge"
+msgstr "Nhập lại vào CVForge được"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Chưa có đề xuất chỉnh sửa."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Không có máy chủ Reactive Resume nào trả lời tại địa chỉ này. Kiểm tra chính tả hoặc hỏi quản trị viên của bạn xem máy chủ có cho phép đăng nhập ứng dụng hay không."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Không có máy chủ CVForge nào trả lời tại địa chỉ này. Kiểm tra chính tả hoặc hỏi quản trị viên của bạn xem máy chủ có cho phép đăng nhập ứng dụng hay không."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "Dòng này đã thay đổi kể từ khi bạn hỏi nên nó không được thay thế."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Micrô đã tắt cho Reactive Resume. Nhập câu trả lời hoặc bật trong Cài đặt."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "Micrô đã tắt cho CVForge. Nhập câu trả lời hoặc bật trong Cài đặt."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

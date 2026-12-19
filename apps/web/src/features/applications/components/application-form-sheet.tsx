@@ -4,12 +4,12 @@ import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useId, useState } from "react";
-import { followUpInstant, isDateOnlyFollowUp } from "@reactive-resume/schema/applications/follow-up";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@reactive-resume/ui/components/accordion";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Label } from "@reactive-resume/ui/components/label";
+import { followUpInstant, isDateOnlyFollowUp } from "@cvforge/schema/applications/follow-up";
+import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@cvforge/ui/components/accordion";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { Label } from "@cvforge/ui/components/label";
 import {
 	Sheet,
 	SheetContent,
@@ -17,10 +17,10 @@ import {
 	SheetFooter,
 	SheetHeader,
 	SheetTitle,
-} from "@reactive-resume/ui/components/sheet";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { fromZonedDateTime } from "@reactive-resume/utils/timezone";
+} from "@cvforge/ui/components/sheet";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { fromZonedDateTime } from "@cvforge/utils/timezone";
 import { dayKey } from "../interviews";
 import { getCategoryLane, getDisplayLane, getLaneLabel, laneMoveInput } from "../lanes";
 import { applicationsListQueryKey } from "../queries";
@@ -479,7 +479,7 @@ export function ApplicationFormSheet({ open, onOpenChange, application: requeste
 						</Field>
 					)}
 
-					{/* Resume: link a live Reactive Resume (unlocks AI) or upload the exact PDF you sent. */}
+					{/* Resume: link a live CVForge (unlocks AI) or upload the exact PDF you sent. */}
 					<Field label={t`Resume`}>
 						{(id) => (
 							<div className="flex flex-col gap-2">
@@ -488,7 +488,7 @@ export function ApplicationFormSheet({ open, onOpenChange, application: requeste
 									className="w-full"
 									value={form.resumeId || null}
 									options={resumeOptions}
-									placeholder={t`Link a Reactive Resume (recommended)`}
+									placeholder={t`Link a CVForge (recommended)`}
 									showClear
 									emptyMessage={t`No resumes yet.`}
 									onValueChange={(value) => set("resumeId", value ?? "")}
@@ -499,7 +499,7 @@ export function ApplicationFormSheet({ open, onOpenChange, application: requeste
 									onChange={(value) => set("resumeFile", value)}
 								/>
 								<p className="text-xs text-ink-3">
-									<Trans>Link a Reactive Resume to use a fit check against each requirement and tailoring.</Trans>
+									<Trans>Link a CVForge to use a fit check against each requirement and tailoring.</Trans>
 								</p>
 							</div>
 						)}

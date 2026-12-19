@@ -1,8 +1,8 @@
 import type { ChatAttachment, MessageContext } from "./chat";
 import type { AssistantDocument } from "./document";
-import type { ProposeEditsOutput } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import type { Proposal } from "@reactive-resume/resume/proposals";
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { ProposeEditsOutput } from "@cvforge/ai/tools/agent-tool-contracts";
+import type { Proposal } from "@cvforge/resume/proposals";
+import type { IconName } from "@cvforge/ui/components/icon";
 import type { UIMessage } from "ai";
 import type { ReactNode } from "react";
 import { i18n } from "@lingui/core";
@@ -20,13 +20,13 @@ import {
 	citesKnowledge,
 	readPageOutputSchema,
 	tailoringAllows,
-} from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { measureOverflow } from "@reactive-resume/pdf/page-map";
-import { withEditedText } from "@reactive-resume/resume/proposals";
-import { aiOperationIds } from "@reactive-resume/schema/ai-usage";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
+} from "@cvforge/ai/tools/agent-tool-contracts";
+import { measureOverflow } from "@cvforge/pdf/page-map";
+import { withEditedText } from "@cvforge/resume/proposals";
+import { aiOperationIds } from "@cvforge/schema/ai-usage";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
 import {
 	MessageScroller,
 	MessageScrollerButton,
@@ -35,11 +35,11 @@ import {
 	MessageScrollerProvider,
 	MessageScrollerViewport,
 	useMessageScroller,
-} from "@reactive-resume/ui/components/message-scroller";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { Trace, TraceIcon, TraceLine, TraceTitle } from "@reactive-resume/ui/components/trace";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/message-scroller";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { toast } from "@cvforge/ui/components/toast";
+import { Trace, TraceIcon, TraceLine, TraceTitle } from "@cvforge/ui/components/trace";
+import { cn } from "@cvforge/utils/style";
 import { attachmentErrorMessages, attachmentPart, fileToBase64, transcriptOf } from "./chat";
 import { ChatComposer } from "./chat-chrome";
 import { AssistantMarkdown } from "./markdown";

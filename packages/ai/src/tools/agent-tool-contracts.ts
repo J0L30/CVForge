@@ -3,10 +3,10 @@
 // runtime-universal (consumed by both the API tool definitions and the web chat UI).
 import type { UIDataTypes, UIMessage } from "ai";
 import z from "zod";
-import { UNSUPPORTED_CLAIM_KINDS } from "@reactive-resume/resume/proposals";
-import { resumeChangeSchema } from "@reactive-resume/resume/structural-proposals";
-import { postingSourceSchema } from "@reactive-resume/schema/applications/data";
-import { careerStoryInputSchema } from "@reactive-resume/schema/career";
+import { UNSUPPORTED_CLAIM_KINDS } from "@cvforge/resume/proposals";
+import { resumeChangeSchema } from "@cvforge/resume/structural-proposals";
+import { postingSourceSchema } from "@cvforge/schema/applications/data";
+import { careerStoryInputSchema } from "@cvforge/schema/career";
 
 export const askUserQuestionInputSchema = z.object({
 	question: z.string().trim().min(1),

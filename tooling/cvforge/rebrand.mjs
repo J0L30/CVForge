@@ -1,7 +1,7 @@
 import { readdir, readFile, rename, stat, writeFile } from "node:fs/promises";
 import { basename, dirname, extname, join } from "node:path";
 
-// CVForge rebrand script. Rewrites the Reactive Resume brand to CVForge across the
+// CVForge rebrand script. Rewrites the CVForge brand to CVForge across the
 // repo, keeps the MIT license and upstream links intact, and writes the new logo
 // and palette. Usage: node tooling/cvforge/rebrand.mjs [--dry]
 // .github is skipped: the default GitHub token may not change workflow files.
@@ -31,15 +31,15 @@ const restore = (text) =>
 
 // Order matters. URLs are protected before the plain names are replaced.
 const RULES = [
-	["@reactive-resume/", "@cvforge/"],
-	["Reactive Resume", "CVForge"],
-	["Reactive-Resume", "CVForge"],
-	["reactive-resume", "cvforge"],
-	["reactive_resume", "cvforge"],
-	["reactiveresume", "cvforge"],
-	["rxresu.me", "cvforge.app"],
-	["me.rxresu", "app.cvforge"],
-	["rxresu", "cvforge"],
+	["@cvforge/", "@cvforge/"],
+	["CVForge", "CVForge"],
+	["CVForge", "CVForge"],
+	["cvforge", "cvforge"],
+	["cvforge", "cvforge"],
+	["cvforge", "cvforge"],
+	["cvforge.app", "cvforge.app"],
+	["app.cvforge", "app.cvforge"],
+	["cvforge", "cvforge"],
 ];
 
 const brand = (text) => {
@@ -84,8 +84,8 @@ for await (const file of walk(root)) {
 	}
 
 	// Keep the honest credit in the README.
-	if (file === join(root, "README.md") && !next.includes("Based on Reactive Resume")) {
-		next = next.replace(/^(# .+\n)/, "$1\nBased on Reactive Resume by Amruth Pillai (MIT), rebranded as CVForge.\n");
+	if (file === join(root, "README.md") && !next.includes("Based on CVForge")) {
+		next = next.replace(/^(# .+\n)/, "$1\nBased on CVForge by Amruth Pillai (MIT), rebranded as CVForge.\n");
 	}
 
 	if (next !== text) {

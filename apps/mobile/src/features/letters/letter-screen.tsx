@@ -2,7 +2,7 @@ import { t } from "@lingui/core/macro";
 import { useRouter } from "expo-router";
 import { useRef, useState } from "react";
 import { TextInput, View } from "react-native";
-import { splitBlocks, replaceBlockText } from "@reactive-resume/resume/proposals";
+import { splitBlocks, replaceBlockText } from "@cvforge/resume/proposals";
 import { useDocumentId, useLetterDocument, DocumentState } from "../builder/share/document";
 import { LetterDocument } from "../builder/shared/document";
 import { useLetterStore, letterFieldFocus, useApplication, useApplications, useDocuments, useResume } from "@/data";

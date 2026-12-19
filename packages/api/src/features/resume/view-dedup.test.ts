@@ -6,12 +6,12 @@ const mocks = vi.hoisted(() => ({
 	coordination: null as { consume: ReturnType<typeof vi.fn> } | null,
 }));
 
-vi.mock("@reactive-resume/db/redis", () => ({
+vi.mock("@cvforge/db/redis", () => ({
 	getRedis: () => mocks.redis,
 	redisKey: (...parts: string[]) => parts.join(":"),
 }));
 
-vi.mock("@reactive-resume/db/coordination", () => ({
+vi.mock("@cvforge/db/coordination", () => ({
 	getCoordination: () => mocks.coordination,
 }));
 

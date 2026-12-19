@@ -1,6 +1,6 @@
 {
-	"id": "me.rxresu.cloudronapp",
-	"title": "Reactive Resume",
+	"id": "app.cvforge.cloudronapp",
+	"title": "CVForge",
 	"tagline": "Free and open-source resume builder",
 	"description": "file://DESCRIPTION.md",
 	"changelog": "file://CHANGELOG",
@@ -28,7 +28,7 @@
 	"forumUrl": "https://github.com/reactive-resume/reactive-resume/discussions",
 	"packageUrl": "https://github.com/reactive-resume/reactive-resume/tree/main/cloudron",
 	"packagerName": "Amruth Pillai",
-	"packagerUrl": "https://github.com/reactive-resume",
+	"packagerUrl": "https://github.com/cvforge",
 	"iconUrl": "https://rxresu.me/pwa-512x512.png",
 	"tags": ["productivity", "resume", "career"],
 	"mediaLinks": [

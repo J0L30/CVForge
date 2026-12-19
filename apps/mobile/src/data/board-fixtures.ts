@@ -1,5 +1,5 @@
-import { createDefaultApplicationLanes } from "@reactive-resume/schema/applications/lanes";
-import { EMPTY_WORKSPACE, savedItemDataSchema } from "@reactive-resume/schema/career";
+import { createDefaultApplicationLanes } from "@cvforge/schema/applications/lanes";
+import { EMPTY_WORKSPACE, savedItemDataSchema } from "@cvforge/schema/career";
 import { now } from "./clock";
 import { fixtureArtifact } from "./fixture-artifacts";
 import texts from "./storyboard-texts.json";
@@ -293,7 +293,7 @@ export function completeBoardSeed(state: Row, empty: boolean) {
 		})),
 	};
 	state.connectedApps = {
-		connections: ["Claude Desktop", "Reactive Resume"].map((clientName, i) => ({
+		connections: ["Claude Desktop", "CVForge"].map((clientName, i) => ({
 			id: `connection-${i}`,
 			clientId: `client-${i}`,
 			clientName,

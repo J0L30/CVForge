@@ -1,10 +1,10 @@
-import type { CareerStoryData } from "@reactive-resume/schema/career";
+import type { CareerStoryData } from "@cvforge/schema/career";
 import { t } from "@lingui/core/macro";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { View } from "react-native";
-import { careerStoryInputSchema } from "@reactive-resume/schema/career";
-import { generateId } from "@reactive-resume/utils/string";
+import { careerStoryInputSchema } from "@cvforge/schema/career";
+import { generateId } from "@cvforge/utils/string";
 import { ResourceState, useCareerLeaveGuard } from "./shared";
 import { useApplications, useCareerActions, useCareerStories, useDataActions, useDataBackend } from "@/data";
 import {

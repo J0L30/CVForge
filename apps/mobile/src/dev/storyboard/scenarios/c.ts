@@ -2,7 +2,7 @@ import type { Scenario } from "../harness";
 // Storyboard scenarios owned by screen agent C (see PLAN.md): the builder's Edit, Design and Check screens.
 // `prepare` fills in what the storyboard draws and the shared fixture lacks (accent, type, languages, a profile, the
 // B9 findings, the B10 link) straight into the open draft, so no undo step comes of it; the save is awaited.
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { overBackdrop } from "../backdrop";
 import { useResumeStore } from "@/data";
 import { useBuilderStoryboard } from "@/features/builder/shared/storyboard";

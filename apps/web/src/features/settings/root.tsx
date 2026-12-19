@@ -3,11 +3,11 @@ import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import { useQuery } from "@tanstack/react-query";
 import { Link, useRouteContext } from "@tanstack/react-router";
-import { Avatar, AvatarFallback, AvatarImage } from "@reactive-resume/ui/components/avatar";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { getLanguageName } from "@reactive-resume/utils/locale";
-import { getInitials } from "@reactive-resume/utils/string";
+import { Avatar, AvatarFallback, AvatarImage } from "@cvforge/ui/components/avatar";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { getLanguageName } from "@cvforge/utils/locale";
+import { getInitials } from "@cvforge/utils/string";
 import { getProjectLinks } from "./project-links";
 import { List, ListRow } from "@/components/calm/list-row";
 import { RootHeader } from "@/components/calm/page";
@@ -121,9 +121,9 @@ export function SettingsRoot() {
 			</Button>
 			<footer className="mt-2 t-small text-ink-3">
 				<p>
-					<Trans>Reactive Resume {__APP_VERSION__} · MIT</Trans>
+					<Trans>CVForge {__APP_VERSION__} · MIT</Trans>
 				</p>
-				<nav aria-label={t`About Reactive Resume`} className="flex flex-wrap gap-x-4 gap-y-2 pt-1">
+				<nav aria-label={t`About CVForge`} className="flex flex-wrap gap-x-4 gap-y-2 pt-1">
 					{getProjectLinks().map((link) => (
 						<a
 							key={link.href}

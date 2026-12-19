@@ -1,6 +1,6 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
-import { createSampleResumeData } from "@reactive-resume/schema/resume/sample";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
+import { createSampleResumeData } from "@cvforge/schema/resume/sample";
 
 const comprehensiveStylesheet = {
 	languageVersion: 1,

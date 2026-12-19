@@ -1,10 +1,10 @@
 import type { CoverLetterDraftInput } from "../../dto/cover-letter";
 import { ORPCError } from "@orpc/client";
 import { streamText } from "ai";
-import { letterDraftSystemPrompt } from "@reactive-resume/ai/prompts";
-import { aiModelForTask } from "@reactive-resume/ai/task-models";
-import { initialCoverLetterLocale } from "@reactive-resume/resume/cover-letter";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
+import { letterDraftSystemPrompt } from "@cvforge/ai/prompts";
+import { aiModelForTask } from "@cvforge/ai/task-models";
+import { initialCoverLetterLocale } from "@cvforge/resume/cover-letter";
+import { buildMarkdown } from "@cvforge/resume/markdown";
 import { aiProvidersService } from "../ai-providers/service";
 import { dataBlock } from "../ai/data-block";
 import { getModel } from "../ai/service";

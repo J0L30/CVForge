@@ -1,7 +1,7 @@
 import type { RouterOutput } from "@/api/client";
 // AI provider view-model shared by S1, S5, S6 and S7: names, short failure words and the test action.
 import { t } from "@lingui/core/macro";
-import { AI_PROVIDER_DEFAULT_BASE_URLS, AI_PROVIDER_DISPLAY_NAMES, type AIProvider } from "@reactive-resume/ai/types";
+import { AI_PROVIDER_DEFAULT_BASE_URLS, AI_PROVIDER_DISPLAY_NAMES, type AIProvider } from "@cvforge/ai/types";
 
 export type Provider = RouterOutput["aiProviders"]["list"][number];
 

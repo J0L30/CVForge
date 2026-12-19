@@ -5,12 +5,12 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vite-
 import { and, eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import * as tables from "@reactive-resume/db/schema";
+import * as tables from "@cvforge/db/schema";
 import { truncateCascade } from "../../test-database";
 
 const fixture = vi.hoisted(() => ({ db: undefined as ReturnType<typeof drizzle> | undefined }));
 
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
@@ -18,12 +18,12 @@ vi.mock("@reactive-resume/db/client", () => ({
 vi.mock("./events", () => ({ publishResumeUpdated: vi.fn().mockResolvedValue(undefined) }));
 // The real link owner and its real transaction, against the test database. The Better Auth instance itself is not
 // needed for a direct call and would need a live auth secret.
-vi.mock("@reactive-resume/auth/config", async (importOriginal) => ({
+vi.mock("@cvforge/auth/config", async (importOriginal) => ({
 	...(await importOriginal<Record<string, unknown>>()),
 	auth: { $context: Promise.resolve({ secretConfig: { key: "synthetic-test-key" } }) },
 	isCustomOAuthProviderEnabled: () => false,
 }));
-vi.mock("@reactive-resume/pdf/server", () => ({ createResumePdfFile: vi.fn() }));
+vi.mock("@cvforge/pdf/server", () => ({ createResumePdfFile: vi.fn() }));
 
 const databaseUrl = process.env.INTEGRATIONS_TEST_DATABASE_URL ?? process.env.COVER_LETTER_TEST_DATABASE_URL;
 
@@ -31,7 +31,7 @@ const databaseUrl = process.env.INTEGRATIONS_TEST_DATABASE_URL ?? process.env.CO
 // its savepoints and concurrent transactions are what's under test.
 describe.skipIf(!databaseUrl)("moving a guest's work into an existing account", () => {
 	let resumes: typeof import("./service").resumeService;
-	let linkAnonymousAccount: typeof import("@reactive-resume/auth/config").linkAnonymousAccount;
+	let linkAnonymousAccount: typeof import("@cvforge/auth/config").linkAnonymousAccount;
 	let admin: Pool;
 	let pool: Pool;
 	const schemaName = `resume_link_${randomUUID().replaceAll("-", "")}`;
@@ -61,7 +61,7 @@ describe.skipIf(!databaseUrl)("moving a guest's work into an existing account", 
 			await pool.query((await readFile(file, "utf8")).replaceAll('"public".', ""));
 		}
 		resumes = (await import("./service")).resumeService;
-		({ linkAnonymousAccount } = await import("@reactive-resume/auth/config"));
+		({ linkAnonymousAccount } = await import("@cvforge/auth/config"));
 	}, 30_000);
 
 	afterAll(async () => {

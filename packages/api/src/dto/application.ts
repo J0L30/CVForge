@@ -1,6 +1,6 @@
 import { createSelectSchema } from "drizzle-zod";
 import z from "zod";
-import * as schema from "@reactive-resume/db/schema";
+import * as schema from "@cvforge/db/schema";
 import {
 	aiMetadataSchema,
 	applicationClosedReasonSchema,
@@ -10,7 +10,7 @@ import {
 	interviewDetailsSchema,
 	interviewKindSchema,
 	postingSourceSchema,
-} from "@reactive-resume/schema/applications/data";
+} from "@cvforge/schema/applications/data";
 import { paginationShape } from "../pagination";
 import { agentConversationSchema } from "./agent";
 
@@ -49,7 +49,7 @@ const applicationSchema = createSelectSchema(schema.application, {
 	closedReason: applicationClosedReasonSchema
 		.nullable()
 		.describe("Why a closed application ended: accepted, not-selected, withdrew, accepted-other or no-response."),
-	resumeId: z.string().nullable().describe("The linked Reactive Resume, if any."),
+	resumeId: z.string().nullable().describe("The linked CVForge, if any."),
 	coverLetterId: z.string().nullable().describe("The linked saved cover letter, if any."),
 	sentResumeVersionId: z
 		.string()

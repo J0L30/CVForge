@@ -1,14 +1,14 @@
 // @vitest-environment happy-dom
 import type { LetterDraft } from "@/features/letters/store";
-import type { CoverLetter } from "@reactive-resume/schema/cover-letter/data";
+import type { CoverLetter } from "@cvforge/schema/cover-letter/data";
 import type { ReactNode } from "react";
 import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { I18nProvider } from "@lingui/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const state = vi.hoisted(() => ({
 	letter: null as CoverLetter | null,
@@ -103,7 +103,7 @@ vi.mock("@/libs/orpc/client", () => ({
 		documents: { list: { queryOptions: () => ({ queryKey: ["documents"], queryFn: async () => [] }) } },
 	},
 }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
 
 const { LetterWritePanel } = await import("./write-panel");
 

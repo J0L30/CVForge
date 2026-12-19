@@ -2,11 +2,11 @@
 # each with a visible Copy (long-press copies too). Where opens the exact link in the system browser (Safari view);
 # closing it returns here. Before applying it is a checklist with Open the form and Mark as applied; a failed
 # submission says "Couldn't record submission. Try again."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/W2-Answers?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W2-Answers?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -50,7 +50,7 @@ appId: me.rxresu.storyboard
     visible: Versions
     timeout: 10000
 # Before applying: the checklist.
-- openLink: me.rxresu.storyboard://storyboard/W2-MarkFails?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W2-MarkFails?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

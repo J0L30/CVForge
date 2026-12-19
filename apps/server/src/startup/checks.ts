@@ -5,9 +5,9 @@ import { setTimeout as sleep } from "node:timers/promises";
 import { fileURLToPath } from "node:url";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import { migrateDatabase } from "@reactive-resume/db/migrate";
-import { env } from "@reactive-resume/env/server";
-import { getLocalDataDirectory } from "@reactive-resume/utils/monorepo.node";
+import { migrateDatabase } from "@cvforge/db/migrate";
+import { env } from "@cvforge/env/server";
+import { getLocalDataDirectory } from "@cvforge/utils/monorepo.node";
 import { verifyMigratedSchema } from "./schema-check";
 
 function resolveFromCurrentModule(relativePath: string) {
@@ -110,7 +110,7 @@ async function validateLocalStoragePath() {
 
 async function reapStaleAgentRuns() {
 	try {
-		const { reapStaleAgentRunsAtBoot } = await import("@reactive-resume/api/features/agent/runs");
+		const { reapStaleAgentRunsAtBoot } = await import("@cvforge/api/features/agent/runs");
 		await reapStaleAgentRunsAtBoot();
 	} catch (error) {
 		// A reap failure must not block serving traffic; stuck runs also heal lazily on access.

@@ -1,8 +1,8 @@
-import type { CoverLetter } from "@reactive-resume/schema/cover-letter/data";
+import type { CoverLetter } from "@cvforge/schema/cover-letter/data";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { ORPCError } from "@orpc/client";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { setAccountScope } from "@/libs/auth/account-scope";
 
 const mocks = vi.hoisted(() => ({ update: vi.fn(), draft: vi.fn() }));

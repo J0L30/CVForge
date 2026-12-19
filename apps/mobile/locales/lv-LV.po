@@ -1027,8 +1027,8 @@ msgstr "Atļaut"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Atļaut {0} izmantot jūsu Reactive Resume?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Atļaut {0} izmantot jūsu CVForge?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Ievadiet vienu no saglabātajiem rezerves kodiem."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Ievadiet adresi, kuru izmantojat, lai pārlūkprogrammā atvērtu Reactive Resume. Pirms turpināt, mobilā lietotne pārbauda, vai tas ir Reactive Resume serveris ar iespējotu mobilo pierakstīšanos."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Ievadiet adresi, kuru izmantojat, lai pārlūkprogrammā atvērtu CVForge. Pirms turpināt, mobilā lietotne pārbauda, vai tas ir CVForge serveris ar iespējotu mobilo pierakstīšanos."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "Atrastas {0} sadaļas"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Atrastās sludinājumu saites izlasa Reactive Resume un vietnes, kuras tiek lasītas."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Atrastās sludinājumu saites izlasa CVForge un vietnes, kuras tiek lasītas."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Atrastās sludinājumu saites izlasa Reactive Resume un, ja nepieciešams, {reader}, kā arī vietnes, kuras tiek lasītas. Lasītājs var iekasēt maksu."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Atrastās sludinājumu saites izlasa CVForge un, ja nepieciešams, {reader}, kā arī vietnes, kuras tiek lasītas. Lasītājs var iekasēt maksu."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Norādiet katram amatam un kvalifikācijai datumu diapazonu."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Doties uz Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Doties uz CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "Importēti {imported} pieteikumi. {0} rindās nebija uzņēmuma vai amata."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Var importēt atpakaļ Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "Var importēt atpakaļ CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Vēl nav ieteiktu labojumu."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Uz šo adresi neatbildēja neviens Reactive Resume serveris. Pārbaudiet pareizrakstību vai jautājiet savam administratoram, vai serveris atļauj pierakstīties lietotnē."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Uz šo adresi neatbildēja neviens CVForge serveris. Pārbaudiet pareizrakstību vai jautājiet savam administratoram, vai serveris atļauj pierakstīties lietotnē."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "Rinda ir mainījusies, kopš jautājāt, tāpēc tā netika aizstāta."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resume mikrofons ir izslēgts. Ierakstiet atbildi vai ieslēdziet to iestatījumos."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForge mikrofons ir izslēgts. Ierakstiet atbildi vai ieslēdziet to iestatījumos."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

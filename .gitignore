@@ -68,7 +68,7 @@ temp
 /apps/web/data
 
 # Redesign handoff (design references, not source)
-/design_handoff_reactive_resume_redesign
+/design_handoff_cvforge_redesign
 
 # Git Hooks
 .vite-hooks/_/
@@ -85,8 +85,8 @@ temp
 
 # Design exports live in Figma/Penpot; keep only runtime assets in source.
 /apps/mobile/assets/launch-kit/
-/apps/mobile/assets/reactive-resume-launch-kit.zip
-/apps/mobile/assets/reactive-resume-mobile-launch-assets.zip
+/apps/mobile/assets/cvforge-launch-kit.zip
+/apps/mobile/assets/cvforge-mobile-launch-assets.zip
 
 # Lingui compile output (the fill-translations gate compiles to validate; the apps load .po directly)
 /apps/*/locales/*.js

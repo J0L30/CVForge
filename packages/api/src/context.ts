@@ -1,12 +1,12 @@
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { Locale } from "@cvforge/utils/locale";
 import type { User } from "better-auth";
 import { ORPCError, os } from "@orpc/server";
 import { eq } from "drizzle-orm";
-import { auth, verifyOAuthToken } from "@reactive-resume/auth/config";
-import { getTrustedOrigins } from "@reactive-resume/auth/trusted-origins";
-import { db } from "@reactive-resume/db/client";
-import { user } from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
+import { auth, verifyOAuthToken } from "@cvforge/auth/config";
+import { getTrustedOrigins } from "@cvforge/auth/trusted-origins";
+import { db } from "@cvforge/db/client";
+import { user } from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
 import { withAiDestination, withWebDestination } from "./features/ai/destination";
 
 export type RequestPermission = "read" | "write" | "delete";
@@ -92,7 +92,7 @@ export async function resolveAuthenticationFromRequestHeaders(headers: Headers):
 		((origin && !TRUSTED_ORIGINS.includes(origin)) || headers.get("sec-fetch-site") === "cross-site")
 	) {
 		throw new ORPCError("FORBIDDEN", {
-			message: "This request came from another site. Open Reactive Resume directly and try again.",
+			message: "This request came from another site. Open CVForge directly and try again.",
 		});
 	}
 	// Do not let Better Auth turn an API key into an unrestricted synthetic session.

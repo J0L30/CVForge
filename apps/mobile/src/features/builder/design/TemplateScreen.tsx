@@ -1,11 +1,11 @@
 // B7 · Template and colour: big template cards (180 dp) with name, columns and ATS-safe under each, one and a peek
 // visible; filters All · One column · Two columns and an "ATS-safe only" switch at the end of the carousel; then the
 // accent swatches (40 pt on a 52 pt pitch, two rows) and Custom colour.
-import type { Template } from "@reactive-resume/schema/templates";
+import type { Template } from "@cvforge/schema/templates";
 import { t } from "@lingui/core/macro";
 import { useState } from "react";
 import { View } from "react-native";
-import { templateLayouts, templateSchema } from "@reactive-resume/schema/templates";
+import { templateLayouts, templateSchema } from "@cvforge/schema/templates";
 import { BuilderScreen, editResume, useBuilderParams, useResumeData, useSaveWord } from "../shared/document";
 import { usePageImage } from "../shared/page-band";
 import { templateName } from "./DesignScreen";

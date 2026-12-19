@@ -1,13 +1,13 @@
 import type { StorageService } from "../storage";
 import type { PublicResumeDownloadInput } from "./public-download";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { createHash } from "node:crypto";
 import { and, eq } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
-import { getDefaultFileName } from "@reactive-resume/utils/file";
-import { matchesIfNoneMatch } from "@reactive-resume/utils/http";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
+import { getDefaultFileName } from "@cvforge/utils/file";
+import { matchesIfNoneMatch } from "@cvforge/utils/http";
 import { isLive } from "../documents/live";
 import { lockUser } from "../documents/ownership";
 import { publicResumeData } from "./access-policy";
@@ -86,7 +86,7 @@ async function renderAndStore(
 		userId,
 	}: { data: ResumeData; filename: string; folder: string; key: string; resumeId: string; userId: string },
 ): Promise<Uint8Array> {
-	const { createResumePdfFile } = await import("@reactive-resume/pdf/server");
+	const { createResumePdfFile } = await import("@cvforge/pdf/server");
 	const file = await createResumePdfFile({ data, filename, uploadOrigin: env.APP_URL });
 	const bytes = new Uint8Array(await file.arrayBuffer());
 	if (!storage) return bytes;

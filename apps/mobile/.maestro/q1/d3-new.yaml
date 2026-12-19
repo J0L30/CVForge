@@ -1,10 +1,10 @@
 # D3 · New: rows open their screen and the sheet closes behind them; Cover letter asks which application when
 # several are open.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/D1-Library?theme=light
+- openLink: app.cvforge.storyboard://storyboard/D1-Library?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -32,7 +32,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Recipient
     timeout: 10000
-- openLink: me.rxresu.storyboard://documents
+- openLink: app.cvforge.storyboard://documents
 - tapOn: New
 - waitForAnimationToEnd
 - tapOn: Save a job

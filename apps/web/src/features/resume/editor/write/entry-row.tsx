@@ -7,7 +7,7 @@ import { i18n } from "@lingui/core";
 import { ph, t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useMemo } from "react";
-import { Badge } from "@reactive-resume/ui/components/badge";
+import { Badge } from "@cvforge/ui/components/badge";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -18,11 +18,11 @@ import {
 	DropdownMenuSubContent,
 	DropdownMenuSubTrigger,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { formatShortcut } from "@reactive-resume/ui/components/kbd";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { formatShortcut } from "@cvforge/ui/components/kbd";
+import { cn } from "@cvforge/utils/style";
 import { useEditorStore } from "../store";
 import { openEntry } from "./actions";
 import { useEntry } from "./fields";

@@ -1,6 +1,6 @@
 import type { PageImage } from "../../modules/pdf-pages";
-import type { CoverLetterContent } from "@reactive-resume/schema/cover-letter/data";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { CoverLetterContent } from "@cvforge/schema/cover-letter/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { CryptoDigestAlgorithm, digestStringAsync } from "expo-crypto";
 import { Directory, File, Paths } from "expo-file-system";
 import { fetch as expoFetch } from "expo/fetch";

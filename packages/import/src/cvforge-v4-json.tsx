@@ -1,10 +1,10 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import z, { ZodError } from "zod";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { templateSchema } from "@reactive-resume/schema/templates";
-import { parseColorString } from "@reactive-resume/utils/color";
-import { generateId } from "@reactive-resume/utils/string";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { templateSchema } from "@cvforge/schema/templates";
+import { parseColorString } from "@cvforge/utils/color";
+import { generateId } from "@cvforge/utils/string";
 import { rethrowAsImportError } from "./error";
 
 function colorToRgba(color: string): string {
@@ -212,7 +212,7 @@ const hasV4Shape = (value: unknown): value is V4ResumeData =>
 	isRecord(value) && isRecord(value.basics) && isRecord(value.sections) && isRecord(value.metadata);
 
 const NOT_V4_MESSAGE =
-	"This file isn't a Reactive Resume v4 export. Choose a v4 JSON export, or pick the matching format.";
+	"This file isn't a CVForge v4 export. Choose a v4 JSON export, or pick the matching format.";
 
 type V4Item = { id?: string; visible?: boolean };
 type V4SectionHeader = { name?: string; columns?: number; visible?: boolean };

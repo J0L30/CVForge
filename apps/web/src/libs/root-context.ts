@@ -1,4 +1,4 @@
-import type { AuthSession } from "@reactive-resume/auth/types";
+import type { AuthSession } from "@cvforge/auth/types";
 import type { QueryClient } from "@tanstack/react-query";
 import { setAccountScope } from "./auth/account-scope";
 import { getSession } from "./auth/session";

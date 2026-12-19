@@ -1,11 +1,11 @@
-import type { ProposeResumeEditsInput } from "@reactive-resume/ai/tools/agent-tool-contracts";
+import type { ProposeResumeEditsInput } from "@cvforge/ai/tools/agent-tool-contracts";
 import { describe, expect, it, vi } from "vite-plus/test";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { applyProposal, applyResumeProposals, collectPassages, readTarget } from "@reactive-resume/resume/proposals";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { createEntry } from "@cvforge/resume/entries";
+import { applyProposal, applyResumeProposals, collectPassages, readTarget } from "@cvforge/resume/proposals";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
-vi.mock("@reactive-resume/db/client", () => ({ db: {} }));
+vi.mock("@cvforge/db/client", () => ({ db: {} }));
 vi.mock("../resume/service", () => ({ resumeService: {} }));
 vi.mock("../cover-letters/service", () => ({ coverLetterService: {} }));
 const { resolveDocumentEdits } = await import("./document");

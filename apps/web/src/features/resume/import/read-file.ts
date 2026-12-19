@@ -1,11 +1,11 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
-import { parseJSONResume } from "@reactive-resume/import/json-resume";
-import { parseReactiveResumeJSON } from "@reactive-resume/import/reactive-resume-json";
-import { parseReactiveResumeV4JSON } from "@reactive-resume/import/reactive-resume-v4-json";
-import { convertLegacyStylesheet, needsLegacyStyleConversion } from "@reactive-resume/pdf/semantic-legacy";
-import { forEachDatedEntry, hasUnreadableDateText } from "@reactive-resume/schema/resume/dates";
-import { stripHtml } from "@reactive-resume/utils/string";
+import { parseJSONResume } from "@cvforge/import/json-resume";
+import { parseReactiveResumeJSON } from "@cvforge/import/cvforge-json";
+import { parseReactiveResumeV4JSON } from "@cvforge/import/cvforge-v4-json";
+import { convertLegacyStylesheet, needsLegacyStyleConversion } from "@cvforge/pdf/semantic-legacy";
+import { forEachDatedEntry, hasUnreadableDateText } from "@cvforge/schema/resume/dates";
+import { stripHtml } from "@cvforge/utils/string";
 import { ImportError } from "./error";
 import { client } from "@/libs/orpc/client";
 
@@ -16,12 +16,12 @@ export type ImportKind =
 	| "pdf"
 	| "docx"
 	| "linkedin"
-	| "reactive-resume-json"
-	| "reactive-resume-v4-json"
+	| "cvforge-json"
+	| "cvforge-v4-json"
 	| "json-resume-json"
 	| "cover-letter-json";
 
-type ResumeJsonKind = "reactive-resume-json" | "reactive-resume-v4-json" | "json-resume-json";
+type ResumeJsonKind = "cvforge-json" | "cvforge-v4-json" | "json-resume-json";
 
 // Exports from before Semantic CSS carry legacy style rules, which nothing renders any more: they come in converted.
 const withLegacyStylesConverted = (data: ResumeData): ResumeData =>
@@ -37,19 +37,19 @@ export function detectJsonImportKind(parsed: unknown): ImportKind | null {
 		return detectJsonImportKind(data.data);
 	}
 
-	// A saved cover letter exported from Reactive Resume.
-	if (data.format === "reactive-resume-cover-letter") return "cover-letter-json";
+	// A saved cover letter exported from CVForge.
+	if (data.format === "cvforge-cover-letter") return "cover-letter-json";
 
-	// JSON Resume standard: top-level `basics`, without Reactive Resume's `sections`/`metadata`.
+	// JSON Resume standard: top-level `basics`, without CVForge's `sections`/`metadata`.
 	if ("basics" in data && !("sections" in data) && !("metadata" in data)) return "json-resume-json";
 
-	// Reactive Resume exports carry `sections` + `metadata`. V4 stores layout as nested arrays, while the current
+	// CVForge exports carry `sections` + `metadata`. V4 stores layout as nested arrays, while the current
 	// schema stores a layout object. Both versions can have `metadata.page`, so that key alone cannot distinguish them.
 	if ("sections" in data || "metadata" in data) {
 		const metadata = data.metadata as Record<string, unknown> | undefined;
-		if (metadata && Array.isArray(metadata.layout)) return "reactive-resume-v4-json";
-		if (metadata && !("page" in metadata)) return "reactive-resume-v4-json";
-		return "reactive-resume-json";
+		if (metadata && Array.isArray(metadata.layout)) return "cvforge-v4-json";
+		if (metadata && !("page" in metadata)) return "cvforge-v4-json";
+		return "cvforge-json";
 	}
 
 	return null;
@@ -117,8 +117,8 @@ export async function detectImportKind(file: File): Promise<ImportKind | null> {
 export function parseResumeJson(text: string, kind: ResumeJsonKind): ResumeData {
 	const parsed = JSON.parse(text);
 	const data = parsed?.data && !parsed.sections && !parsed.metadata ? JSON.stringify(parsed.data) : text;
-	if (kind === "reactive-resume-json") return withLegacyStylesConverted(parseReactiveResumeJSON(data));
-	if (kind === "reactive-resume-v4-json") return parseReactiveResumeV4JSON(data);
+	if (kind === "cvforge-json") return withLegacyStylesConverted(parseReactiveResumeJSON(data));
+	if (kind === "cvforge-v4-json") return parseReactiveResumeV4JSON(data);
 	return parseJSONResume(data);
 }
 
@@ -148,14 +148,14 @@ export async function readResumeFile(
 	},
 ): Promise<ResumeData> {
 	options.signal?.throwIfAborted();
-	if (kind === "reactive-resume-json" || kind === "reactive-resume-v4-json" || kind === "json-resume-json") {
+	if (kind === "cvforge-json" || kind === "cvforge-v4-json" || kind === "json-resume-json") {
 		const text = await file.text();
 		options.onRead?.(t`JSON read`);
 		return parseResumeJson(text, kind);
 	}
 
 	if (kind === "linkedin") {
-		const { parseLinkedInExport } = await import("@reactive-resume/import/linkedin");
+		const { parseLinkedInExport } = await import("@cvforge/import/linkedin");
 		const bytes = new Uint8Array(await file.arrayBuffer());
 		options.onRead?.(t`export opened`);
 		return parseLinkedInExport(bytes);
@@ -223,7 +223,7 @@ export async function readImportSource(
 			return await readPdfSource(file);
 		}
 		if (kind === "docx") {
-			const { extractDocxText } = await import("@reactive-resume/import/docx-text");
+			const { extractDocxText } = await import("@cvforge/import/docx-text");
 			return {
 				lines: extractDocxText(new Uint8Array(await file.arrayBuffer())).split("\n"),
 				links: [],

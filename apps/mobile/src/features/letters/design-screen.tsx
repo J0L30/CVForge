@@ -3,7 +3,7 @@ import { useLocalSearchParams, useRouter } from "expo-router";
 import { useState } from "react";
 import { View } from "react-native";
 import Animated from "react-native-reanimated";
-import { templateSchema } from "@reactive-resume/schema/templates";
+import { templateSchema } from "@cvforge/schema/templates";
 import { useDocumentId, useLetterDocument, useRenderedPage, DocumentState } from "../builder/share/document";
 import { LetterDocument } from "../builder/shared/document";
 import { useLetterStore } from "@/data";

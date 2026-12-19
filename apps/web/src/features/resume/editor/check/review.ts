@@ -1,8 +1,8 @@
 import type { WritingNote } from "../store";
-import type { PageMapTarget } from "@reactive-resume/pdf/page-map";
-import type { Passage, Proposal } from "@reactive-resume/resume/proposals";
-import { replaceBlockText, unverifiedClaims } from "@reactive-resume/resume/proposals";
-import { generateId } from "@reactive-resume/utils/string";
+import type { PageMapTarget } from "@cvforge/pdf/page-map";
+import type { Passage, Proposal } from "@cvforge/resume/proposals";
+import { replaceBlockText, unverifiedClaims } from "@cvforge/resume/proposals";
+import { generateId } from "@cvforge/utils/string";
 
 type ReviewSuggestion = {
 	section: string | null;

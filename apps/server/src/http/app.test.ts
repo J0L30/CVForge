@@ -30,8 +30,8 @@ const mocks = vi.hoisted(() => ({
 	serveResumePage: vi.fn(),
 }));
 
-vi.mock("@reactive-resume/env/server", async (original) => {
-	const { env } = await original<typeof import("@reactive-resume/env/server")>();
+vi.mock("@cvforge/env/server", async (original) => {
+	const { env } = await original<typeof import("@cvforge/env/server")>();
 	return { env: { ...env, TRUSTED_PROXIES: mocks.trustedProxies } };
 });
 
@@ -241,7 +241,7 @@ describe("createApp", () => {
 
 	it("compresses the web app's HTML but never API streams or the Vercel app", async () => {
 		const { createApp } = await import("./app");
-		const html = `<!doctype html>${"<p>Reactive Resume</p>".repeat(200)}`;
+		const html = `<!doctype html>${"<p>CVForge</p>".repeat(200)}`;
 		const htmlResponse = () =>
 			new Response(html, {
 				headers: { "Content-Type": "text/html; charset=UTF-8", "Cache-Control": "private, no-store", Vary: "Cookie" },

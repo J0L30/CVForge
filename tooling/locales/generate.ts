@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import { AUTH_EMAIL_SOURCE_MESSAGES } from "@reactive-resume/email/templates/auth-messages";
-import { WEB_PAGE_SOURCE_MESSAGES } from "@reactive-resume/pdf/web-page-messages";
+import { AUTH_EMAIL_SOURCE_MESSAGES } from "@cvforge/email/templates/auth-messages";
+import { WEB_PAGE_SOURCE_MESSAGES } from "@cvforge/pdf/web-page-messages";
 import {
 	generateExpectedLabels,
 	generateMessageCatalog,

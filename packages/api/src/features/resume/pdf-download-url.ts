@@ -1,5 +1,5 @@
 import { createHmac } from "node:crypto";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 import { safeEquals } from "./access";
 
 // Long enough to click, short enough that a leaked link is useless soon after.
@@ -46,7 +46,7 @@ function decodeJson(value: string): unknown {
 }
 
 // A key of its own, derived from AUTH_SECRET, so this signature can't stand in for any other use of the secret.
-const signingKey = () => createHmac("sha256", env.AUTH_SECRET).update("reactive-resume:pdf-download:v1").digest();
+const signingKey = () => createHmac("sha256", env.AUTH_SECRET).update("cvforge:pdf-download:v1").digest();
 
 function sign(payload: string) {
 	return createHmac("sha256", signingKey()).update(payload).digest("base64url");

@@ -1,6 +1,6 @@
 # S1 · Settings opens from the avatar on every root tab as a modal; × closes it from a pushed screen too; the AI row
 # a plain sign-out (nothing queued) signs out at once with no haptic.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
@@ -62,7 +62,7 @@ appId: me.rxresu.storyboard
 - assertNotVisible: Account and security
 - tapOn: Settings
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn:
     id: settings-sign-out

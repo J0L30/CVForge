@@ -6,9 +6,9 @@ import type {
 	ProposeEditsInput,
 	ProposeEditsOutput,
 	ProposeResumeEditsInput,
-} from "@reactive-resume/ai/tools/agent-tool-contracts";
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { WorkspaceTab } from "@reactive-resume/schema/career";
+} from "@cvforge/ai/tools/agent-tool-contracts";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { WorkspaceTab } from "@cvforge/schema/career";
 import type { FilePart, ImagePart, ModelMessage, TextPart, UIMessage, UIMessageChunk } from "ai";
 import { ORPCError } from "@orpc/client";
 import { streamToEventIterator } from "@orpc/server";
@@ -25,15 +25,15 @@ import {
 } from "ai";
 import { and, asc, count, desc, eq, getColumns, gt, inArray, isNull, or, sql } from "drizzle-orm";
 import { isEqual } from "es-toolkit";
-import { aiModelForTask } from "@reactive-resume/ai/task-models";
-import { agentWebSources } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { supportsNativeWebSearch } from "@reactive-resume/ai/types";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
-import { canApplyTo, withEditedText } from "@reactive-resume/resume/proposals";
-import { aiOperationIds } from "@reactive-resume/schema/ai-usage";
-import { buildConversationTitle, generateId } from "@reactive-resume/utils/string";
+import { aiModelForTask } from "@cvforge/ai/task-models";
+import { agentWebSources } from "@cvforge/ai/tools/agent-tool-contracts";
+import { supportsNativeWebSearch } from "@cvforge/ai/types";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
+import { canApplyTo, withEditedText } from "@cvforge/resume/proposals";
+import { aiOperationIds } from "@cvforge/schema/ai-usage";
+import { buildConversationTitle, generateId } from "@cvforge/utils/string";
 import { aiProvidersService } from "../ai-providers/service";
 import { assertAgentEnvironment } from "../ai/credentials";
 import { approvedAiProviderId } from "../ai/destination";

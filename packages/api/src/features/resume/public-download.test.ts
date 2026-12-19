@@ -1,5 +1,5 @@
 import { afterEach, expect, it, vi } from "vite-plus/test";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { createPreviewToken, grantResumeAccess } from "./access";
 import { authorizePublicResumeDownload } from "./public-download";
 

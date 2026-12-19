@@ -1027,8 +1027,8 @@ msgstr "許可"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "{0}にReactive Resumeの使用を許可しますか？"
+msgid "Allow {0} to use your CVForge?"
+msgstr "{0}にCVForgeの使用を許可しますか？"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "保存したバックアップコードを1つ入力してください。"
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "ブラウザで Reactive Resume を開くアドレスを入力します。アプリは、続行する前に、アプリのサインインを許可する Reactive Resume サーバーであることを確認します。"
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "ブラウザで CVForge を開くアドレスを入力します。アプリは、続行する前に、アプリのサインインを許可する CVForge サーバーであることを確認します。"
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0}個のセクションを検出"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "見つかった求人情報のリンクは、Reactive Resume と読み取り先のサイトによって読み取られます。"
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "見つかった求人情報のリンクは、CVForge と読み取り先のサイトによって読み取られます。"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "見つかった求人情報のリンクは、Reactive Resume、必要に応じて {reader}、および読み取り先のサイトによって読み取られます。リーダーから料金が発生する場合があります。"
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "見つかった求人情報のリンクは、CVForge、必要に応じて {reader}、および読み取り先のサイトによって読み取られます。リーダーから料金が発生する場合があります。"
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "すべての職務と資格に期間を記載してください。"
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resume へ移動"
+msgid "Go to CVForge"
+msgstr "CVForge へ移動"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported}件の応募をインポートしました。{0}行に会社名または職種がありませんでした。"
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Reactive Resumeに再インポート可能"
+msgid "Imports back into CVForge"
+msgstr "CVForgeに再インポート可能"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "まだ編集の提案がありません。"
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "このアドレスでは Reactive Resume サーバーが応答しませんでした。スペルを確認するか、サーバーがアプリのサインインを許可しているかどうか管理者に問い合わせてください。"
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "このアドレスでは CVForge サーバーが応答しませんでした。スペルを確認するか、サーバーがアプリのサインインを許可しているかどうか管理者に問い合わせてください。"
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "あなたが質問してから回線が変更されたため、置き換えられませんでした。"
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resumeのマイクがオフです。回答を入力するか、設定でマイクを有効にしてください。"
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForgeのマイクがオフです。回答を入力するか、設定でマイクを有効にしてください。"
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

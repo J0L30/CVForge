@@ -2,7 +2,7 @@ const mockValues = new Map<string, string>();
 jest.mock("@lingui/core", () => ({ i18n: { _: (message: { message: string }) => message.message } }));
 let mockId = 0;
 jest.mock("@/auth/session", () => ({ getAccountScope: () => '["https://example.org","local-guest"]' }));
-jest.mock("@reactive-resume/utils/string", () => ({
+jest.mock("@cvforge/utils/string", () => ({
 	generateId: () => `local-${++mockId}`,
 	escapeHtml: (text: string) => text,
 }));

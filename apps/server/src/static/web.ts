@@ -1,15 +1,15 @@
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { Locale } from "@cvforge/utils/locale";
 import { createHash } from "node:crypto";
 import { existsSync } from "node:fs";
 import fs from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { serveStatic } from "@hono/node-server/serve-static";
-import { env } from "@reactive-resume/env/server";
-import { jsonLdScript, socialMetaTags } from "@reactive-resume/pdf/web-page-document";
-import { templateSchema } from "@reactive-resume/schema/templates";
-import { isAppSectionPath, isFeedbackPath, RESERVED_SEGMENTS } from "@reactive-resume/utils/app-paths";
-import { defaultLocale, getLocaleAlternates, languageTag, localizedUrl } from "@reactive-resume/utils/locale";
-import { escapeHtml } from "@reactive-resume/utils/string";
+import { env } from "@cvforge/env/server";
+import { jsonLdScript, socialMetaTags } from "@cvforge/pdf/web-page-document";
+import { templateSchema } from "@cvforge/schema/templates";
+import { isAppSectionPath, isFeedbackPath, RESERVED_SEGMENTS } from "@cvforge/utils/app-paths";
+import { defaultLocale, getLocaleAlternates, languageTag, localizedUrl } from "@cvforge/utils/locale";
+import { escapeHtml } from "@cvforge/utils/string";
 import { getPageLocale } from "./locale";
 import { CONTEXT7_ASK_URL } from "./seo";
 
@@ -105,7 +105,7 @@ export function contentSecurityPolicy(html = "") {
 }
 
 export const BASE_SECURITY_HEADERS = {
-	Link: `<${CONTEXT7_ASK_URL}>; rel="search"; type="text/plain"; title="Search rxresu.me"`,
+	Link: `<${CONTEXT7_ASK_URL}>; rel="search"; type="text/plain"; title="Search cvforge.app"`,
 	"X-Frame-Options": "DENY",
 	"X-Content-Type-Options": "nosniff",
 	"Referrer-Policy": "strict-origin-when-cross-origin",
@@ -155,34 +155,34 @@ function htmlResponse(html: string, headers: Record<string, string>, template = 
 const githubUrl = "https://github.com/reactive-resume/reactive-resume";
 // The English copy, for a build without prerendered pages; a prerendered page carries its own locale's title and
 // description, and the social cards reuse them.
-const ROOT_TITLE = "Free resume builder with PDF &amp; Word downloads | Reactive Resume";
+const ROOT_TITLE = "Free resume builder with PDF &amp; Word downloads | CVForge";
 const ROOT_DESCRIPTION =
 	"Free, open-source resume builder. Create, update, and share your resume, with PDF and Word downloads, no ads and no paywall.";
-const ATS_CHECKER_TITLE = "Free ATS resume checker | Reactive Resume";
+const ATS_CHECKER_TITLE = "Free ATS resume checker | CVForge";
 const ATS_CHECKER_DESCRIPTION =
 	"Check whether software can read your resume PDF. Runs entirely in your browser, so your file is never uploaded.";
-const TEMPLATES_TITLE = "Free resume templates with PDF examples | Reactive Resume";
+const TEMPLATES_TITLE = "Free resume templates with PDF examples | CVForge";
 const TEMPLATES_DESCRIPTION =
 	"Browse free resume templates, compare one-column and two-column layouts, and download sample PDFs. Customize your resume and export to PDF or Word.";
 
 type StructuredData = Record<string, unknown>;
 
-/** Who makes Reactive Resume, referenced by id from every page's structured data. */
+/** Who makes CVForge, referenced by id from every page's structured data. */
 function organization(origin: string): StructuredData {
 	return {
 		"@type": "Organization",
 		"@id": `${origin}/#organization`,
-		name: "Reactive Resume",
+		name: "CVForge",
 		url: `${origin}/`,
-		contactPoint: { "@type": "ContactPoint", contactType: "support", email: "amruth@rxresu.me" },
+		contactPoint: { "@type": "ContactPoint", contactType: "support", email: "amruth@cvforge.app" },
 		logo: { "@type": "ImageObject", url: `${origin}/pwa-512x512.png`, width: 512, height: 512 },
 		sameAs: [
 			githubUrl,
-			"https://www.linkedin.com/company/reactive-resume",
-			"https://opencollective.com/reactive-resume",
-			"https://www.reddit.com/r/reactiveresume",
+			"https://www.linkedin.com/company/cvforge",
+			"https://opencollective.com/cvforge",
+			"https://www.reddit.com/r/cvforge",
 			"https://discord.gg/aSyA5ZSxpb",
-			"https://crowdin.com/project/reactive-resume",
+			"https://crowdin.com/project/cvforge",
 		],
 	};
 }
@@ -210,7 +210,7 @@ const decodeHtml = (value: string) =>
 		.replace(/&gt;/g, ">")
 		.replace(/&amp;/g, "&");
 
-// "ATS Checker | Reactive Resume" → "ATS Checker": the page's name without the site's.
+// "ATS Checker | CVForge" → "ATS Checker": the page's name without the site's.
 const pageName = (title: string) => decodeHtml(title).split(" | ")[0]?.trim() || decodeHtml(title);
 
 function homepageStructuredData(origin: string, text: PageText): StructuredData {
@@ -222,13 +222,13 @@ function homepageStructuredData(origin: string, text: PageText): StructuredData 
 			{
 				"@type": "WebSite",
 				"@id": `${origin}/#website`,
-				name: "Reactive Resume",
+				name: "CVForge",
 				url: rootUrl,
 				publisher: { "@id": `${origin}/#organization` },
 			},
 			{
 				"@type": ["SoftwareApplication", "WebApplication"],
-				name: "Reactive Resume",
+				name: "CVForge",
 				url: rootUrl,
 				description: decodeHtml(text.description),
 				inLanguage: languageTag(text.locale),
@@ -260,7 +260,7 @@ function atsCheckerStructuredData(origin: string, text: PageText): StructuredDat
 				operatingSystem: "Web",
 				isAccessibleForFree: true,
 				offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-				isPartOf: { "@type": "WebSite", "@id": `${origin}/#website`, name: "Reactive Resume", url: `${origin}/` },
+				isPartOf: { "@type": "WebSite", "@id": `${origin}/#website`, name: "CVForge", url: `${origin}/` },
 				provider: { "@id": `${origin}/#organization` },
 			},
 		],

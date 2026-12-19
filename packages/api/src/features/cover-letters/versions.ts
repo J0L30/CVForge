@@ -1,7 +1,7 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { CoverLetterVersionData, CoverLetterVersionKind } from "@reactive-resume/db/schema";
-import type { CoverLetter } from "@reactive-resume/schema/cover-letter/data";
-import * as schema from "@reactive-resume/db/schema";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { CoverLetterVersionData, CoverLetterVersionKind } from "@cvforge/db/schema";
+import type { CoverLetter } from "@cvforge/schema/cover-letter/data";
+import * as schema from "@cvforge/db/schema";
 import { readAiUsage } from "../ai/usage";
 import { createVersionHistory } from "../documents/version-history";
 

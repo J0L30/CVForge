@@ -1,5 +1,5 @@
 # Android half of pick-file.yaml: ${NAME} (the file name) from Downloads in the system picker.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - extendedWaitUntil:
     visible: Show roots

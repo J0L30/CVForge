@@ -1,9 +1,9 @@
 import type { ResumeUpdatedEvent } from "./events";
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { JsonPatchOperation } from "@reactive-resume/resume/patch";
-import type { ProposalApplications } from "@reactive-resume/resume/proposals";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { JsonPatchOperation } from "@cvforge/resume/patch";
+import type { ProposalApplications } from "@cvforge/resume/proposals";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Locale } from "@cvforge/utils/locale";
 import { ORPCError } from "@orpc/client";
 import { compare, hash } from "bcryptjs";
 import {
@@ -24,14 +24,14 @@ import {
 } from "drizzle-orm";
 import { alias } from "drizzle-orm/pg-core";
 import { match } from "ts-pattern";
-import { db } from "@reactive-resume/db/client";
-import * as schema from "@reactive-resume/db/schema";
-import { detachEmbeddedLetters } from "@reactive-resume/resume/cover-letter";
-import { applyResumePatches, describeResumePatchError, ResumePatchError } from "@reactive-resume/resume/patch";
-import { withSavedMetadata } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { isValidSlug } from "@reactive-resume/schema/resume/slug";
-import { generateId } from "@reactive-resume/utils/string";
+import { db } from "@cvforge/db/client";
+import * as schema from "@cvforge/db/schema";
+import { detachEmbeddedLetters } from "@cvforge/resume/cover-letter";
+import { applyResumePatches, describeResumePatchError, ResumePatchError } from "@cvforge/resume/patch";
+import { withSavedMetadata } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { isValidSlug } from "@cvforge/schema/resume/slug";
+import { generateId } from "@cvforge/utils/string";
 import { consumeResumePasswordLimit } from "../../middleware/rate-limit";
 import {
 	assertCurrentClientWrite,

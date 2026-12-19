@@ -1,6 +1,6 @@
 import { it, expect } from "vite-plus/test";
 import { PDFDict, PDFDocument, PDFName, PDFRawStream, decodePDFRawStream } from "pdf-lib";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { createResumePdfFile } from "../server";
 import { repairEmbeddedFonts } from "./embedded-fonts";
 

@@ -1,9 +1,9 @@
 import type { DocumentFilters, DocumentSummary } from "../../dto/documents";
-import type { DbOrTx } from "@reactive-resume/db/client";
+import type { DbOrTx } from "@cvforge/db/client";
 import type { SQLWrapper } from "drizzle-orm";
 import { and, arrayContains, asc, desc, eq, gte, isNotNull, isNull, or, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import { application, coverLetter, resume } from "@reactive-resume/db/schema";
+import { db } from "@cvforge/db/client";
+import { application, coverLetter, resume } from "@cvforge/db/schema";
 import { coverLetterRecipientText } from "../cover-letters/html";
 import { isLive } from "./live";
 

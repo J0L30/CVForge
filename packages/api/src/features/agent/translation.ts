@@ -1,10 +1,10 @@
-import type { ProposeEditsOutput } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ProposeEditsOutput } from "@cvforge/ai/tools/agent-tool-contracts";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { parseDocument } from "htmlparser2";
-import { applyResumePatches } from "@reactive-resume/resume/patch";
-import { resumeStructureSnapshot, unverifiedClaims } from "@reactive-resume/resume/proposals";
-import { assertRichTextComplexity } from "@reactive-resume/schema/resume/limits";
-import { escapeHtml, generateId } from "@reactive-resume/utils/string";
+import { applyResumePatches } from "@cvforge/resume/patch";
+import { resumeStructureSnapshot, unverifiedClaims } from "@cvforge/resume/proposals";
+import { assertRichTextComplexity } from "@cvforge/schema/resume/limits";
+import { escapeHtml, generateId } from "@cvforge/utils/string";
 
 // Positive list: identifiers, destinations, structured dates, IDs and private metadata cannot become translation targets.
 const TEXT_FIELDS = new Set([

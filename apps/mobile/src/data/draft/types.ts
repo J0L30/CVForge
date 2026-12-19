@@ -1,5 +1,5 @@
 import type { RouterOutput } from "@/api/client";
-import type { Proposal, ProposalApplications } from "@reactive-resume/resume/proposals";
+import type { Proposal, ProposalApplications } from "@cvforge/resume/proposals";
 // The draft store contract (M3-T3 implements it), for resumes and cover letters. It ports
 // apps/web/src/features/resume/builder/draft.ts: a debounced save (500 ms resumes, 800 ms letters), undo/redo,
 // kv-store persistence with an offline queue, and a conflict check on reconnect.

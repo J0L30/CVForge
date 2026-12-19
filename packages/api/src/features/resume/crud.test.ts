@@ -1,8 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
 import { createRouterClient, ORPCError } from "@orpc/server";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 
 const mocks = vi.hoisted(() => ({
 	create: vi.fn(),
@@ -114,7 +114,7 @@ describe("resume write route validation", () => {
 			context: {
 				locale: "en-US",
 				reqHeaders: new Headers(),
-				user: { id: "guest-id", name: "Guest", email: "temp-1@reactive-resume.local", isAnonymous: true },
+				user: { id: "guest-id", name: "Guest", email: "temp-1@cvforge.local", isAnonymous: true },
 			} as never,
 		});
 
@@ -129,14 +129,14 @@ describe("resume write route validation", () => {
 			context: {
 				locale: "en-US",
 				reqHeaders: new Headers(),
-				user: { id: "user-id", name: "Sam", email: "sam@reactive-resume.local", isAnonymous: false },
+				user: { id: "user-id", name: "Sam", email: "sam@cvforge.local", isAnonymous: false },
 			} as never,
 		});
 
 		await client.create({ name: "Untitled", tags: [], withSampleData: false });
 
 		const created = mocks.create.mock.calls.at(-1)?.[0] as { data: { basics: { email: string } } };
-		expect(created.data.basics.email).toBe("sam@reactive-resume.local");
+		expect(created.data.basics.email).toBe("sam@cvforge.local");
 	});
 
 	it("allows overlong slug on update to reach the service for change-sensitive check", async () => {

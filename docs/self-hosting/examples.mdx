@@ -1,6 +1,6 @@
 ---
 title: "Deployment examples"
-description: "Copy-ready setups for self-hosted Reactive Resume: Caddy, Traefik and nginx with HTTPS, S3 storage, Redis, local AI with Ollama, and more."
+description: "Copy-ready setups for self-hosted CVForge: Caddy, Traefik and nginx with HTTPS, S3 storage, Redis, local AI with Ollama, and more."
 ---
 
 Each section on this page solves one common self-hosting task and builds on the two-container setup from
@@ -71,14 +71,14 @@ services:
       timeout: 5s
       retries: 10
 
-  reactive-resume:
-    image: amruthpillai/reactive-resume:latest
+  cvforge:
+    image: amruthpillai/cvforge:latest
     restart: unless-stopped
     env_file: .env
     environment:
       TRUSTED_PROXIES: "172.30.107.2"
     volumes:
-      - reactive_resume_data:/app/data
+      - cvforge_data:/app/data
     depends_on:
       postgres:
         condition: service_healthy
@@ -86,7 +86,7 @@ services:
 volumes:
   caddy_data:
   postgres_data:
-  reactive_resume_data:
+  cvforge_data:
 
 networks:
   default:
@@ -100,7 +100,7 @@ resume.example.com {
 	request_body {
 		max_size 50MB
 	}
-	reverse_proxy reactive-resume:3000 {
+	reverse_proxy cvforge:3000 {
 		header_up -CF-Connecting-IP
 		header_up -CF-Connecting-IPv6
 		header_up -True-Client-IP
@@ -157,33 +157,33 @@ services:
       timeout: 5s
       retries: 10
 
-  reactive-resume:
-    image: amruthpillai/reactive-resume:latest
+  cvforge:
+    image: amruthpillai/cvforge:latest
     restart: unless-stopped
     env_file: .env
     environment:
       TRUSTED_PROXIES: "172.30.107.2"
     volumes:
-      - reactive_resume_data:/app/data
+      - cvforge_data:/app/data
     depends_on:
       postgres:
         condition: service_healthy
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.reactive-resume.rule=Host(`resume.example.com`)"
-      - "traefik.http.routers.reactive-resume.entrypoints=websecure"
-      - "traefik.http.routers.reactive-resume.tls.certresolver=letsencrypt"
-      - "traefik.http.services.reactive-resume.loadbalancer.server.port=3000"
+      - "traefik.http.routers.cvforge.rule=Host(`resume.example.com`)"
+      - "traefik.http.routers.cvforge.entrypoints=websecure"
+      - "traefik.http.routers.cvforge.tls.certresolver=letsencrypt"
+      - "traefik.http.services.cvforge.loadbalancer.server.port=3000"
       # Drop client-supplied IP headers; Traefik sets X-Forwarded-For itself.
-      - "traefik.http.middlewares.reactive-resume-ip.headers.customrequestheaders.CF-Connecting-IP="
-      - "traefik.http.middlewares.reactive-resume-ip.headers.customrequestheaders.CF-Connecting-IPv6="
-      - "traefik.http.middlewares.reactive-resume-ip.headers.customrequestheaders.True-Client-IP="
-      - "traefik.http.routers.reactive-resume.middlewares=reactive-resume-ip"
+      - "traefik.http.middlewares.cvforge-ip.headers.customrequestheaders.CF-Connecting-IP="
+      - "traefik.http.middlewares.cvforge-ip.headers.customrequestheaders.CF-Connecting-IPv6="
+      - "traefik.http.middlewares.cvforge-ip.headers.customrequestheaders.True-Client-IP="
+      - "traefik.http.routers.cvforge.middlewares=cvforge-ip"
 
 volumes:
   traefik_letsencrypt:
   postgres_data:
-  reactive_resume_data:
+  cvforge_data:
 
 networks:
   default:
@@ -202,7 +202,7 @@ This example serves one application hostname. To add a short alias or let users 
 
 With [nginx](https://nginx.org/) you manage certificates yourself, for example with
 [Certbot](https://certbot.eff.org/). Add this service to the compose file from the Docker guide, and remove the
-`ports` entry from the `reactive-resume` service:
+`ports` entry from the `cvforge` service:
 
 ```yaml compose.yml
 nginx:
@@ -218,7 +218,7 @@ nginx:
     - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
     - ./certs:/etc/nginx/certs:ro
   depends_on:
-    - reactive-resume
+    - cvforge
 ```
 
 Add the following to the app service and to the top level of that compose file, respectively. This fixes nginx's
@@ -226,7 +226,7 @@ private address and trusts only that address:
 
 ```yaml compose.yml
 services:
-  reactive-resume:
+  cvforge:
     environment:
       TRUSTED_PROXIES: "172.30.107.2"
 
@@ -257,7 +257,7 @@ server {
     client_max_body_size 50m;
 
     location / {
-        proxy_pass http://reactive-resume:3000;
+        proxy_pass http://cvforge:3000;
         proxy_http_version 1.1;
 
         proxy_set_header Host              $host;
@@ -285,7 +285,7 @@ If you already run PostgreSQL, or use a managed database, leave out the `postgre
 at your server. Create an empty database and a user that owns it; the app creates its tables on first start.
 
 ```bash .env
-DATABASE_URL="postgresql://reactive_resume:password@db.example.com:5432/reactive_resume?sslmode=verify-full"
+DATABASE_URL="postgresql://cvforge:password@db.example.com:5432/cvforge?sslmode=verify-full"
 ```
 
 - Use `sslmode=verify-full` (or your provider's equivalent) whenever the connection leaves the host, so the app checks
@@ -305,7 +305,7 @@ objects with its own credentials and serves them itself.
     ```bash .env
     S3_ACCESS_KEY_ID="AKIA..."
     S3_SECRET_ACCESS_KEY="..."
-    S3_BUCKET="my-reactive-resume"
+    S3_BUCKET="my-cvforge"
     S3_REGION="eu-central-1"
     ```
   </Tab>
@@ -313,7 +313,7 @@ objects with its own credentials and serves them itself.
     ```bash .env
     S3_ACCESS_KEY_ID="..."
     S3_SECRET_ACCESS_KEY="..."
-    S3_BUCKET="reactive-resume"
+    S3_BUCKET="cvforge"
     S3_REGION="auto"
     S3_ENDPOINT="https://<account-id>.r2.cloudflarestorage.com"
     ```
@@ -322,7 +322,7 @@ objects with its own credentials and serves them itself.
     ```bash .env
     S3_ACCESS_KEY_ID="..."
     S3_SECRET_ACCESS_KEY="..."
-    S3_BUCKET="reactive-resume"
+    S3_BUCKET="cvforge"
     S3_ENDPOINT="http://minio:9000"
     S3_FORCE_PATH_STYLE="true"
     ```
@@ -412,7 +412,7 @@ accepts public `https://` provider addresses, so you turn on a flag that allows 
 
   </Step>
 
-  <Step title="Add the provider in Reactive Resume">
+  <Step title="Add the provider in CVForge">
     Open **Settings**, then **AI**, and select **Add a connection**. Choose **Ollama** as the provider and
     fill in:
 
@@ -492,11 +492,11 @@ Swarm service then looks like this:
 
 ```yaml compose-swarm.yml
 services:
-  reactive-resume:
-    image: amruthpillai/reactive-resume:v6
+  cvforge:
+    image: amruthpillai/cvforge:v6
     env_file: .env
     networks:
-      - reactive_resume
+      - cvforge
     deploy:
       replicas: 2
       update_config:
@@ -504,11 +504,11 @@ services:
         failure_action: rollback
 
 networks:
-  reactive_resume:
+  cvforge:
     driver: overlay
 ```
 
-Deploy it with `docker stack deploy -c compose-swarm.yml reactive-resume`, next to your PostgreSQL, Redis and S3
+Deploy it with `docker stack deploy -c compose-swarm.yml cvforge`, next to your PostgreSQL, Redis and S3
 services, and route traffic to it with your proxy.
 
 ## Share your setup

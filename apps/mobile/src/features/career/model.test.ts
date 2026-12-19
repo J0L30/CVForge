@@ -1,5 +1,5 @@
-import { offerTermsSchema } from "@reactive-resume/schema/career";
-import { parseAmount } from "@reactive-resume/utils/amount";
+import { offerTermsSchema } from "@cvforge/schema/career";
+import { parseAmount } from "@cvforge/utils/amount";
 import { amountEntry, betterBase, betterLeave, movePriority, priorityItems } from "./model";
 const offer = (values: Record<string, unknown>) =>
 	offerTermsSchema.parse({ currency: "EUR", period: "year", base: null, variable: null, ...values });

@@ -1,11 +1,11 @@
-import type { WorkspaceTab } from "@reactive-resume/schema/career";
+import type { WorkspaceTab } from "@cvforge/schema/career";
 import { tool, type ToolSet } from "ai";
 import { and, desc, eq } from "drizzle-orm";
 import z from "zod";
-import { careerSystemPromptTemplate } from "@reactive-resume/ai/prompts";
-import { db } from "@reactive-resume/db/client";
-import { application, applicationLane, careerArtifact } from "@reactive-resume/db/schema";
-import { careerStoryInputSchema, factCategorySchema } from "@reactive-resume/schema/career";
+import { careerSystemPromptTemplate } from "@cvforge/ai/prompts";
+import { db } from "@cvforge/db/client";
+import { application, applicationLane, careerArtifact } from "@cvforge/db/schema";
+import { careerStoryInputSchema, factCategorySchema } from "@cvforge/schema/career";
 import { activeApplications } from "../applications/access";
 import { careerService, modelFact } from "./service";
 

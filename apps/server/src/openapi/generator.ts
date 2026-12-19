@@ -6,14 +6,14 @@ import {
 	JSON_SCHEMA_REGISTRY,
 	ZodToJsonSchemaConverter,
 } from "@orpc/zod/zod4";
-import { downloadResumePdfProcedure } from "@reactive-resume/api/features/resume/export";
-import { restAliases } from "@reactive-resume/api/rest";
-import router from "@reactive-resume/api/routers";
-import { careerProfileDataSchema } from "@reactive-resume/schema/career";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { createResumeDataJsonSchema } from "@reactive-resume/schema/resume/json-schema";
-import { writableResumeDataSchema } from "@reactive-resume/schema/resume/write";
-import { searchRegionsSchema } from "@reactive-resume/utils/region";
+import { downloadResumePdfProcedure } from "@cvforge/api/features/resume/export";
+import { restAliases } from "@cvforge/api/rest";
+import router from "@cvforge/api/routers";
+import { careerProfileDataSchema } from "@cvforge/schema/career";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { createResumeDataJsonSchema } from "@cvforge/schema/resume/json-schema";
+import { writableResumeDataSchema } from "@cvforge/schema/resume/write";
+import { searchRegionsSchema } from "@cvforge/utils/region";
 
 export const openAPIRouter = {
 	...router,
@@ -80,7 +80,7 @@ const healthDependencySchema = {
 const healthResponseSchema = {
 	type: "object",
 	properties: {
-		service: { type: "string", enum: ["reactive-resume"] },
+		service: { type: "string", enum: ["cvforge"] },
 		version: { type: "string", description: "The running application's build version." },
 		revision: {
 			anyOf: [{ type: "string", pattern: "^[a-f0-9]{40}$" }, { enum: [null] }],
@@ -126,12 +126,12 @@ function legacyOperationIds() {
 export async function generateOpenApiSpec({ appUrl, version }: GenerateOpenApiSpecOptions) {
 	const spec = await openAPIGenerator.generate(openAPIRouter, {
 		info: {
-			title: "Reactive Resume",
+			title: "CVForge",
 			version,
 			description:
-				"Reactive Resume API. Mutations do not support Idempotency-Key. Do not automatically retry POST, PUT, PATCH or DELETE requests after a timeout: first read the resource to determine whether the operation succeeded. Existing enum values and response shapes are retained for compatibility.",
+				"CVForge API. Mutations do not support Idempotency-Key. Do not automatically retry POST, PUT, PATCH or DELETE requests after a timeout: first read the resource to determine whether the operation succeeded. Existing enum values and response shapes are retained for compatibility.",
 			license: { name: "MIT", url: "https://github.com/reactive-resume/reactive-resume/blob/main/LICENSE" },
-			contact: { name: "Amruth Pillai", email: "amruth@rxresu.me", url: "https://amruthpillai.com" },
+			contact: { name: "Amruth Pillai", email: "amruth@cvforge.app", url: "https://amruthpillai.com" },
 		},
 		servers: [{ url: `${appUrl}/api/openapi` }],
 		paths: {
@@ -156,7 +156,7 @@ export async function generateOpenApiSpec({ appUrl, version }: GenerateOpenApiSp
 				},
 			},
 		},
-		externalDocs: { url: "https://docs.rxresu.me", description: "Reactive Resume Documentation" },
+		externalDocs: { url: "https://docs.rxresu.me", description: "CVForge Documentation" },
 		commonSchemas: {
 			ResumeData: { schema: writableResumeDataSchema, strategy: "input" },
 		},

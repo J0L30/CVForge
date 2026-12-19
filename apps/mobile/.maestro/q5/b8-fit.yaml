@@ -1,17 +1,17 @@
 # B8 · Fit runs the web's spacing and size steps and offers Undo once it lands on one page (`fit=over` starts a step
 # too long), and Undo takes the step back; while it measures, "Measuring page fit…" sits beside the spinner, and a
 # preview that never answers stops Fit with "The preview took too long to update, so Fit stopped." (`fit=slow`).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B8-Layout?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B8-Layout?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://builder/resume-product/design/layout?fit=over
+- openLink: app.cvforge.storyboard://builder/resume-product/design/layout?fit=over
 - extendedWaitUntil:
     visible: Fit to one page
     timeout: 10000
@@ -30,7 +30,7 @@ appId: me.rxresu.storyboard
     visible:
       id: status-redo
     timeout: 5000
-- openLink: me.rxresu.storyboard://builder/resume-product/design/layout?fit=slow
+- openLink: app.cvforge.storyboard://builder/resume-product/design/layout?fit=slow
 - extendedWaitUntil:
     visible: Fit to one page
     timeout: 10000

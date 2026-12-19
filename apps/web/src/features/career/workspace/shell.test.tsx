@@ -1,14 +1,14 @@
 // @vitest-environment happy-dom
 import type { SavedItem } from "../hooks";
 import type { Application } from "@/features/applications/types";
-import type { CareerWorkspace } from "@reactive-resume/schema/career";
+import type { CareerWorkspace } from "@cvforge/schema/career";
 import type { ReactNode } from "react";
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, beforeEach, expect, it, vi } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { I18nProvider } from "@lingui/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { EMPTY_WORKSPACE, offerTermsSchema } from "@reactive-resume/schema/career";
+import { EMPTY_WORKSPACE, offerTermsSchema } from "@cvforge/schema/career";
 import { Workspace } from "./shell";
 
 const api = vi.hoisted(() => ({
@@ -70,7 +70,7 @@ vi.mock("@tanstack/react-router", () => ({
 		</a>
 	),
 }));
-vi.mock("@reactive-resume/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "desktop" }));
+vi.mock("@cvforge/ui/hooks/use-breakpoint", () => ({ useBreakpoint: () => "desktop" }));
 vi.mock("@/features/settings/integrations/hooks/use-has-usable-ai-provider", () => ({
 	useHasUsableAiProvider: () => ({ usableProviders: [], isLoading: false }),
 }));
@@ -87,7 +87,7 @@ vi.mock("./practise", () => ({ PractiseTab: () => null }));
 vi.mock("./debrief", () => ({ DebriefTab: () => null }));
 vi.mock("./messages", () => ({ MessagesTab: () => null }));
 vi.mock("./saved", () => ({ SavedTab: () => null }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: vi.fn() } }));
 
 const application: Application = {
 	id: "shell-application",

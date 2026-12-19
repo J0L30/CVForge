@@ -1,14 +1,14 @@
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { resumeFactProposals } from "@reactive-resume/resume/markdown";
-import { applicationTimelineEntrySchema } from "@reactive-resume/schema/applications/data";
-import { applicationPipelineSchema } from "@reactive-resume/schema/applications/lanes";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { resumeFactProposals } from "@cvforge/resume/markdown";
+import { applicationTimelineEntrySchema } from "@cvforge/schema/applications/data";
+import { applicationPipelineSchema } from "@cvforge/schema/applications/lanes";
 import {
 	EMPTY_WORKSPACE,
 	careerFactCorrectionSchema,
 	careerSourceSchema,
 	resumeFactsReviewSchema,
-} from "@reactive-resume/schema/career";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+} from "@cvforge/schema/career";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { visitorShape } from "./board-fixtures";
 import { now } from "./clock";
 import { fixtureArtifact } from "./fixture-artifacts";
@@ -898,8 +898,8 @@ export function fixtureWrite(operation: string, input: Row, state: FixtureState)
 		state.customDomain = {
 			hostname: input.hostname,
 			verified: false,
-			target: "rxresu.me",
-			txtName: "_rxresu",
+			target: "cvforge.app",
+			txtName: "_cvforge",
 			txtValue: "fixture",
 			records: [],
 			lastCheckedAt: null,

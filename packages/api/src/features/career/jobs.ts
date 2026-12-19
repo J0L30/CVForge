@@ -1,13 +1,13 @@
-import type { careerScheduleInputSchema } from "@reactive-resume/schema/career";
+import type { careerScheduleInputSchema } from "@cvforge/schema/career";
 import type z from "zod";
 import { ORPCError } from "@orpc/client";
 import { and, asc, desc, eq, inArray, isNull, lte, notInArray, or, sql } from "drizzle-orm";
-import { db } from "@reactive-resume/db/client";
-import * as tables from "@reactive-resume/db/schema";
-import { sendCareerNotification } from "@reactive-resume/email/transport";
-import { env } from "@reactive-resume/env/server";
-import { followUpInstant } from "@reactive-resume/schema/applications/follow-up";
-import { generateId } from "@reactive-resume/utils/string";
+import { db } from "@cvforge/db/client";
+import * as tables from "@cvforge/db/schema";
+import { sendCareerNotification } from "@cvforge/email/transport";
+import { env } from "@cvforge/env/server";
+import { followUpInstant } from "@cvforge/schema/applications/follow-up";
+import { generateId } from "@cvforge/utils/string";
 import { STALE_AGENT_RUN_TTL_MS } from "../agent/runs";
 import { aiProvidersService } from "../ai-providers/service";
 import { availableApplicationContext } from "../applications/access";
@@ -865,7 +865,7 @@ async function sendPendingEmail() {
 			const sent = await sendCareerNotification({
 				to: owner.email,
 				subject: noticeText(notification.notice).title,
-				text: "You have a career update in Reactive Resume.",
+				text: "You have a career update in CVForge.",
 				url: new URL(notification.url ?? CAREER_URL, env.APP_URL).toString(),
 				key: notification.key,
 			});

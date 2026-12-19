@@ -815,7 +815,7 @@ export const metadataSchema = z.object({
 			showCredit: z
 				.boolean()
 				.catch(true)
-				.describe("Whether the web page shows the small 'Made with Reactive Resume' footer."),
+				.describe("Whether the web page shows the small 'Made with CVForge' footer."),
 			css: z
 				.string()
 				.max(WEB_PAGE_CSS_MAX_LENGTH)

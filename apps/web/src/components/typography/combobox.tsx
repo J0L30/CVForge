@@ -2,8 +2,8 @@ import type { MultiComboboxProps, SingleComboboxProps } from "@/components/ui/co
 import { t } from "@lingui/core/macro";
 import { useEffect, useRef, useState } from "react";
 import { List, useListRef, type RowComponentProps } from "react-window";
-import { fontList, getFont, getFontDisplayName, getFontSearchKeywords, sortFontWeights } from "@reactive-resume/fonts";
-import { Button } from "@reactive-resume/ui/components/button";
+import { fontList, getFont, getFontDisplayName, getFontSearchKeywords, sortFontWeights } from "@cvforge/fonts";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	ComboboxRoot,
 	ComboboxTrigger,
@@ -13,12 +13,12 @@ import {
 	ComboboxList,
 	ComboboxItem,
 	ComboboxEmpty,
-} from "@reactive-resume/ui/components/combobox";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { InputGroupAddon } from "@reactive-resume/ui/components/input-group";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/combobox";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { InputGroupAddon } from "@cvforge/ui/components/input-group";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { cn } from "@cvforge/utils/style";
 import { FontDisplay } from "./font-display";
 import { Combobox } from "@/components/ui/combobox";
 

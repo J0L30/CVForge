@@ -8,7 +8,7 @@ import { createFileIn } from "./save-file";
 import { getRetainedAccountScope } from "@/auth/session";
 
 export type QueueBundle = {
-	format: "reactive-resume-queued-changes";
+	format: "cvforge-queued-changes";
 	version: 1;
 	scope: string;
 	exportedAt: string;
@@ -22,7 +22,7 @@ export async function exportQueued(): Promise<QueueBundle> {
 	const [resumes, letters] = await Promise.all([resume.exportPending(), letter.exportPending()]);
 	if (scope !== getRetainedAccountScope()) throw new Error("The account changed. Try again.");
 	return {
-		format: "reactive-resume-queued-changes",
+		format: "cvforge-queued-changes",
 		version: 1,
 		scope,
 		exportedAt: now().toISOString(),
@@ -32,7 +32,7 @@ export async function exportQueued(): Promise<QueueBundle> {
 	};
 }
 export function isQueueBundle(value: unknown): value is QueueBundle {
-	return !!value && typeof value === "object" && "format" in value && value.format === "reactive-resume-queued-changes";
+	return !!value && typeof value === "object" && "format" in value && value.format === "cvforge-queued-changes";
 }
 export async function restoreQueued(input: unknown): Promise<void> {
 	const value = decode(input);

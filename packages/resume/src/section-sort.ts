@@ -1,7 +1,7 @@
-import type { ResumeDates } from "@reactive-resume/schema/resume/dates";
-import type { PeriodEndpoint } from "@reactive-resume/schema/resume/period";
-import { resumeDatesToPeriod } from "@reactive-resume/schema/resume/dates";
-import { isReversedPeriod, parsePeriod } from "@reactive-resume/schema/resume/period";
+import type { ResumeDates } from "@cvforge/schema/resume/dates";
+import type { PeriodEndpoint } from "@cvforge/schema/resume/period";
+import { resumeDatesToPeriod } from "@cvforge/schema/resume/dates";
+import { isReversedPeriod, parsePeriod } from "@cvforge/schema/resume/period";
 
 type SectionItemWithPeriod = {
 	id: string;

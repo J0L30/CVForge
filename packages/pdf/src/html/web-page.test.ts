@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { HOST } from "../forme/primitives";
 import { toHtml } from "./to-html";
 import { renderResumeWebPage } from "./web-page";
@@ -152,11 +152,11 @@ it("marks only contact details that Share can hide in the rendered template", as
 it("renders the translated password-page credit only when its URL is provided, escaping both", async () => {
 	const { renderPasswordDocument } = await import("./document");
 	const { webPageMessages } = await import("./messages");
-	const messages = { ...webPageMessages("en-US"), credit: "Made <with> Reactive Resume" };
+	const messages = { ...webPageMessages("en-US"), credit: "Made <with> CVForge" };
 	const options = { lang: "en-US", messages, wrongPassword: false };
 	expect(renderPasswordDocument(options)).not.toContain('class="password-credit"');
 	const html = renderPasswordDocument({ ...options, creditUrl: 'https://example.com/?a=1&b="x"' });
 	expect(html).toContain('class="password-credit"');
-	expect(html).toContain("Made &lt;with&gt; Reactive Resume");
+	expect(html).toContain("Made &lt;with&gt; CVForge");
 	expect(html).toContain('href="https://example.com/?a=1&amp;b=&quot;x&quot;"');
 });

@@ -50,7 +50,7 @@ describe("account scope", () => {
 		const listener = vi.fn();
 		const stop = subscribeAccountChange(listener);
 		const event = new Event("storage");
-		Object.defineProperty(event, "key", { value: "reactive-resume:account-change" });
+		Object.defineProperty(event, "key", { value: "cvforge:account-change" });
 		window.dispatchEvent(event);
 		expect(listener).toHaveBeenCalledOnce();
 		expect(getAccountId()).toBeNull();
@@ -75,7 +75,7 @@ describe("account scope", () => {
 		const stopSecond = subscribeAccountChange(second);
 		const before = getAccountGeneration();
 		const event = new Event("storage");
-		Object.defineProperty(event, "key", { value: "reactive-resume:account-change" });
+		Object.defineProperty(event, "key", { value: "cvforge:account-change" });
 		window.dispatchEvent(event);
 		expect(first).toHaveBeenCalledOnce();
 		expect(second).toHaveBeenCalledOnce();

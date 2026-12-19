@@ -3,7 +3,7 @@ import * as DocumentPicker from "expo-document-picker";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import { View } from "react-native";
-import { pdfVerdict } from "@reactive-resume/resume/ats-pdf";
+import { pdfVerdict } from "@cvforge/resume/ats-pdf";
 import { getPdfFindingMessage } from "./ats-messages";
 import { usePDFATSCheck } from "@/data";
 import {

@@ -1,6 +1,6 @@
 import { QueryClientProvider, useQuery, useQueryClient } from "@tanstack/react-query";
 import { createContext, useContext, useEffect, useMemo, useSyncExternalStore, type PropsWithChildren } from "react";
-import { generateId } from "@reactive-resume/utils/string";
+import { generateId } from "@cvforge/utils/string";
 import { fakeBackend, fixtureGeneration, isFake, subscribeFixture, seed, selectRealData } from "./fixtures";
 import { guestBackend } from "./guest";
 import { createAccountQueryClient } from "./query-client";

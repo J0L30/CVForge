@@ -1,12 +1,12 @@
 import type { Backend, Resource, ResourceInput, ResourceOutput } from "./resources";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { applicationProfileDataSchema } from "@reactive-resume/schema/application-profile";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { applicationProfileDataSchema } from "@cvforge/schema/application-profile";
 import {
 	applicationTimelineEntrySchema,
 	type ApplicationTimelineEntry,
-} from "@reactive-resume/schema/applications/data";
-import { careerProfileDataSchema, EMPTY_WORKSPACE, offerTermsSchema } from "@reactive-resume/schema/career";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+} from "@cvforge/schema/applications/data";
+import { careerProfileDataSchema, EMPTY_WORKSPACE, offerTermsSchema } from "@cvforge/schema/career";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { completeBoardSeed } from "./board-fixtures";
 import { setNow, setTimeZone, now } from "./clock";
 import { extendedSeed, fixtureRead, fixtureWrite, fixturePublicAccess, fixtureUnlock } from "./fixture-operations";

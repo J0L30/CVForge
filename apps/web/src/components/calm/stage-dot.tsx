@@ -1,6 +1,6 @@
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import type { ComponentProps } from "react";
-import { cn } from "@reactive-resume/utils/style";
+import { cn } from "@cvforge/utils/style";
 import { getStageLabel } from "@/features/applications/stages";
 
 const DOT_COLOR: Record<ApplicationStatus, string> = {

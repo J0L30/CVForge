@@ -1,11 +1,11 @@
-import type { CareerProfileUpdate } from "@reactive-resume/schema/career";
+import type { CareerProfileUpdate } from "@cvforge/schema/career";
 import { i18n } from "@lingui/core";
 import { t } from "@lingui/core/macro";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useRef, useState } from "react";
 import { View } from "react-native";
-import { careerProfileUpdateSchema } from "@reactive-resume/schema/career";
-import { parseAmount } from "@reactive-resume/utils/amount";
+import { careerProfileUpdateSchema } from "@cvforge/schema/career";
+import { parseAmount } from "@cvforge/utils/amount";
 import { amountEntry, priorityItems, movePriority } from "./model";
 import { ResourceState, useCareerLeaveGuard } from "./shared";
 import {

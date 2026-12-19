@@ -5,7 +5,7 @@ import {
 	needsAttention,
 	nextStepSortKey,
 	compareNextStepSortKeys,
-} from "@reactive-resume/schema/applications/next-step";
+} from "@cvforge/schema/applications/next-step";
 
 type Today = ReturnType<typeof useToday>;
 type Application = NonNullable<Today["applications"]["data"]>[number];

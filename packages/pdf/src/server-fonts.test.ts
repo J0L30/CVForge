@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { afterEach, expect, it, vi } from "vite-plus/test";
 import { act } from "react";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import * as embeddedFonts from "./forme/embedded-fonts";
 import { renderResume } from "./forme/render";
 import { createResumePdfFile } from "./server";

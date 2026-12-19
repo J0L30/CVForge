@@ -1027,8 +1027,8 @@ msgstr "允許"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "允許 {0} 使用你的 Reactive Resume？"
+msgid "Allow {0} to use your CVForge?"
+msgstr "允許 {0} 使用你的 CVForge？"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "輸入已儲存的一個備用驗證碼。"
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "請輸入您在瀏覽器中開啟 Reactive Resume 的地址。繼續前，應用程式會確認這是允許應用程式登入的 Reactive Resume 伺服器。"
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "請輸入您在瀏覽器中開啟 CVForge 的地址。繼續前，應用程式會確認這是允許應用程式登入的 CVForge 伺服器。"
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "找到 {0} 個章節"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "找到的職缺公告連結會由 Reactive Resume 和所讀取的網站讀取。"
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "找到的職缺公告連結會由 CVForge 和所讀取的網站讀取。"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "找到的職缺公告連結會由 Reactive Resume、所讀取的網站，以及在需要時由 {reader} 讀取。讀取服務可能會收費。"
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "找到的職缺公告連結會由 CVForge、所讀取的網站，以及在需要時由 {reader} 讀取。讀取服務可能會收費。"
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "為每一段經歷和學歷都標註時間段。"
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "前往 Reactive Resume"
+msgid "Go to CVForge"
+msgstr "前往 CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "已匯入 {imported} 份求職申請。{0} 列缺少公司或職位。"
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "可重新匯入 Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "可重新匯入 CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "尚無建議的編輯。"
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "沒有Reactive Resume伺服器在此位址應答。檢查拼寫，或詢問管理員伺服器是否允許應用程式登入。"
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "沒有CVForge伺服器在此位址應答。檢查拼寫，或詢問管理員伺服器是否允許應用程式登入。"
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "自您提出要求以來，線路發生了變化，因此沒有被替換。"
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resume 的麥克風已關閉。請輸入回答，或在設定中開啟。"
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForge 的麥克風已關閉。請輸入回答，或在設定中開啟。"
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

@@ -1,8 +1,8 @@
 import { beforeEach, describe, expect, it } from "vite-plus/test";
 import { i18n } from "@lingui/core";
 import { ORPCError } from "@orpc/client";
-import { AGENT_REPLY_ERRORS } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { SUBMITTED_DOCUMENT_LOCKED } from "@reactive-resume/schema/applications/errors";
+import { AGENT_REPLY_ERRORS } from "@cvforge/ai/tools/agent-tool-contracts";
+import { SUBMITTED_DOCUMENT_LOCKED } from "@cvforge/schema/applications/errors";
 import {
 	getOrpcErrorMessage,
 	getReadableErrorMessage,
@@ -48,7 +48,7 @@ describe("getReadableErrorMessage", () => {
 });
 
 describe("connection and reply failures", () => {
-	const offline = "Couldn't reach Reactive Resume. Check your internet connection, then try again.";
+	const offline = "Couldn't reach CVForge. Check your internet connection, then try again.";
 
 	it("names a lost connection in every browser's words, but not other type errors", () => {
 		for (const message of ["Failed to fetch", "Load failed", "NetworkError when attempting to fetch resource."])

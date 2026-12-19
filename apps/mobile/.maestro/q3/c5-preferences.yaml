@@ -1,11 +1,11 @@
 # C5 · Roles: suggestions from the resume appear as dashed chips to add. Pay: "Don't use pay to filter"; a partial
 # amount says "Enter a full amount, such as 95000. Your previous amount is unchanged." Priorities is an ordered list
 # with Move up and Move down.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/C5-Preferences?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C5-Preferences?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -76,12 +76,12 @@ appId: me.rxresu.storyboard
           point: "1032,801"
 - tapOn: Move up
 # C6 reads the new order.
-- openLink: me.rxresu.storyboard://career/offers
+- openLink: app.cvforge.storyboard://career/offers
 - extendedWaitUntil:
     visible: ".*follows your priorities: remote, then pay.*"
     timeout: 10000
 # Roles: suggestions from the resume as dashed chips.
-- openLink: me.rxresu.storyboard://storyboard/C5-NoRoles?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C5-NoRoles?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

@@ -1,9 +1,9 @@
 ---
 title: "Migrating from v5"
-description: "Upgrade a self-hosted Reactive Resume v5 installation to v6: back up, run the startup migrations, convert old styles, and check API and MCP changes."
+description: "Upgrade a self-hosted CVForge v5 installation to v6: back up, run the startup migrations, convert old styles, and check API and MCP changes."
 ---
 
-Reactive Resume v6 is a full redesign. For people using it, almost everything looks different; for you as the operator, the upgrade is a normal image or deployment update with a few things to plan for. This page walks through the upgrade and lists what changes in the database, the routes, the API, and the MCP server. For the user-facing changes, see [What's new in v6](/guides/whats-new-in-v6).
+CVForge v6 is a full redesign. For people using it, almost everything looks different; for you as the operator, the upgrade is a normal image or deployment update with a few things to plan for. This page walks through the upgrade and lists what changes in the database, the routes, the API, and the MCP server. For the user-facing changes, see [What's new in v6](/guides/whats-new-in-v6).
 
 This page is for installations already on v5. Coming from v4? Follow [Migrating from v4](/self-hosting/migration) first.
 
@@ -43,10 +43,10 @@ This page is for installations already on v5. Coming from v4? Follow [Migrating 
     ```bash
     docker compose pull
     docker compose up -d
-    docker compose logs -f reactive-resume
+    docker compose logs -f cvforge
     ```
 
-    Use your own service name if it isn't `reactive-resume`. Watch the log for `Running database migrations...` followed by `Database migrations completed`. The server starts serving only after that.
+    Use your own service name if it isn't `cvforge`. Watch the log for `Running database migrations...` followed by `Database migrations completed`. The server starts serving only after that.
 
     Building from the repository's `compose.yml` instead? See [Self-hosting with Docker](/self-hosting/docker) for the build command.
 
@@ -86,7 +86,7 @@ The script is `apps/server/dist/migrate-legacy-styles.mjs`, included in the Dock
     Converts every affected row in memory and prints counts. Nothing is written.
 
     ```bash
-    docker compose exec reactive-resume node apps/server/dist/migrate-legacy-styles.mjs
+    docker compose exec cvforge node apps/server/dist/migrate-legacy-styles.mjs
     ```
 
   </Step>
@@ -94,7 +94,7 @@ The script is `apps/server/dist/migrate-legacy-styles.mjs`, included in the Dock
     Every stylesheet it replaces is appended to the backup file (one JSON object per line) before its row is written. Put the file on persistent storage, such as the `/app/data` volume.
 
     ```bash
-    docker compose exec reactive-resume node apps/server/dist/migrate-legacy-styles.mjs --apply --backup /app/data/legacy-styles-backup.ndjson
+    docker compose exec cvforge node apps/server/dist/migrate-legacy-styles.mjs --apply --backup /app/data/legacy-styles-backup.ndjson
     ```
 
     It's safe to run again, for example after an interruption: converted rows are skipped. You can reuse the same backup file or start a new one.
@@ -104,7 +104,7 @@ The script is `apps/server/dist/migrate-legacy-styles.mjs`, included in the Dock
     Puts back the stylesheets recorded in the backup file, except on documents whose stylesheet was edited since.
 
     ```bash
-    docker compose exec reactive-resume node apps/server/dist/migrate-legacy-styles.mjs --restore /app/data/legacy-styles-backup.ndjson
+    docker compose exec cvforge node apps/server/dist/migrate-legacy-styles.mjs --restore /app/data/legacy-styles-backup.ndjson
     ```
 
   </Step>

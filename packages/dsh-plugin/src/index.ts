@@ -1,6 +1,6 @@
 /**
- * DeepSeek Harness plugin for Reactive Resume.
- * @module dsh-plugin-reactive-resume
+ * DeepSeek Harness plugin for CVForge.
+ * @module dsh-plugin-cvforge
  */
 
 import type { Config } from "./config";
@@ -17,7 +17,7 @@ import { buildPatchGuide } from "./prompt";
 export { Config } from "./config";
 
 /** Cordis plugin name used by loader diagnostics. */
-export const name = "reactive-resume";
+export const name = "cvforge";
 
 /**
  * Services required by this plugin.
@@ -31,7 +31,7 @@ export const name = "reactive-resume";
 export const inject: string[] = ["systemPrompt"];
 
 /**
- * Connect a Reactive Resume account to the session.
+ * Connect a CVForge account to the session.
  * @param ctx - plugin context carrying prompt assembly.
  * @param config - resolved plugin configuration. `Config` already rejects an
  *   invalid `serverName` at parse time, before `apply` ever runs.
@@ -59,7 +59,7 @@ export async function apply(ctx: Context, config: Config): Promise<void> {
 	ctx.systemPrompt.section({
 		// Namespaced by `serverName` so a second instance (e.g. a self-hosted
 		// account alongside the hosted one) doesn't collide on section name.
-		name: `reactive-resume:${config.serverName}`,
+		name: `cvforge:${config.serverName}`,
 		order: 150,
 		text: buildPatchGuide(config.serverName),
 	});

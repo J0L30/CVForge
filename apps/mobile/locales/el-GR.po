@@ -1027,8 +1027,8 @@ msgstr "Να επιτρέπεται"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Να επιτραπεί στο {0} η χρήση του Reactive Resume σας;"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Να επιτραπεί στο {0} η χρήση του CVForge σας;"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Εισαγάγετε έναν αποθηκευμένο εφεδρικό κωδικό."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Εισαγάγετε τη διεύθυνση στην οποία ανοίγετε το Reactive Resume σε ένα πρόγραμμα περιήγησης. Η εφαρμογή ελέγχει ότι είναι διακομιστής Reactive Resume που επιτρέπει τη σύνδεση στην εφαρμογή προτού συνεχίσετε."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Εισαγάγετε τη διεύθυνση στην οποία ανοίγετε το CVForge σε ένα πρόγραμμα περιήγησης. Η εφαρμογή ελέγχει ότι είναι διακομιστής CVForge που επιτρέπει τη σύνδεση στην εφαρμογή προτού συνεχίσετε."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "Βρέθηκαν {0} ενότητες"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Οι σύνδεσμοι αγγελιών που βρίσκονται διαβάζονται από το Reactive Resume και τους ιστότοπους που διαβάζονται."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Οι σύνδεσμοι αγγελιών που βρίσκονται διαβάζονται από το CVForge και τους ιστότοπους που διαβάζονται."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Οι σύνδεσμοι αγγελιών που βρίσκονται διαβάζονται από το Reactive Resume και, όταν χρειάζεται, από το {reader} και τους ιστότοπους που διαβάζονται. Ο αναγνώστης ενδέχεται να χρεώνει."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Οι σύνδεσμοι αγγελιών που βρίσκονται διαβάζονται από το CVForge και, όταν χρειάζεται, από το {reader} και τους ιστότοπους που διαβάζονται. Ο αναγνώστης ενδέχεται να χρεώνει."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Δώστε σε κάθε ρόλο και προσόν ένα εύρος ημερομηνιών."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Μετάβαση στο Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Μετάβαση στο CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "Εισήχθησαν {imported} αιτήσεις. Σε {0} γραμμές έλειπε η εταιρεία ή η θέση."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Εισάγεται ξανά στο Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "Εισάγεται ξανά στο CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Δεν υπάρχουν προτεινόμενες αλλαγές ακόμη."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Δεν απαντήθηκε διακομιστής Reactive Resume σε αυτή τη διεύθυνση. Ελέγξτε την ορθογραφία ή ρωτήστε τον διαχειριστή σας εάν ο διακομιστής επιτρέπει τη σύνδεση στην εφαρμογή."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Δεν απαντήθηκε διακομιστής CVForge σε αυτή τη διεύθυνση. Ελέγξτε την ορθογραφία ή ρωτήστε τον διαχειριστή σας εάν ο διακομιστής επιτρέπει τη σύνδεση στην εφαρμογή."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "Η γραμμή άλλαξε από τότε που το ζητήσατε, οπότε δεν αντικαταστάθηκε."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Το μικρόφωνο είναι απενεργοποιημένο για το Reactive Resume. Γράψτε την απάντηση ή ενεργοποιήστε το στις Ρυθμίσεις."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "Το μικρόφωνο είναι απενεργοποιημένο για το CVForge. Γράψτε την απάντηση ή ενεργοποιήστε το στις Ρυθμίσεις."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

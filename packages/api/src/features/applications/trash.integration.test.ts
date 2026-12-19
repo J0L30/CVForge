@@ -6,17 +6,17 @@ import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from "vite-
 import { createRouterClient } from "@orpc/server";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import * as tables from "@reactive-resume/db/schema";
-import { careerStoryInputSchema, EMPTY_WORKSPACE } from "@reactive-resume/schema/career";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import * as tables from "@cvforge/db/schema";
+import { careerStoryInputSchema, EMPTY_WORKSPACE } from "@cvforge/schema/career";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const fixture = vi.hoisted(() => ({ db: undefined as ReturnType<typeof drizzle> | undefined, directory: "" }));
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
 }));
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: {
 		APP_URL: "http://localhost:3000",
 		AUTH_SECRET: "isolated-trash-secret-at-least-32-characters",

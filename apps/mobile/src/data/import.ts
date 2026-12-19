@@ -1,19 +1,19 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { DocumentPickerAsset } from "expo-document-picker";
 import { t } from "@lingui/core/macro";
 import { File } from "expo-file-system";
 import { useEffect, useRef, useState } from "react";
-import { extractDocxText } from "@reactive-resume/import/docx-text";
-import { parseJSONResume } from "@reactive-resume/import/json-resume";
-import { parseReactiveResumeJSON } from "@reactive-resume/import/reactive-resume-json";
-import { parseReactiveResumeV4JSON } from "@reactive-resume/import/reactive-resume-v4-json";
+import { extractDocxText } from "@cvforge/import/docx-text";
+import { parseJSONResume } from "@cvforge/import/json-resume";
+import { parseReactiveResumeJSON } from "@cvforge/import/cvforge-json";
+import { parseReactiveResumeV4JSON } from "@cvforge/import/cvforge-v4-json";
 import {
 	pdfImportPreviewSchema,
 	reviewImport,
 	withLeftoverSection,
 	withLinkTargets,
 	type ImportReview,
-} from "@reactive-resume/import/review";
+} from "@cvforge/import/review";
 import { isQueueBundle, restoreQueued, type QueueBundle } from "./backup";
 import { dataClient } from "./client";
 import { ensureApproved, type Connection } from "./consent";
@@ -119,7 +119,7 @@ export async function readImportFile(file: DocumentPickerAsset, options: ImportO
 			data = parseResumeFileJSON(value);
 		} else if (extension === "zip") {
 			onStep?.("parsing");
-			const { parseLinkedInExport } = await import("@reactive-resume/import/linkedin");
+			const { parseLinkedInExport } = await import("@cvforge/import/linkedin");
 			data = parseLinkedInExport(await source.bytes());
 		} else if (extension === "pdf" || extension === "docx") {
 			if (options.ai || extension === "docx") {

@@ -1,13 +1,13 @@
 import type { BehaviorAnnotations } from "./annotations";
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import type { AnyProcedure, InferRouterInitialContext, RouterClient } from "@orpc/server";
-import type { RequestAuthentication, RequestPermission } from "@reactive-resume/api/context";
+import type { RequestAuthentication, RequestPermission } from "@cvforge/api/context";
 import { call, ORPCError } from "@orpc/server";
 import z from "zod";
-import { missingPermissionMessage, requiredPermission } from "@reactive-resume/api/context";
-import { restAliases } from "@reactive-resume/api/rest";
-import router from "@reactive-resume/api/routers";
-import { env } from "@reactive-resume/env/server";
+import { missingPermissionMessage, requiredPermission } from "@cvforge/api/context";
+import { restAliases } from "@cvforge/api/rest";
+import router from "@cvforge/api/routers";
+import { env } from "@cvforge/env/server";
 import {
 	READ_EXTERNAL,
 	READ_IDEMPOTENT,

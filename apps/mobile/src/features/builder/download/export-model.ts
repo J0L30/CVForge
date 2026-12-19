@@ -1,13 +1,13 @@
 import type { RouterOutput } from "@/api/client";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { EXPORT_FILE_NAME_MAX_LENGTH } from "@reactive-resume/schema/resume/data";
-import { sanitizeFileName } from "@reactive-resume/utils/file";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { EXPORT_FILE_NAME_MAX_LENGTH } from "@cvforge/schema/resume/data";
+import { sanitizeFileName } from "@cvforge/utils/file";
 type Letter = RouterOutput["coverLetters"]["getById"];
 export function letterBackup(letter: Letter) {
 	const { name, recipient, content, greeting, signOff, layout, recipientName, recipientCompany, letterDate, style } =
 		letter;
 	return {
-		format: "reactive-resume-cover-letter",
+		format: "cvforge-cover-letter",
 		version: 1,
 		name,
 		recipient,

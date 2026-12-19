@@ -40,7 +40,7 @@ vi.mock("@/libs/orpc/client", () => {
 	};
 });
 vi.mock("@/libs/error-message", () => ({ toastError: toastErrorMock }));
-vi.mock("@reactive-resume/ui/components/toast", () => ({ toast: { add: toastAdd } }));
+vi.mock("@cvforge/ui/components/toast", () => ({ toast: { add: toastAdd } }));
 const saved = {
 	id: "saved",
 	question: "Describe your project",

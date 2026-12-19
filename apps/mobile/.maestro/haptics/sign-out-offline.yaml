@@ -1,13 +1,13 @@
 # S1 → S8: Sign out with two queued changes while offline opens S8 and plays `warning`; Keep working closes it.
 # `queued=offline-two` is the storyboard build's stand-in for a queue and a dead network (the simulator can't go offline
 # from a flow).
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://settings?queued=offline-two
+- openLink: app.cvforge.storyboard://settings?queued=offline-two
 - tapOn:
     id: settings-sign-out
 - extendedWaitUntil:

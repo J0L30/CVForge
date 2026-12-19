@@ -1,9 +1,9 @@
 // Entry actions shared by B2 (swipe, hold), B3 (Delete entry, ···) and B21: each is one undo step, and the
 // reversible ones offer Undo in a toast as well as in the status line.
-import type { CustomSectionItem } from "@reactive-resume/schema/resume/data";
+import type { CustomSectionItem } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
-import { createEntry } from "@reactive-resume/resume/entries";
-import { generateId } from "@reactive-resume/utils/string";
+import { createEntry } from "@cvforge/resume/entries";
+import { generateId } from "@cvforge/utils/string";
 import { editResume } from "./document";
 import { type BuilderSection, getEntries } from "./model";
 import { useResumeStore } from "@/data";

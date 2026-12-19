@@ -1,6 +1,6 @@
-import type { Proposal, ProposalApplications, ProposalSnapshot } from "@reactive-resume/resume/proposals";
-import type { AiUsageSummary } from "@reactive-resume/schema/ai-usage";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { Proposal, ProposalApplications, ProposalSnapshot } from "@cvforge/resume/proposals";
+import type { AiUsageSummary } from "@cvforge/schema/ai-usage";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { QueryClient, QueryKey } from "@tanstack/react-query";
 import type { WritableDraft } from "immer";
 import { t } from "@lingui/core/macro";
@@ -18,12 +18,12 @@ import {
 	readProposalApplications,
 	proposalAiOperationIds,
 	restoreProposalApplications,
-} from "@reactive-resume/resume/proposals";
-import { aiOperationIdsSchema } from "@reactive-resume/schema/ai-usage";
-import { parseResumeData, withSavedMetadata } from "@reactive-resume/schema/resume/data";
-import { syncResumeDates } from "@reactive-resume/schema/resume/dates";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { generateId } from "@reactive-resume/utils/string";
+} from "@cvforge/resume/proposals";
+import { aiOperationIdsSchema } from "@cvforge/schema/ai-usage";
+import { parseResumeData, withSavedMetadata } from "@cvforge/schema/resume/data";
+import { syncResumeDates } from "@cvforge/schema/resume/dates";
+import { toast } from "@cvforge/ui/components/toast";
+import { generateId } from "@cvforge/utils/string";
 import { orpc, streamClient } from "@/libs/orpc/client";
 
 export type Resume = {
@@ -165,7 +165,7 @@ const HISTORY_COALESCE_MS = 500;
 const FIELD_COALESCE_MS = 1000;
 // Bounded stacks. Entries are shared-structure references, so 200 steps stay cheap.
 const MAX_HISTORY_ENTRIES = 200;
-const UNSAVED_STORAGE_PREFIX = "reactive-resume:unsaved:";
+const UNSAVED_STORAGE_PREFIX = "cvforge:unsaved:";
 const runtimes = new Map<string, Runtime>();
 
 // Coalescing bookkeeping. Not reactive — only decides whether the next edit opens a new undo step.

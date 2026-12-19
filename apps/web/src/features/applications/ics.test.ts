@@ -19,11 +19,11 @@ describe("buildIcs", () => {
 		expect(ics.split("\r\n")).toEqual([
 			"BEGIN:VCALENDAR",
 			"VERSION:2.0",
-			"PRODID:-//Reactive Resume//Applications//EN",
+			"PRODID:-//CVForge//Applications//EN",
 			"CALSCALE:GREGORIAN",
 			"METHOD:PUBLISH",
 			"BEGIN:VEVENT",
-			"UID:i1@reactive-resume",
+			"UID:i1@cvforge",
 			// A later download supersedes this one: same UID, higher SEQUENCE.
 			"SEQUENCE:1790584200",
 			"DTSTAMP:20260928T083000Z",

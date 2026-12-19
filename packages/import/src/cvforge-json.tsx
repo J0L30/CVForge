@@ -1,6 +1,6 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { rethrowAsImportError } from "./error";
 
 const BUILT_IN_LAYOUT_SECTION_IDS = defaultResumeData.metadata.layout.pages.flatMap(({ main, sidebar }) => [

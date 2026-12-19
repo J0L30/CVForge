@@ -2,13 +2,13 @@
 // and a plain sentence, one card per open issue with exactly one fix, passing checks folded into one row, and the
 // exported-PDF check. Job match: which posting, one count (never a percentage), missing terms with one Add each, then
 // "Already covered".
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { BottomTabNavigationProp } from "expo-router/js-tabs";
 import { plural, t } from "@lingui/core/macro";
 import { useLocalSearchParams, useNavigation, useRouter } from "expo-router";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
-import { createEntry } from "@reactive-resume/resume/entries";
+import { createEntry } from "@cvforge/resume/entries";
 import {
 	BuilderScreen,
 	editResume,

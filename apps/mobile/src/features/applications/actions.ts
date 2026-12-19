@@ -1,7 +1,7 @@
 import type { CLOSED_REASONS } from "./model";
 // Stage moves, Close, Reopen and Move to Trash, shared by J1, J2, J6, J7 and J9. Applied means sent: every route to
 // Applied opens J7's "What did you send?" step; nothing changes until it is confirmed.
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
 import { useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "expo-router";

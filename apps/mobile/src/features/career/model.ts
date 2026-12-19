@@ -1,5 +1,5 @@
-import type { CareerSource } from "@reactive-resume/schema/career";
-import type { OfferTerms } from "@reactive-resume/schema/career";
+import type { CareerSource } from "@cvforge/schema/career";
+import type { OfferTerms } from "@cvforge/schema/career";
 import { t } from "@lingui/core/macro";
 export function betterBase(a: OfferTerms, b: OfferTerms) {
 	return a.currency === b.currency && a.period === b.period && a.base !== null && b.base !== null && a.base > b.base;

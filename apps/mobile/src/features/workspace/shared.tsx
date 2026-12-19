@@ -4,7 +4,7 @@ import type { DataKind } from "@/data";
 import { t } from "@lingui/core/macro";
 import { useRef, useState } from "react";
 import { View } from "react-native";
-import { aiVoiceModels } from "@reactive-resume/ai/types";
+import { aiVoiceModels } from "@cvforge/ai/types";
 import {
 	ensureApproved,
 	providerConnection,

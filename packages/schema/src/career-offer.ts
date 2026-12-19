@@ -1,6 +1,6 @@
 import type { OfferTerms } from "./career";
-import { parseAmount, parseDecimal } from "@reactive-resume/utils/amount";
-import { fromZonedDateTime } from "@reactive-resume/utils/timezone";
+import { parseAmount, parseDecimal } from "@cvforge/utils/amount";
+import { fromZonedDateTime } from "@cvforge/utils/timezone";
 import { careerOfferInputSchema } from "./career";
 
 type OfferEntry = {

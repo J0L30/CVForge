@@ -1,5 +1,5 @@
 // S4's five drawn fields over the application profile's data (given and family name, address, links).
-import { applicationProfileDataSchema } from "@reactive-resume/schema/application-profile";
+import { applicationProfileDataSchema } from "@cvforge/schema/application-profile";
 
 export type ProfileData = ReturnType<typeof applicationProfileDataSchema.parse>;
 export type ProfileFields = { name: string; email: string; phone: string; city: string; linkedIn: string };

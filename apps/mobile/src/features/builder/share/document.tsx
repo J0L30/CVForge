@@ -3,7 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { useLocalSearchParams, useRouter } from "expo-router";
 import { useContext, useEffect, useState } from "react";
 import { View } from "react-native";
-import { fnv1a } from "@reactive-resume/utils/string";
+import { fnv1a } from "@cvforge/utils/string";
 import { DockDocumentId } from "../shared/document";
 import { useResume, useResumeStore, useLetter, useLetterStore, useDataBackend } from "@/data";
 import { pageRenderer, type PageRenderRequest } from "@/render/page-renderer";

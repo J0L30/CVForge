@@ -1,5 +1,5 @@
 import type { DensityId, FontPairingId, MarginId } from "./presets";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { WritableDraft } from "immer";
 import type { CSSProperties } from "react";
 import { Radio } from "@base-ui/react/radio";
@@ -8,14 +8,14 @@ import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Trans } from "@lingui/react/macro";
 import { createContext, useContext, useId, useState } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { SegmentedControl, SegmentedControlItem } from "@reactive-resume/ui/components/segmented-control";
-import { Slider } from "@reactive-resume/ui/components/slider";
-import { SwitchRow } from "@reactive-resume/ui/components/switch";
-import { contrastOnWhite, parseColorString } from "@reactive-resume/utils/color";
-import { cn } from "@reactive-resume/utils/style";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { SegmentedControl, SegmentedControlItem } from "@cvforge/ui/components/segmented-control";
+import { Slider } from "@cvforge/ui/components/slider";
+import { SwitchRow } from "@cvforge/ui/components/switch";
+import { contrastOnWhite, parseColorString } from "@cvforge/utils/color";
+import { cn } from "@cvforge/utils/style";
 import { Field, Help, wellClassName } from "./fields";
 import {
 	ACCENTS,

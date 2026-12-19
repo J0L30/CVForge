@@ -2,10 +2,10 @@ import type { SheetTab } from "@/features/resume/editor/store";
 import type { ReactNode } from "react";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
-import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@reactive-resume/ui/components/sheet";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { useBreakpoint } from "@reactive-resume/ui/hooks/use-breakpoint";
-import { cn } from "@reactive-resume/utils/style";
+import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@cvforge/ui/components/sheet";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { useBreakpoint } from "@cvforge/ui/hooks/use-breakpoint";
+import { cn } from "@cvforge/utils/style";
 import { useEditorStore } from "@/features/resume/editor/store";
 import { useClosingValue } from "@/hooks/use-closing-value";
 

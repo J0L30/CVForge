@@ -1,5 +1,5 @@
-import type { SemanticNode } from "@reactive-resume/resume/stylesheet";
-import { compileSelector, createSelectorMatcher } from "@reactive-resume/resume/stylesheet";
+import type { SemanticNode } from "@cvforge/resume/stylesheet";
+import { compileSelector, createSelectorMatcher } from "@cvforge/resume/stylesheet";
 
 type RuleSpan = { selector: string; from: number; to: number };
 

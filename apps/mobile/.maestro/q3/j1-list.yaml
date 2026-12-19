@@ -1,11 +1,11 @@
 # J1 · Tap a row opens J6; swiping toward the end moves to the next stage with Undo; toward the start moves to Trash
 # with Undo; long-press or Select shows checkboxes and the bar (Move…, Tags…, Close…, Move to Trash); + opens J5;
 # the view choice is remembered when you come back to the tab.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J1-List?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J1-List?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

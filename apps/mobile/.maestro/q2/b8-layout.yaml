@@ -1,11 +1,11 @@
 # B8 · Tapping a section offers Move up, Move down, Move to Main, Move to Sidebar, Move to page… and Hide from page;
 # Two columns splits each page into Main column and Sidebar with Sidebar side and width under Columns; Add page adds a
 # page under the last one and Delete page moves its sections back; Fit to one page plays `success` when the page fits.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B8-Layout?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B8-Layout?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -55,11 +55,11 @@ appId: me.rxresu.storyboard
     timeout: 5000
 - assertVisible: Sidebar side
 - assertVisible: Sidebar width
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
 - tapOn: One column
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - tapOn: Fit to one page
 - extendedWaitUntil:
     visible:

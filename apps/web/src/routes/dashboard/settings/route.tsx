@@ -1,11 +1,11 @@
-import type { IconName } from "@reactive-resume/ui/components/icon";
+import type { IconName } from "@cvforge/ui/components/icon";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { createFileRoute, Link, Outlet, retainSearchParams, useRouterState } from "@tanstack/react-router";
 import { Fragment } from "react";
 import z from "zod";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
 import { Page, PageBody, RootHeader } from "@/components/calm/page";
 import { SectionRail, SectionRailItem } from "@/components/calm/section-rail";
 import { PageHeader } from "@/components/layout/page-header";
@@ -110,7 +110,7 @@ function RouteComponent() {
 						</div>
 						<footer className="mt-auto flex max-w-[704px] flex-wrap justify-between gap-4 border-t border-line pt-3 pb-[22px] text-[13px]/[18px] text-ink-2 max-sm:hidden">
 							<p className="text-ink-3">
-								<Trans>Reactive Resume {__APP_VERSION__} · MIT</Trans>
+								<Trans>CVForge {__APP_VERSION__} · MIT</Trans>
 							</p>
 							<p className="text-ink-3">
 								{getProjectLinks().map((link, index) => (

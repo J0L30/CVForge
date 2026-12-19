@@ -1,13 +1,13 @@
 ---
 title: "Using the API"
-description: "Create a Reactive Resume API key, send authenticated REST requests to read and edit your resumes, and revoke keys you no longer need."
+description: "Create a CVForge API key, send authenticated REST requests to read and edit your resumes, and revoke keys you no longer need."
 ---
 
-The Reactive Resume REST API lets your own scripts, extensions and automations read and change your documents and job applications. You authenticate with an API key that you create in Settings. This guide walks you through creating a key, making your first request and revoking the key when you're done.
+The CVForge REST API lets your own scripts, extensions and automations read and change your documents and job applications. You authenticate with an API key that you create in Settings. This guide walks you through creating a key, making your first request and revoking the key when you're done.
 
 ## Before you start
 
-- You need a Reactive Resume account. The examples use the hosted instance at `https://rxresu.me`. If you self-host, replace it with your own address.
+- You need a CVForge account. The examples use the hosted instance at `https://rxresu.me`. If you self-host, replace it with your own address.
 - An API key acts as you with the access you choose when you create it. A **Read only** key can read your whole account; a **Read, write and delete** key can also change and delete it. Anyone who has a key can use it, so treat it like a password.
 
 ## Create an API key
@@ -35,7 +35,7 @@ The Reactive Resume REST API lets your own scripts, extensions and automations r
     </Frame>
 
     <Warning>
-      Reactive Resume shows the key only once. If you lose it, revoke it and create a new one.
+      CVForge shows the key only once. If you lose it, revoke it and create a new one.
     </Warning>
 
   </Step>
@@ -156,7 +156,7 @@ Additional app workflows have REST endpoints:
 
 | Workflow                                                                                | Endpoint                                                                         |
 | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| PDF, JSON Resume, Reactive Resume v4/current, LinkedIn imports                          | `POST /resumes/file-imports`                                                     |
+| PDF, JSON Resume, CVForge v4/current, LinkedIn imports                          | `POST /resumes/file-imports`                                                     |
 | PDF import preview without saving                                                       | `POST /resumes/file-previews`                                                    |
 | PDF, Word, OpenDocument, Markdown and JSON exports                                      | `GET /resumes/{id}/exports/{format}`, `GET /cover-letters/{id}/exports/{format}` |
 | PDF renders of resume or cover letter data you send, saved or not                       | `POST /resumes/pdf-renders`, `POST /cover-letters/pdf-renders`                   |
@@ -304,7 +304,7 @@ Self-hosters upgrading an installation can read [Migrating from v5](/self-hostin
   <Card title="Using the MCP server" href="/guides/using-the-mcp-server">
     Let AI clients such as Claude or Cursor work with your documents.
   </Card>
-  <Card title="Reactive Resume JSON schema" href="/guides/json-resume-schema">
+  <Card title="CVForge JSON schema" href="/guides/json-resume-schema">
     The structure of resume data, for validation and code generation.
   </Card>
   <Card title="Large RPC requests" href="/guides/large-rpc-requests">

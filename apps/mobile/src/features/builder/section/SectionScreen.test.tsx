@@ -1,8 +1,8 @@
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { ReactNode } from "react";
 import { act, fireEvent, render } from "@testing-library/react-native";
 import { i18n } from "@lingui/core";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { SectionScreen } from "./SectionScreen";
 
 let mockData: ResumeData;

@@ -1,9 +1,9 @@
 ---
 title: "Self-hosting with Docker"
-description: "Run your own Reactive Resume server with Docker Compose and PostgreSQL: set up, create the first account, check health, update and back up."
+description: "Run your own CVForge server with Docker Compose and PostgreSQL: set up, create the first account, check health, update and back up."
 ---
 
-This guide sets up your own Reactive Resume server with Docker Compose. You end up with two containers, the app and a
+This guide sets up your own CVForge server with Docker Compose. You end up with two containers, the app and a
 PostgreSQL database, reachable at an address you choose. It's the same app that runs on `https://rxresu.me`, and your data stays on
 your hardware.
 
@@ -33,8 +33,8 @@ separate printer service.
 
 The image is published to two registries with the same tags:
 
-- Docker Hub: `amruthpillai/reactive-resume`
-- GitHub Container Registry: `ghcr.io/reactive-resume/reactive-resume`
+- Docker Hub: `amruthpillai/cvforge`
+- GitHub Container Registry: `ghcr.io/cvforge/cvforge`
 
 | Tag                    | Contents                                                                                          |
 | ---------------------- | ------------------------------------------------------------------------------------------------- |
@@ -50,7 +50,7 @@ Pi 4 or newer running a 64-bit operating system.
 <Steps>
   <Step title="Create a folder for your instance">
     ```bash
-    mkdir reactive-resume && cd reactive-resume
+    mkdir cvforge && cd cvforge
     ```
 
     The next steps create two files in it: `.env` for settings and `compose.yml` for the containers.
@@ -110,30 +110,30 @@ Pi 4 or newer running a 64-bit operating system.
           timeout: 5s
           retries: 10
 
-      reactive-resume:
-        image: amruthpillai/reactive-resume:latest
+      cvforge:
+        image: amruthpillai/cvforge:latest
         restart: unless-stopped
         ports:
           - "3000:3000"
         env_file: .env
         volumes:
-          - reactive_resume_data:/app/data
+          - cvforge_data:/app/data
         depends_on:
           postgres:
             condition: service_healthy
 
     volumes:
       postgres_data:
-      reactive_resume_data:
+      cvforge_data:
     ```
 
     PostgreSQL is only reachable from the app container, never from outside. Uploads live in the
-    `reactive_resume_data` volume, so they survive when the container is recreated. The image has a built-in health
+    `cvforge_data` volume, so they survive when the container is recreated. The image has a built-in health
     check, so Compose reports the app as `healthy` once it's ready.
 
     <Tip>
       To use GitHub Container Registry instead of Docker Hub, change the image to
-      `ghcr.io/reactive-resume/reactive-resume:latest`.
+      `ghcr.io/cvforge/cvforge:latest`.
     </Tip>
 
   </Step>
@@ -151,7 +151,7 @@ Pi 4 or newer running a 64-bit operating system.
 
     ```bash
     docker compose ps
-    docker compose logs --tail=50 reactive-resume
+    docker compose logs --tail=50 cvforge
     ```
 
   </Step>
@@ -159,7 +159,7 @@ Pi 4 or newer running a 64-bit operating system.
   <Step title="Create your account">
     Open your `APP_URL` in a browser and create an account; see [Creating an account](/guides/creating-an-account).
 
-    You're signed in right away. Reactive Resume also sends a verification email, but you don't have to open it to
+    You're signed in right away. CVForge also sends a verification email, but you don't have to open it to
     use the app. Without SMTP settings the email isn't sent and the address stays unverified; the app log records
     only the recipient and subject, never the link. See [Email](/self-hosting/environment-variables#email) for what
     that turns off.
@@ -210,7 +210,7 @@ curl http://localhost:3000/api/health
 
 ```json
 {
-  "service": "reactive-resume",
+  "service": "cvforge",
   "version": "6.0.0",
   "status": "healthy",
   "timestamp": "2026-09-30T09:00:00.000Z",
@@ -238,12 +238,12 @@ storage outage, so avoid using it to kill containers.
     Back up the database and uploads before every update. See [Back up your data](#back-up-your-data).
   </Step>
 
-<Step title="Pull the new image">```bash docker compose pull reactive-resume ```</Step>
+<Step title="Pull the new image">```bash docker compose pull cvforge ```</Step>
 
   <Step title="Recreate the app container">
     ```bash
-    docker compose up -d reactive-resume
-    docker compose logs -f reactive-resume
+    docker compose up -d cvforge
+    docker compose logs -f cvforge
     ```
 
     The new version applies its migrations on startup. PostgreSQL keeps running.
@@ -271,16 +271,16 @@ Your data lives in two places. Back up both, on a schedule, and test that you ca
 - **Database.** Dump it with `pg_dump`:
 
   ```bash
-  docker compose exec -T postgres pg_dump -U postgres -d postgres --format=custom > reactive-resume.dump
+  docker compose exec -T postgres pg_dump -U postgres -d postgres --format=custom > cvforge.dump
   ```
 
   Restore into an empty database with `pg_restore`:
 
   ```bash
-  docker compose exec -T postgres pg_restore -U postgres -d postgres --clean --if-exists < reactive-resume.dump
+  docker compose exec -T postgres pg_restore -U postgres -d postgres --clean --if-exists < cvforge.dump
   ```
 
-- **Uploads.** With local storage, copy the contents of the `reactive_resume_data` volume (or your bind-mounted
+- **Uploads.** With local storage, copy the contents of the `cvforge_data` volume (or your bind-mounted
   folder). With S3, turn on bucket versioning or replication in your provider.
 
 Keep a copy of your `.env` too. Without the same `AUTH_SECRET` and `ENCRYPTION_SECRET`, a restored instance signs
@@ -293,7 +293,7 @@ storage). It reads `.env.example` first and then your `.env`.
 
 ```bash
 git clone --depth=1 https://github.com/reactive-resume/reactive-resume.git
-cd reactive-resume
+cd cvforge
 cp .env.example .env    # then set APP_URL, AUTH_SECRET and ENCRYPTION_SECRET
 docker compose up -d --build
 ```
@@ -311,7 +311,7 @@ To update, pull the latest code and rebuild only the app service:
 
 ```bash
 git pull
-docker compose up -d --build --no-deps reactive_resume
+docker compose up -d --build --no-deps cvforge
 ```
 
 <Note>
@@ -325,7 +325,7 @@ docker compose up -d --build --no-deps reactive_resume
 
 There is no official app template. Use your platform's generic container settings:
 
-- Create two containers: one from `amruthpillai/reactive-resume:latest` and one from `postgres:19`. Give PostgreSQL its
+- Create two containers: one from `amruthpillai/cvforge:latest` and one from `postgres:19`. Give PostgreSQL its
   own persistent volume at `/var/lib/postgresql`.
 - Put both containers on the same private network, and use the PostgreSQL container's name as the host in
   `DATABASE_URL`.
@@ -343,7 +343,7 @@ There is no official app template. Use your platform's generic container setting
 
 <AccordionGroup>
   <Accordion title="The app container keeps restarting">
-    Read the log with `docker compose logs reactive-resume`. The last lines name the problem:
+    Read the log with `docker compose logs cvforge`. The last lines name the problem:
 
     - `Invalid environment variables`: a required variable is missing or malformed. The message names it.
     - `Database migrations failed` or `ECONNREFUSED`: `DATABASE_URL` is wrong or PostgreSQL isn't reachable. Check the

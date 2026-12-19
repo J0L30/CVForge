@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { createPublicResumePdf } from "./public-pdf";
 
 // The real lookup query, run against a stand-in `pg` client that records the SQL and returns `rows`.
@@ -9,7 +9,7 @@ const pg = vi.hoisted(() => ({
 	rows: [] as unknown[][],
 	liveRows: [] as unknown[][],
 }));
-vi.mock("@reactive-resume/db/client", async () => {
+vi.mock("@cvforge/db/client", async () => {
 	const { drizzle } = await import("drizzle-orm/node-postgres");
 	const client = {
 		query: ({ text }: { text: string }, params: unknown[]) => {
@@ -38,7 +38,7 @@ vi.mock("./access", () => ({ hasResumeAccess: mocks.hasResumeAccess }));
 vi.mock("../documents/ownership", () => ({ lockUser: vi.fn() }));
 vi.mock("../../context", () => ({ resolveAuthenticationFromRequestHeaders: mocks.resolveAuthentication }));
 vi.mock("./public-render-rate-limit", () => ({ publicRenderRateLimiter: { consume: mocks.consume } }));
-vi.mock("@reactive-resume/pdf/server", () => ({ createResumePdfFile: mocks.renderPdf }));
+vi.mock("@cvforge/pdf/server", () => ({ createResumePdfFile: mocks.renderPdf }));
 // Storage that keeps files in memory, so tests never write to the local data folder.
 vi.mock("../storage", () => ({
 	getStorageService: () => ({

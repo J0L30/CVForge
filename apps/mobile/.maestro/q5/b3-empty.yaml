@@ -1,17 +1,17 @@
 # B3 · An entry without its main field says "Appears on the page once it has a company."; leaving an entry with every
 # field cleared removes it with "Empty entry removed" and Undo, and the toast's Undo brings it back. (The row's removal
 # is proved by b2-untitled's swipe; here the toast's own Undo is what matters.)
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://builder/resume-product/section/experience?preset=untitled
+- openLink: app.cvforge.storyboard://builder/resume-product/section/experience?preset=untitled
 - extendedWaitUntil:
     visible: Untitled experience
     timeout: 10000

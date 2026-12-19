@@ -1,9 +1,9 @@
 # J7 · Tap a stage: the sheet closes, J6 shows the new stage and the toast "Moved to Offer." offers Undo.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J6-Detail?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J6-Detail?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

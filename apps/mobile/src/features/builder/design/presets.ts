@@ -1,10 +1,10 @@
 // Design presets, ported from apps/web/src/features/resume/editor/design/presets.ts (logic only): font pairings,
 // density, margins, text size, accents, and Fit to one page's steps.
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { WritableDraft } from "immer";
 import { i18n } from "@lingui/core";
 import { t } from "@lingui/core/macro";
-import { contrastOnWhite } from "@reactive-resume/utils/color";
+import { contrastOnWhite } from "@cvforge/utils/color";
 
 type Data = ResumeData | WritableDraft<ResumeData>;
 type Metadata = Data["metadata"];

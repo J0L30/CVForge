@@ -12,15 +12,15 @@ vi.mock("@better-auth/oauth-provider", () => ({
 	oauthProviderOpenIdConfigMetadata: vi.fn(() => vi.fn(() => Response.json({}))),
 }));
 
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: mocks.auth,
 }));
 
-vi.mock("@reactive-resume/env/server", () => ({
+vi.mock("@cvforge/env/server", () => ({
 	env: mocks.env,
 }));
 
-vi.mock("@reactive-resume/mcp/server-card", () => ({
+vi.mock("@cvforge/mcp/server-card", () => ({
 	buildMcpServerCard: vi.fn(() => ({})),
 }));
 
@@ -112,7 +112,7 @@ describe("handleAgentCatalog", () => {
 		expect(catalog.entries).toHaveLength(1);
 		const [entry] = catalog.entries;
 		expect(entry).toMatchObject({
-			identifier: "urn:air:rxresu.me:mcp:reactive-resume",
+			identifier: "urn:air:cvforge.app:mcp:cvforge",
 			type: "application/mcp-server-card+json",
 			url: "https://rxresu.me/.well-known/mcp/server-card.json",
 		});

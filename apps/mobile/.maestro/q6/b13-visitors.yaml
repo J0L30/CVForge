@@ -1,11 +1,11 @@
 # B13 · "By day" lists the daily views; New link asks who it's for, comments and expiry, then makes the link and
 # opens the share sheet; a link opens with its comments, Copy link and Turn off link… (it moves to Past links; a row's second line isn't exposed, so the row is found under the heading);
 # with no visitors: "No visitors yet. Share your link to see views here."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B13-Visitors?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B13-Visitors?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -49,5 +49,5 @@ appId: me.rxresu.storyboard
 - tapOn: Make link
 # The system share sheet opens with the link.
 - extendedWaitUntil:
-    visible: ".*rxresu\\.me.*"
+    visible: ".*cvforge\\.me.*"
     timeout: 10000

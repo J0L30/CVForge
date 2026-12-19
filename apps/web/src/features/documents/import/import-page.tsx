@@ -1,24 +1,24 @@
 import type { ImportReviewStep, ImportStep } from "./use-resume-import";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { IconName } from "@reactive-resume/ui/components/icon";
-import type { Locale } from "@reactive-resume/utils/locale";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { IconName } from "@cvforge/ui/components/icon";
+import type { Locale } from "@cvforge/utils/locale";
 import type { CSSProperties, ReactNode } from "react";
 import { plural, t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useNavigate } from "@tanstack/react-router";
 import { useEffect, useEffectEvent, useId, useRef, useState } from "react";
-import { hasUnreadableDateText } from "@reactive-resume/schema/resume/dates";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { IconButton } from "@reactive-resume/ui/components/icon-button";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { formatFileSize } from "@reactive-resume/utils/file";
-import { getLanguageName, localeSchema } from "@reactive-resume/utils/locale";
-import { richTextPreview, stripHtml } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+import { hasUnreadableDateText } from "@cvforge/schema/resume/dates";
+import { Badge } from "@cvforge/ui/components/badge";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
+import { Icon } from "@cvforge/ui/components/icon";
+import { IconButton } from "@cvforge/ui/components/icon-button";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { formatFileSize } from "@cvforge/utils/file";
+import { getLanguageName, localeSchema } from "@cvforge/utils/locale";
+import { richTextPreview, stripHtml } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { IMPORT_ACCEPT, useStartDocument } from "../use-start-document";
 import { clearImportFile, peekImportFile } from "./pending-file";
 import { useResumeImport } from "./use-resume-import";
@@ -862,7 +862,7 @@ function Formats() {
 			note: <Trans>Read with your AI connection. Save an older .doc file as .docx first.</Trans>,
 		},
 		{
-			name: "Reactive Resume",
+			name: "CVForge",
 			extension: ".json",
 			note: <Trans>A file exported from this app, version 4 included. Comes in exactly as it is.</Trans>,
 		},

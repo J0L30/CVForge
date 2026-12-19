@@ -1,10 +1,10 @@
 # B3 · An entry without its company says it isn't on the page yet. ··· opens B21, whose Delete entry goes back to B2
 # without a dialog; the toast "Entry deleted" offers Undo, and Undo in the status line puts the entry back.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B2-Section?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B2-Section?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

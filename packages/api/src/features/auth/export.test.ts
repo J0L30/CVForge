@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from "vite-plus/test";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 const mocks = vi.hoisted(() => ({
 	select: vi.fn(),
@@ -10,8 +10,8 @@ const mocks = vi.hoisted(() => ({
 	getApplicationProfile: vi.fn(),
 	getPipeline: vi.fn(),
 }));
-vi.mock("@reactive-resume/db/client", () => ({ db: { select: mocks.select } }));
-vi.mock("@reactive-resume/db/schema", () => ({
+vi.mock("@cvforge/db/client", () => ({ db: { select: mocks.select } }));
+vi.mock("@cvforge/db/schema", () => ({
 	user: { id: "user.id" },
 	resume: { userId: "resume.userId" },
 	coverLetter: { userId: "coverLetter.userId" },
@@ -23,8 +23,8 @@ vi.mock("@reactive-resume/db/schema", () => ({
 	resumeWritingReview: { userId: "resumeWritingReview.userId" },
 }));
 vi.mock("drizzle-orm", () => ({ eq: (column: unknown, value: unknown) => ({ column, value }) }));
-vi.mock("@reactive-resume/env/server", () => ({ env: {} }));
-vi.mock("@reactive-resume/auth/config", () => ({ isCustomOAuthProviderEnabled: () => false }));
+vi.mock("@cvforge/env/server", () => ({ env: {} }));
+vi.mock("@cvforge/auth/config", () => ({ isCustomOAuthProviderEnabled: () => false }));
 vi.mock("../storage/service", () => ({ getStorageService: vi.fn() }));
 vi.mock("../cover-letters/service", () => ({ coverLetterService: { getById: mocks.getLetter } }));
 vi.mock("../applications/lanes", () => ({ applicationLaneService: { get: mocks.getPipeline } }));

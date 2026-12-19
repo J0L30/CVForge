@@ -11,21 +11,21 @@ import { createRouterClient } from "@orpc/server";
 import { RPCHandler } from "@orpc/server/fetch";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import { aiDestination, NO_AI_DESTINATION } from "@reactive-resume/ai/types";
-import * as tables from "@reactive-resume/db/schema";
-import { env } from "@reactive-resume/env/server";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { careerScheduleInputSchema } from "@reactive-resume/schema/career";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { aiDestination, NO_AI_DESTINATION } from "@cvforge/ai/types";
+import * as tables from "@cvforge/db/schema";
+import { env } from "@cvforge/env/server";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { careerScheduleInputSchema } from "@cvforge/schema/career";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 import { truncateCascade } from "../../test-database";
 
-vi.mock("@reactive-resume/env/server", async (original) => {
-	const module = await original<typeof import("@reactive-resume/env/server")>();
+vi.mock("@cvforge/env/server", async (original) => {
+	const module = await original<typeof import("@cvforge/env/server")>();
 	return { env: { ...module.env } };
 });
 const fixture = vi.hoisted(() => ({ db: undefined as ReturnType<typeof drizzle> | undefined }));
 // Only the database handle is substituted. Routers, credentials, provider resolution and HTTP transport are real.
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},
@@ -498,7 +498,7 @@ describe.skipIf(!process.env.INTEGRATIONS_TEST_DATABASE_URL)(
 						}),
 					]);
 				if (change === "resume edit") {
-					const { sampleResumeData } = await import("@reactive-resume/schema/resume/sample");
+					const { sampleResumeData } = await import("@cvforge/schema/resume/sample");
 					await getDb().insert(tables.resume).values({
 						id: "resume",
 						name: "Fictional resume",
@@ -591,7 +591,7 @@ describe.skipIf(!process.env.INTEGRATIONS_TEST_DATABASE_URL)(
 			async (change) => {
 				const provider = await add("document");
 				await knowledgeFixture();
-				const { defaultResumeData } = await import("@reactive-resume/schema/resume/default");
+				const { defaultResumeData } = await import("@cvforge/schema/resume/default");
 				await getDb()
 					.insert(tables.resume)
 					.values({

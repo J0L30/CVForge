@@ -39,10 +39,10 @@ export function invalidateAccountScope() {
 
 type AccountChangeListener = () => void;
 
-const channelName = "reactive-resume:account";
+const channelName = "cvforge:account";
 // Storage is the fallback signal for browsers without BroadcastChannel. The key is not account data and is never
 // removed by the reset below; each write carries a distinct value so listeners always see a change.
-const storageKey = "reactive-resume:account-change";
+const storageKey = "cvforge:account-change";
 const listeners = new Set<AccountChangeListener>();
 let channel: BroadcastChannel | null | undefined;
 

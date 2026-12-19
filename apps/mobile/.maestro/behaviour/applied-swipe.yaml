@@ -1,10 +1,10 @@
 # Applied means sent: swiping a Saved row toward the end (its next stage is Applied) opens "What did you send?";
 # closing it changes nothing. The flow-only scenario has Kiln Studio Saved.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/J1-KilnSaved?theme=light
+- openLink: app.cvforge.storyboard://storyboard/J1-KilnSaved?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

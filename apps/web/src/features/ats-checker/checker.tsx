@@ -1,6 +1,6 @@
 import type { ExtractProgress } from "./extract-client";
 import type { AtsCheckResult } from "./run-ats-check";
-import type { PdfFinding } from "@reactive-resume/resume/ats-pdf";
+import type { PdfFinding } from "@cvforge/resume/ats-pdf";
 import type { DragEvent, ReactNode } from "react";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
@@ -8,13 +8,13 @@ import { Trans } from "@lingui/react/macro";
 import { useNavigate } from "@tanstack/react-router";
 import { lazy, Suspense, useEffect, useId, useRef, useState } from "react";
 import { useIsClient } from "usehooks-ts";
-import { pdfVerdict } from "@reactive-resume/resume/ats-pdf/verdict";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { Tabs, TabsContent, TabsCount, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { cn } from "@reactive-resume/utils/style";
+import { pdfVerdict } from "@cvforge/resume/ats-pdf/verdict";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { Tabs, TabsContent, TabsCount, TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { cn } from "@cvforge/utils/style";
 import { PdfDamagedError, PdfPasswordRequiredError, PdfTooLargeError, PdfUnreadableError } from "./extract-client";
 import { getPdfCategoryLabel, getPdfFindingMessage } from "./messages";
 import { savePendingImport, takePendingImport } from "./pending-import";
@@ -569,7 +569,7 @@ function Result({ result, file, signedIn, importError, onFix, onFile, onReset }:
 						<>
 							<Button size="lg" className="w-full leading-5" onClick={onFix}>
 								{issues.length === 0 ? (
-									<Trans>Edit it in Reactive Resume</Trans>
+									<Trans>Edit it in CVForge</Trans>
 								) : (
 									<Trans>Fix these in the editor</Trans>
 								)}

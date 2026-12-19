@@ -1,7 +1,7 @@
 import { Trans } from "@lingui/react/macro";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { cn } from "@reactive-resume/utils/style";
+import { Button } from "@cvforge/ui/components/button";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { cn } from "@cvforge/utils/style";
 
 type AiProviderLoadStateProps = {
 	state: { isLoading: boolean; error: unknown; retry: () => void };

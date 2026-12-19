@@ -1,4 +1,4 @@
-jest.mock("@reactive-resume/utils/http", () => ({ privateUploadUrl: (source: string) => source }));
+jest.mock("@cvforge/utils/http", () => ({ privateUploadUrl: (source: string) => source }));
 const mockGetCredentials = jest.fn();
 const mockRecover = jest.fn();
 const mockReject = jest.fn();

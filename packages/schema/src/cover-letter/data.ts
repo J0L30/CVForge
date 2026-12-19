@@ -75,7 +75,7 @@ export const coverLetterDraftVersionSchema = z.union([
 export type CoverLetterDraftVersion = z.infer<typeof coverLetterDraftVersionSchema>;
 
 export const coverLetterDocumentSchema = coverLetterContentSchema.extend({
-	format: z.literal("reactive-resume-cover-letter"),
+	format: z.literal("cvforge-cover-letter"),
 	version: z.literal(1),
 });
 

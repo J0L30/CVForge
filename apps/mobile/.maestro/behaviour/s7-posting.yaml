@@ -1,14 +1,14 @@
 # Clean storyboard sandbox required. Uses real request guard, repeats same kind, changes fake key, requests again. File/audio also need native picker/microphone setup; see README.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
-- openLink: me.rxresu.storyboard://storyboard/W5-Messages?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W5-Messages?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
     timeout: 90000
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/W5-Messages?theme=light
+- openLink: app.cvforge.storyboard://storyboard/W5-Messages?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -19,15 +19,15 @@ appId: me.rxresu.storyboard
 - tapOn:
     id: first-send-send
 - assertNotVisible: Send to Work OpenAI?
-- openLink: me.rxresu.storyboard://applications/fieldnote/messages
+- openLink: app.cvforge.storyboard://applications/fieldnote/messages
 - tapOn: Redraft
 - assertNotVisible: Send to Work OpenAI?
-- openLink: me.rxresu.storyboard://settings/ai/providers/work-openai
+- openLink: app.cvforge.storyboard://settings/ai/providers/work-openai
 - tapOn: API key
 - inputText: storyboard-replacement-key
 - hideKeyboard
 - tapOn:
     id: provider-save
-- openLink: me.rxresu.storyboard://applications/fieldnote/messages
+- openLink: app.cvforge.storyboard://applications/fieldnote/messages
 - tapOn: Redraft
 - assertVisible: Send to Work OpenAI?

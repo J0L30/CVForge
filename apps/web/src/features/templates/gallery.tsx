@@ -1,22 +1,22 @@
-import type { Template } from "@reactive-resume/schema/templates";
+import type { Template } from "@cvforge/schema/templates";
 import type { ReactNode } from "react";
 import { t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { templateLayouts, templateSchema } from "@reactive-resume/schema/templates";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { Button } from "@reactive-resume/ui/components/button";
+import { templateLayouts, templateSchema } from "@cvforge/schema/templates";
+import { Badge } from "@cvforge/ui/components/badge";
+import { Button } from "@cvforge/ui/components/button";
 import {
 	Dialog,
 	DialogClose,
 	DialogContent,
 	DialogDescription,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
+import { cn } from "@cvforge/utils/style";
 import { Chip } from "@/components/calm/filter-bar";
 import { templates } from "@/dialogs/resume/template/data";
 

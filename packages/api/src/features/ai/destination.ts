@@ -1,7 +1,7 @@
-import type { AiVoiceOperation } from "@reactive-resume/ai/types";
+import type { AiVoiceOperation } from "@cvforge/ai/types";
 import { AsyncLocalStorage } from "node:async_hooks";
 import { ORPCError } from "@orpc/server";
-import { aiDestination, NO_AI_DESTINATION } from "@reactive-resume/ai/types";
+import { aiDestination, NO_AI_DESTINATION } from "@cvforge/ai/types";
 
 const approvedDestination = new AsyncLocalStorage<string>();
 

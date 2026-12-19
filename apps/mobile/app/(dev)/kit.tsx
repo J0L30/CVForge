@@ -70,7 +70,7 @@ const typeSamples: [TypeToken, string, ColorToken?][] = [
 	["small", "Small 13 · Updated 2 minutes ago", "ink2"],
 	["caption", "Caption 12 · Draft", "ink2"],
 	["eyebrow", "Eyebrow 12 · Recent", "ink3"],
-	["mono", "rxresu.me/alex/fieldnote", "ink2"],
+	["mono", "cvforge.app/alex/fieldnote", "ink2"],
 ];
 
 /** Token tiles as the board draws them: [label, fill, label colour]; `paper` stays white, so its label stays dark. */

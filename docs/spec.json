@@ -1,15 +1,15 @@
 {
 	"info": {
-		"title": "Reactive Resume",
+		"title": "CVForge",
 		"version": "6.1.2",
-		"description": "Reactive Resume API. Mutations do not support Idempotency-Key. Do not automatically retry POST, PUT, PATCH or DELETE requests after a timeout: first read the resource to determine whether the operation succeeded. Existing enum values and response shapes are retained for compatibility.",
+		"description": "CVForge API. Mutations do not support Idempotency-Key. Do not automatically retry POST, PUT, PATCH or DELETE requests after a timeout: first read the resource to determine whether the operation succeeded. Existing enum values and response shapes are retained for compatibility.",
 		"license": {
 			"name": "MIT",
 			"url": "https://github.com/reactive-resume/reactive-resume/blob/main/LICENSE"
 		},
 		"contact": {
 			"name": "Amruth Pillai",
-			"email": "amruth@rxresu.me",
+			"email": "amruth@cvforge.app",
 			"url": "https://amruthpillai.com"
 		}
 	},
@@ -44,7 +44,7 @@
 										"service": {
 											"type": "string",
 											"enum": [
-												"reactive-resume"
+												"cvforge"
 											]
 										},
 										"version": {
@@ -177,7 +177,7 @@
 										"service": {
 											"type": "string",
 											"enum": [
-												"reactive-resume"
+												"cvforge"
 											]
 										},
 										"version": {
@@ -6320,7 +6320,7 @@
 													"properties": {
 														"showCredit": {
 															"type": "boolean",
-															"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+															"description": "Whether the web page shows the small 'Made with CVForge' footer."
 														},
 														"css": {
 															"type": "string",
@@ -10918,7 +10918,7 @@
 													"properties": {
 														"showCredit": {
 															"type": "boolean",
-															"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+															"description": "Whether the web page shows the small 'Made with CVForge' footer."
 														},
 														"css": {
 															"type": "string",
@@ -17788,7 +17788,7 @@
 									"type": "object",
 									"properties": {
 										"format": {
-											"const": "reactive-resume-application-packet"
+											"const": "cvforge-application-packet"
 										},
 										"version": {
 											"const": 1
@@ -19688,7 +19688,7 @@
 														"type": "null"
 													}
 												],
-												"description": "The linked Reactive Resume, if any."
+												"description": "The linked CVForge, if any."
 											},
 											"coverLetterId": {
 												"anyOf": [
@@ -20688,7 +20688,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -21049,7 +21049,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -21754,7 +21754,7 @@
 														"type": "null"
 													}
 												],
-												"description": "The linked Reactive Resume, if any."
+												"description": "The linked CVForge, if any."
 											},
 											"coverLetterId": {
 												"anyOf": [
@@ -22234,7 +22234,7 @@
 																"type": "null"
 															}
 														],
-														"description": "The linked Reactive Resume, if any."
+														"description": "The linked CVForge, if any."
 													},
 													"coverLetterId": {
 														"anyOf": [
@@ -23079,7 +23079,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -24069,7 +24069,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -24422,7 +24422,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -24594,7 +24594,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -25656,7 +25656,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -26009,7 +26009,7 @@
 												"type": "null"
 											}
 										],
-										"description": "The linked Reactive Resume, if any."
+										"description": "The linked CVForge, if any."
 									},
 									"coverLetterId": {
 										"anyOf": [
@@ -26181,7 +26181,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -27170,7 +27170,7 @@
 															"type": "null"
 														}
 													],
-													"description": "The linked Reactive Resume, if any."
+													"description": "The linked CVForge, if any."
 												},
 												"coverLetterId": {
 													"anyOf": [
@@ -27569,7 +27569,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -28366,7 +28366,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -29186,7 +29186,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -29983,7 +29983,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -30801,7 +30801,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -31690,7 +31690,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -32578,7 +32578,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -33463,7 +33463,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -34289,7 +34289,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -35092,7 +35092,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -35915,7 +35915,7 @@
 													"type": "null"
 												}
 											],
-											"description": "The linked Reactive Resume, if any."
+											"description": "The linked CVForge, if any."
 										},
 										"coverLetterId": {
 											"anyOf": [
@@ -43179,7 +43179,7 @@
 																	"properties": {
 																		"showCredit": {
 																			"type": "boolean",
-																			"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																			"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																		},
 																		"css": {
 																			"type": "string",
@@ -46045,7 +46045,7 @@
 			"get": {
 				"operationId": "listAuthProviders",
 				"summary": "List authentication providers",
-				"description": "Returns a list of all authentication providers enabled on this Reactive Resume instance, along with their display names. Possible providers include password-based credentials, Apple, Google, GitHub, LinkedIn, and custom OAuth. No authentication required.",
+				"description": "Returns a list of all authentication providers enabled on this CVForge instance, along with their display names. Possible providers include password-based credentials, Apple, Google, GitHub, LinkedIn, and custom OAuth. No authentication required.",
 				"tags": [
 					"Authentication"
 				],
@@ -50885,7 +50885,7 @@
 																		"properties": {
 																			"showCredit": {
 																				"type": "boolean",
-																				"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																				"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																			},
 																			"css": {
 																				"type": "string",
@@ -51590,7 +51590,7 @@
 																		"properties": {
 																			"showCredit": {
 																				"type": "boolean",
-																				"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																				"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																			},
 																			"css": {
 																				"type": "string",
@@ -52053,7 +52053,7 @@
 																"type": "null"
 															}
 														],
-														"description": "The linked Reactive Resume, if any."
+														"description": "The linked CVForge, if any."
 													},
 													"coverLetterId": {
 														"anyOf": [
@@ -70620,7 +70620,7 @@
 																		"properties": {
 																			"showCredit": {
 																				"type": "boolean",
-																				"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																				"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																			},
 																			"css": {
 																				"type": "string",
@@ -71590,7 +71590,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -72445,7 +72445,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -73846,7 +73846,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -75339,7 +75339,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -76220,7 +76220,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -77093,7 +77093,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -77375,7 +77375,7 @@
 			"get": {
 				"operationId": "exportCoverLetter",
 				"summary": "Export a cover letter",
-				"description": "Exports a saved cover letter as a standalone Reactive Resume cover-letter document.",
+				"description": "Exports a saved cover letter as a standalone CVForge cover-letter document.",
 				"tags": [
 					"Cover Letters"
 				],
@@ -77948,7 +77948,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -78049,7 +78049,7 @@
 											"description": "The letter's date, as YYYY-MM-DD."
 										},
 										"format": {
-											"const": "reactive-resume-cover-letter"
+											"const": "cvforge-cover-letter"
 										},
 										"version": {
 											"const": 1
@@ -78123,7 +78123,7 @@
 			"post": {
 				"operationId": "importCoverLetter",
 				"summary": "Import a cover letter",
-				"description": "Creates a saved cover letter from an exported Reactive Resume cover-letter document.",
+				"description": "Creates a saved cover letter from an exported CVForge cover-letter document.",
 				"deprecated": true,
 				"tags": [
 					"Cover Letters"
@@ -78690,7 +78690,7 @@
 																"properties": {
 																	"showCredit": {
 																		"type": "boolean",
-																		"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																		"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																	},
 																	"css": {
 																		"type": "string",
@@ -78792,7 +78792,7 @@
 												"description": "The letter's date, as YYYY-MM-DD."
 											},
 											"format": {
-												"const": "reactive-resume-cover-letter"
+												"const": "cvforge-cover-letter"
 											},
 											"version": {
 												"const": 1
@@ -79382,7 +79382,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -79655,7 +79655,7 @@
 					{
 						"lang": "bash",
 						"label": "cURL",
-						"source": "curl --request POST \"https://rxresu.me/api/openapi/cover-letters/import\" --header \"x-api-key: <api-key>\" --header \"Content-Type: application/json\" --data '{\n  \"document\": {\n    \"name\": \"<string>\",\n    \"recipient\": \"<string>\",\n    \"content\": \"<string>\",\n    \"style\": {\n      \"basics\": {\n        \"name\": \"<string>\",\n        \"headline\": \"<string>\",\n        \"email\": \"<string>\",\n        \"phone\": \"<string>\",\n        \"location\": \"<string>\",\n        \"website\": {\n          \"url\": \"<string>\",\n          \"label\": \"<string>\"\n        },\n        \"customFields\": [\n          {\n            \"id\": \"<string>\",\n            \"icon\": \"<string>\",\n            \"text\": \"<string>\",\n            \"link\": \"<string>\"\n          }\n        ]\n      },\n      \"picture\": {\n        \"hidden\": true,\n        \"fit\": \"cover\",\n        \"url\": \"<string>\",\n        \"size\": 123,\n        \"rotation\": 123,\n        \"aspectRatio\": 123,\n        \"borderRadius\": 123,\n        \"borderColor\": \"<string>\",\n        \"borderWidth\": 123,\n        \"shadowColor\": \"<string>\",\n        \"shadowWidth\": 123\n      },\n      \"metadata\": {\n        \"template\": \"azurill\",\n        \"page\": {\n          \"gapX\": 123,\n          \"gapY\": 123,\n          \"marginX\": 123,\n          \"marginY\": 123,\n          \"format\": \"a4\",\n          \"locale\": \"<string>\",\n          \"hideLinkUnderline\": true,\n          \"hideIcons\": true,\n          \"hideSectionIcons\": true\n        },\n        \"design\": {\n          \"level\": {\n            \"icon\": \"<string>\",\n            \"type\": \"hidden\"\n          },\n          \"colors\": {\n            \"primary\": \"<string>\",\n            \"text\": \"<string>\",\n            \"background\": \"<string>\"\n          }\n        },\n        \"typography\": {\n          \"body\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          },\n          \"heading\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          }\n        },\n        \"styleRules\": [\n          \"<string>\"\n        ]\n      },\n      \"sectionId\": \"<string>\",\n      \"itemId\": \"<string>\"\n    },\n    \"format\": \"reactive-resume-cover-letter\",\n    \"version\": 1\n  }\n}'"
+						"source": "curl --request POST \"https://rxresu.me/api/openapi/cover-letters/import\" --header \"x-api-key: <api-key>\" --header \"Content-Type: application/json\" --data '{\n  \"document\": {\n    \"name\": \"<string>\",\n    \"recipient\": \"<string>\",\n    \"content\": \"<string>\",\n    \"style\": {\n      \"basics\": {\n        \"name\": \"<string>\",\n        \"headline\": \"<string>\",\n        \"email\": \"<string>\",\n        \"phone\": \"<string>\",\n        \"location\": \"<string>\",\n        \"website\": {\n          \"url\": \"<string>\",\n          \"label\": \"<string>\"\n        },\n        \"customFields\": [\n          {\n            \"id\": \"<string>\",\n            \"icon\": \"<string>\",\n            \"text\": \"<string>\",\n            \"link\": \"<string>\"\n          }\n        ]\n      },\n      \"picture\": {\n        \"hidden\": true,\n        \"fit\": \"cover\",\n        \"url\": \"<string>\",\n        \"size\": 123,\n        \"rotation\": 123,\n        \"aspectRatio\": 123,\n        \"borderRadius\": 123,\n        \"borderColor\": \"<string>\",\n        \"borderWidth\": 123,\n        \"shadowColor\": \"<string>\",\n        \"shadowWidth\": 123\n      },\n      \"metadata\": {\n        \"template\": \"azurill\",\n        \"page\": {\n          \"gapX\": 123,\n          \"gapY\": 123,\n          \"marginX\": 123,\n          \"marginY\": 123,\n          \"format\": \"a4\",\n          \"locale\": \"<string>\",\n          \"hideLinkUnderline\": true,\n          \"hideIcons\": true,\n          \"hideSectionIcons\": true\n        },\n        \"design\": {\n          \"level\": {\n            \"icon\": \"<string>\",\n            \"type\": \"hidden\"\n          },\n          \"colors\": {\n            \"primary\": \"<string>\",\n            \"text\": \"<string>\",\n            \"background\": \"<string>\"\n          }\n        },\n        \"typography\": {\n          \"body\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          },\n          \"heading\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          }\n        },\n        \"styleRules\": [\n          \"<string>\"\n        ]\n      },\n      \"sectionId\": \"<string>\",\n      \"itemId\": \"<string>\"\n    },\n    \"format\": \"cvforge-cover-letter\",\n    \"version\": 1\n  }\n}'"
 					}
 				]
 			}
@@ -80639,7 +80639,7 @@
 																	"properties": {
 																		"showCredit": {
 																			"type": "boolean",
-																			"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																			"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																		},
 																		"css": {
 																			"type": "string",
@@ -81639,7 +81639,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -88692,7 +88692,7 @@
 																	"properties": {
 																		"showCredit": {
 																			"type": "boolean",
-																			"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																			"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																		},
 																		"css": {
 																			"type": "string",
@@ -95623,7 +95623,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -96046,7 +96046,7 @@
 			"get": {
 				"operationId": "getFeatureFlags",
 				"summary": "Get feature flags",
-				"description": "Returns the current feature flags for this Reactive Resume instance. Feature flags control instance-wide settings such as whether new user signups or email-based authentication are disabled. No authentication required.",
+				"description": "Returns the current feature flags for this CVForge instance. Feature flags control instance-wide settings such as whether new user signups or email-based authentication are disabled. No authentication required.",
 				"tags": [
 					"Feature Flags"
 				],
@@ -101656,7 +101656,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -106339,7 +106339,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -111322,7 +111322,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -116212,7 +116212,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -121093,7 +121093,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -125762,7 +125762,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -130434,7 +130434,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -135156,7 +135156,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -140586,7 +140586,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -145398,7 +145398,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -145796,14 +145796,14 @@
 			"get": {
 				"operationId": "getGitHubStarCount",
 				"summary": "Get GitHub star count",
-				"description": "Returns the number of GitHub stars for the Reactive Resume repository. The count is cached for up to 6 hours and falls back to a last-known value if the GitHub API is unavailable. No authentication required.",
+				"description": "Returns the number of GitHub stars for the CVForge repository. The count is cached for up to 6 hours and falls back to a last-known value if the GitHub API is unavailable. No authentication required.",
 				"tags": [
 					"Platform Statistics"
 				],
 				"parameters": [],
 				"responses": {
 					"200": {
-						"description": "The number of GitHub stars for the Reactive Resume repository.",
+						"description": "The number of GitHub stars for the CVForge repository.",
 						"content": {
 							"application/json": {
 								"schema": {
@@ -147585,7 +147585,7 @@
 																"properties": {
 																	"showCredit": {
 																		"type": "boolean",
-																		"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																		"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																	},
 																	"css": {
 																		"type": "string",
@@ -153793,7 +153793,7 @@
 																	"properties": {
 																		"showCredit": {
 																			"type": "boolean",
-																			"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																			"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																		},
 																		"css": {
 																			"type": "string",
@@ -158412,7 +158412,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -163735,7 +163735,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -164836,7 +164836,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -165118,7 +165118,7 @@
 			"post": {
 				"operationId": "createCoverLetterImport",
 				"summary": "Import a cover letter",
-				"description": "Creates a saved cover letter from an exported Reactive Resume cover-letter document.",
+				"description": "Creates a saved cover letter from an exported CVForge cover-letter document.",
 				"tags": [
 					"Cover Letters"
 				],
@@ -165684,7 +165684,7 @@
 																"properties": {
 																	"showCredit": {
 																		"type": "boolean",
-																		"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																		"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																	},
 																	"css": {
 																		"type": "string",
@@ -165786,7 +165786,7 @@
 												"description": "The letter's date, as YYYY-MM-DD."
 											},
 											"format": {
-												"const": "reactive-resume-cover-letter"
+												"const": "cvforge-cover-letter"
 											},
 											"version": {
 												"const": 1
@@ -166376,7 +166376,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -166649,7 +166649,7 @@
 					{
 						"lang": "bash",
 						"label": "cURL",
-						"source": "curl --request POST \"https://rxresu.me/api/openapi/cover-letters/imports\" --header \"x-api-key: <api-key>\" --header \"Content-Type: application/json\" --data '{\n  \"document\": {\n    \"name\": \"<string>\",\n    \"recipient\": \"<string>\",\n    \"content\": \"<string>\",\n    \"style\": {\n      \"basics\": {\n        \"name\": \"<string>\",\n        \"headline\": \"<string>\",\n        \"email\": \"<string>\",\n        \"phone\": \"<string>\",\n        \"location\": \"<string>\",\n        \"website\": {\n          \"url\": \"<string>\",\n          \"label\": \"<string>\"\n        },\n        \"customFields\": [\n          {\n            \"id\": \"<string>\",\n            \"icon\": \"<string>\",\n            \"text\": \"<string>\",\n            \"link\": \"<string>\"\n          }\n        ]\n      },\n      \"picture\": {\n        \"hidden\": true,\n        \"fit\": \"cover\",\n        \"url\": \"<string>\",\n        \"size\": 123,\n        \"rotation\": 123,\n        \"aspectRatio\": 123,\n        \"borderRadius\": 123,\n        \"borderColor\": \"<string>\",\n        \"borderWidth\": 123,\n        \"shadowColor\": \"<string>\",\n        \"shadowWidth\": 123\n      },\n      \"metadata\": {\n        \"template\": \"azurill\",\n        \"page\": {\n          \"gapX\": 123,\n          \"gapY\": 123,\n          \"marginX\": 123,\n          \"marginY\": 123,\n          \"format\": \"a4\",\n          \"locale\": \"<string>\",\n          \"hideLinkUnderline\": true,\n          \"hideIcons\": true,\n          \"hideSectionIcons\": true\n        },\n        \"design\": {\n          \"level\": {\n            \"icon\": \"<string>\",\n            \"type\": \"hidden\"\n          },\n          \"colors\": {\n            \"primary\": \"<string>\",\n            \"text\": \"<string>\",\n            \"background\": \"<string>\"\n          }\n        },\n        \"typography\": {\n          \"body\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          },\n          \"heading\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          }\n        },\n        \"styleRules\": [\n          \"<string>\"\n        ]\n      },\n      \"sectionId\": \"<string>\",\n      \"itemId\": \"<string>\"\n    },\n    \"format\": \"reactive-resume-cover-letter\",\n    \"version\": 1\n  }\n}'"
+						"source": "curl --request POST \"https://rxresu.me/api/openapi/cover-letters/imports\" --header \"x-api-key: <api-key>\" --header \"Content-Type: application/json\" --data '{\n  \"document\": {\n    \"name\": \"<string>\",\n    \"recipient\": \"<string>\",\n    \"content\": \"<string>\",\n    \"style\": {\n      \"basics\": {\n        \"name\": \"<string>\",\n        \"headline\": \"<string>\",\n        \"email\": \"<string>\",\n        \"phone\": \"<string>\",\n        \"location\": \"<string>\",\n        \"website\": {\n          \"url\": \"<string>\",\n          \"label\": \"<string>\"\n        },\n        \"customFields\": [\n          {\n            \"id\": \"<string>\",\n            \"icon\": \"<string>\",\n            \"text\": \"<string>\",\n            \"link\": \"<string>\"\n          }\n        ]\n      },\n      \"picture\": {\n        \"hidden\": true,\n        \"fit\": \"cover\",\n        \"url\": \"<string>\",\n        \"size\": 123,\n        \"rotation\": 123,\n        \"aspectRatio\": 123,\n        \"borderRadius\": 123,\n        \"borderColor\": \"<string>\",\n        \"borderWidth\": 123,\n        \"shadowColor\": \"<string>\",\n        \"shadowWidth\": 123\n      },\n      \"metadata\": {\n        \"template\": \"azurill\",\n        \"page\": {\n          \"gapX\": 123,\n          \"gapY\": 123,\n          \"marginX\": 123,\n          \"marginY\": 123,\n          \"format\": \"a4\",\n          \"locale\": \"<string>\",\n          \"hideLinkUnderline\": true,\n          \"hideIcons\": true,\n          \"hideSectionIcons\": true\n        },\n        \"design\": {\n          \"level\": {\n            \"icon\": \"<string>\",\n            \"type\": \"hidden\"\n          },\n          \"colors\": {\n            \"primary\": \"<string>\",\n            \"text\": \"<string>\",\n            \"background\": \"<string>\"\n          }\n        },\n        \"typography\": {\n          \"body\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          },\n          \"heading\": {\n            \"fontFamily\": \"<string>\",\n            \"fontWeights\": [\n              \"100\"\n            ],\n            \"fontSize\": 123,\n            \"lineHeight\": 123\n          }\n        },\n        \"styleRules\": [\n          \"<string>\"\n        ]\n      },\n      \"sectionId\": \"<string>\",\n      \"itemId\": \"<string>\"\n    },\n    \"format\": \"cvforge-cover-letter\",\n    \"version\": 1\n  }\n}'"
 					}
 				]
 			}
@@ -167256,7 +167256,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -168324,7 +168324,7 @@
 															"properties": {
 																"showCredit": {
 																	"type": "boolean",
-																	"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																	"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																},
 																"css": {
 																	"type": "string",
@@ -173357,7 +173357,7 @@
 																	"properties": {
 																		"showCredit": {
 																			"type": "boolean",
-																			"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+																			"description": "Whether the web page shows the small 'Made with CVForge' footer."
 																		},
 																		"css": {
 																			"type": "string",
@@ -176580,7 +176580,7 @@
 															"type": "null"
 														}
 													],
-													"description": "The linked Reactive Resume, if any."
+													"description": "The linked CVForge, if any."
 												},
 												"coverLetterId": {
 													"anyOf": [
@@ -182515,7 +182515,7 @@
 													"properties": {
 														"showCredit": {
 															"type": "boolean",
-															"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+															"description": "Whether the web page shows the small 'Made with CVForge' footer."
 														},
 														"css": {
 															"type": "string",
@@ -187112,7 +187112,7 @@
 													"properties": {
 														"showCredit": {
 															"type": "boolean",
-															"description": "Whether the web page shows the small 'Made with Reactive Resume' footer."
+															"description": "Whether the web page shows the small 'Made with CVForge' footer."
 														},
 														"css": {
 															"type": "string",
@@ -188303,7 +188303,7 @@
 	},
 	"externalDocs": {
 		"url": "https://docs.rxresu.me",
-		"description": "Reactive Resume Documentation"
+		"description": "CVForge Documentation"
 	},
 	"components": {
 		"securitySchemes": {
@@ -193054,7 +193054,7 @@
 								"properties": {
 									"showCredit": {
 										"default": true,
-										"description": "Whether the web page shows the small 'Made with Reactive Resume' footer.",
+										"description": "Whether the web page shows the small 'Made with CVForge' footer.",
 										"type": "boolean"
 									},
 									"css": {

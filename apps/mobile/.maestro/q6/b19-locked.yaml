@@ -2,11 +2,11 @@
 # "Locked", Unlock editing comes first, Move to trash is dimmed; locked, B2 shows no Add, B3's fields are read-only
 # with "Locked. Unlock it from ··· on the resume.", B21's actions are dimmed under the same line, and Design rows
 # don't open; Notes opens the private notes; Unlock editing returns the status line to "Saved".
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B1-Overview?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B1-Overview?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

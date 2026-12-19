@@ -1,8 +1,8 @@
-import type { PageMap, PageMapTarget } from "@reactive-resume/pdf/page-map";
-import type { PdfAtsReport } from "@reactive-resume/resume/ats-pdf";
-import type { Proposal } from "@reactive-resume/resume/proposals";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
-import type { Template } from "@reactive-resume/schema/templates";
+import type { PageMap, PageMapTarget } from "@cvforge/pdf/page-map";
+import type { PdfAtsReport } from "@cvforge/resume/ats-pdf";
+import type { Proposal } from "@cvforge/resume/proposals";
+import type { ResumeData } from "@cvforge/schema/resume/data";
+import type { Template } from "@cvforge/schema/templates";
 import { create } from "zustand/react";
 
 export const EDITOR_MODES = ["write", "design", "check", "share"] as const;

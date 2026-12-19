@@ -1,5 +1,5 @@
 jest.mock("@lingui/core", () => ({ i18n: { locale: "en-US" } }));
-jest.mock("@reactive-resume/utils/string", () => ({ fnv1a: () => 42 }));
+jest.mock("@cvforge/utils/string", () => ({ fnv1a: () => 42 }));
 const mockStore = new Map<string, string>();
 const mockRefresh = jest.fn();
 jest.mock("@/data/fixtures", () => ({

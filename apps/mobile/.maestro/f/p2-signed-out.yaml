@@ -1,8 +1,8 @@
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://ats-checker
+- openLink: app.cvforge.storyboard://ats-checker
 - assertVisible: "ATS checker"
 - assertNotVisible: "Sign in"
 - tapOn:

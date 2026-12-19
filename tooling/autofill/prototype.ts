@@ -1,6 +1,6 @@
-import type { ApplicationProfileData } from "@reactive-resume/schema/application-profile";
-import { answerScopeAllows } from "@reactive-resume/schema/application-answers";
-import { applicationProfileRecordSchema } from "@reactive-resume/schema/application-profile";
+import type { ApplicationProfileData } from "@cvforge/schema/application-profile";
+import { answerScopeAllows } from "@cvforge/schema/application-answers";
+import { applicationProfileRecordSchema } from "@cvforge/schema/application-profile";
 
 type SelectedDocument = { kind: "resume" | "letter"; id: string; version: string; sha256: string };
 export type SyntheticPacket = {

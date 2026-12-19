@@ -1,7 +1,7 @@
 import type { RequestAuthentication } from "./context";
 import { describe, expect, it, vi } from "vite-plus/test";
 import { createProcedureClient } from "@orpc/server";
-import { env } from "@reactive-resume/env/server";
+import { env } from "@cvforge/env/server";
 
 const authMock = vi.hoisted(() => ({
 	api: {
@@ -15,15 +15,15 @@ const dbMock = vi.hoisted(() => ({
 	select: vi.fn(),
 }));
 
-vi.mock("@reactive-resume/auth/config", () => ({
+vi.mock("@cvforge/auth/config", () => ({
 	auth: authMock,
 	verifyOAuthToken: verifyOAuthTokenMock,
 }));
-vi.mock("@reactive-resume/db/client", () => ({ db: dbMock }));
-vi.mock("@reactive-resume/db/schema", () => ({ user: { __table: "user" } }));
+vi.mock("@cvforge/db/client", () => ({ db: dbMock }));
+vi.mock("@cvforge/db/schema", () => ({ user: { __table: "user" } }));
 vi.mock("drizzle-orm", () => ({ eq: () => "EQ" }));
-vi.mock("@reactive-resume/env/server", async (importOriginal) => {
-	const { env } = await importOriginal<typeof import("@reactive-resume/env/server")>();
+vi.mock("@cvforge/env/server", async (importOriginal) => {
+	const { env } = await importOriginal<typeof import("@cvforge/env/server")>();
 	return { env: { ...env, APP_ALIAS_URL: "https://rx.cv" } };
 });
 

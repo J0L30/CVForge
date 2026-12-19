@@ -1,8 +1,8 @@
 import { ORPCError } from "@orpc/client";
 import z from "zod";
-import { applicationReviewSchema } from "@reactive-resume/ai/application-review";
-import { askUserQuestionInputSchema, proposeEditsOutputSchema } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import { aiOperationIds } from "@reactive-resume/schema/ai-usage";
+import { applicationReviewSchema } from "@cvforge/ai/application-review";
+import { askUserQuestionInputSchema, proposeEditsOutputSchema } from "@cvforge/ai/tools/agent-tool-contracts";
+import { aiOperationIds } from "@cvforge/schema/ai-usage";
 import { aiDeadline } from "../ai/generate-json";
 import { generateCareer } from "../career/generate";
 import { draftLetterBody } from "../cover-letters/draft";

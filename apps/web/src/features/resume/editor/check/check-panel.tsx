@@ -1,15 +1,15 @@
 import type { CheckIssue } from "./issues";
 import type { CheckResult } from "./use-check";
-import type { AtsCategory, AtsReport } from "@reactive-resume/resume/ats";
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { AtsCategory, AtsReport } from "@cvforge/resume/ats";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { i18n } from "@lingui/core";
 import { ph, t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { getRouteApi } from "@tanstack/react-router";
 import { useState } from "react";
-import { ATS_CATEGORIES } from "@reactive-resume/resume/ats";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Collapsible, CollapsibleContent } from "@reactive-resume/ui/components/collapsible";
+import { ATS_CATEGORIES } from "@cvforge/resume/ats";
+import { Button } from "@cvforge/ui/components/button";
+import { Collapsible, CollapsibleContent } from "@cvforge/ui/components/collapsible";
 import {
 	Dialog,
 	DialogContent,
@@ -17,12 +17,12 @@ import {
 	DialogFooter,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@reactive-resume/ui/components/tabs";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dialog";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@cvforge/ui/components/tabs";
+import { toast } from "@cvforge/ui/components/toast";
+import { cn } from "@cvforge/utils/style";
 import { PanelBody } from "../chrome/panel";
 import { useEditorStore } from "../store";
 import { useCheckActions } from "./actions";

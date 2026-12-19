@@ -1,4 +1,4 @@
-import type { auth } from "@reactive-resume/auth/config";
+import type { auth } from "@cvforge/auth/config";
 import { apiKeyClient } from "@better-auth/api-key/client";
 import { dashClient } from "@better-auth/infra/client";
 import { oauthProviderClient } from "@better-auth/oauth-provider/client";
@@ -11,7 +11,7 @@ import {
 	usernameClient,
 } from "better-auth/client/plugins";
 import { createAuthClient } from "better-auth/react";
-import { isSessionIntentPath } from "@reactive-resume/utils/auth-intent";
+import { isSessionIntentPath } from "@cvforge/utils/auth-intent";
 import { getAccountId } from "./account-scope";
 import { authSearchSchema } from "@/features/auth/redirect";
 

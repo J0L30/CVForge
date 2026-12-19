@@ -28,7 +28,7 @@ type RequestIdStorage = {
 };
 
 // Persist only an opaque fingerprint and UUID, never the request's private fields.
-const pendingRequestKey = (key: string) => `reactive-resume:pending-request:${uuidv5(key, uuidv5.URL)}`;
+const pendingRequestKey = (key: string) => `cvforge:pending-request:${uuidv5(key, uuidv5.URL)}`;
 
 /**
  * The ID a create request sends, the same one each time until it succeeds: a retry after a lost response, a second

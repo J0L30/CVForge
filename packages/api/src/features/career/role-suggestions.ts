@@ -1,12 +1,12 @@
-import type { DbOrTx } from "@reactive-resume/db/client";
-import type { roleSuggestionsInputSchema } from "@reactive-resume/schema/career";
+import type { DbOrTx } from "@cvforge/db/client";
+import type { roleSuggestionsInputSchema } from "@cvforge/schema/career";
 import { ORPCError } from "@orpc/client";
 import { and, eq, sql } from "drizzle-orm";
 import z from "zod";
-import { db } from "@reactive-resume/db/client";
-import * as tables from "@reactive-resume/db/schema";
-import { buildMarkdown } from "@reactive-resume/resume/markdown";
-import { roleSuggestionsOutputSchema } from "@reactive-resume/schema/career";
+import { db } from "@cvforge/db/client";
+import * as tables from "@cvforge/db/schema";
+import { buildMarkdown } from "@cvforge/resume/markdown";
+import { roleSuggestionsOutputSchema } from "@cvforge/schema/career";
 import { aiProvidersService } from "../ai-providers/service";
 import { generateJson } from "../ai/application-generation";
 import { aiDeadline } from "../ai/generate-json";

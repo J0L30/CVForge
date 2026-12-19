@@ -1,11 +1,11 @@
 # A3: a wrong two-step code clears the boxes, says so and plays `error`.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://dev/haptics?overlay=1&clear=1
+- openLink: app.cvforge.storyboard://dev/haptics?overlay=1&clear=1
 - waitForAnimationToEnd
-- openLink: me.rxresu.storyboard://two-step
+- openLink: app.cvforge.storyboard://two-step
 - tapOn:
     id: two-step-code
 - inputText: "000000"

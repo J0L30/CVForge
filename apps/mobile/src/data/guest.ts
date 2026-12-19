@@ -1,10 +1,10 @@
 import type { Backend, ResourceInput, ResourceOutput, Resource } from "./resources";
 import { t } from "@lingui/core/macro";
-import { copyCoverLetterStyle } from "@reactive-resume/resume/cover-letter";
-import { coverLetterSchema } from "@reactive-resume/schema/cover-letter/data";
-import { resumeDataSchema } from "@reactive-resume/schema/resume/data";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
-import { generateId } from "@reactive-resume/utils/string";
+import { copyCoverLetterStyle } from "@cvforge/resume/cover-letter";
+import { coverLetterSchema } from "@cvforge/schema/cover-letter/data";
+import { resumeDataSchema } from "@cvforge/schema/resume/data";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
+import { generateId } from "@cvforge/utils/string";
 import { now } from "./clock";
 import { decode, encode } from "./codec";
 import { getAccountScope } from "@/auth/session";

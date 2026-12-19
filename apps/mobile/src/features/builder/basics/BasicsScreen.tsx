@@ -1,6 +1,6 @@
 // B5 · Basics and photo: the photo and the five fields people change most; Website and the links follow under Links.
 // Photo look (show or hide, size, shape, border) lives in Design (B6).
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import { t } from "@lingui/core/macro";
 import * as ImagePicker from "expo-image-picker";
 import { useLocalSearchParams, useRouter } from "expo-router";

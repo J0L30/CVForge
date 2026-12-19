@@ -5,10 +5,10 @@ import { Trans } from "@lingui/react/macro";
 import { AppleLogoIcon, GooglePlayLogoIcon } from "@phosphor-icons/react";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
-import { templateSchema } from "@reactive-resume/schema/templates";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { getLanguageName, isRTL, supportedLocales } from "@reactive-resume/utils/locale";
-import { cn } from "@reactive-resume/utils/style";
+import { templateSchema } from "@cvforge/schema/templates";
+import { Icon } from "@cvforge/ui/components/icon";
+import { getLanguageName, isRTL, supportedLocales } from "@cvforge/utils/locale";
+import { cn } from "@cvforge/utils/style";
 import { prefersReducedMotion, SCENE, useLanding } from "./scroll";
 import { CtaLink, SignInLink, Doodle, labelClass } from "./ui";
 import { RollingNumber } from "@/components/ui/rolling-number";
@@ -16,7 +16,7 @@ import { LocaleCombobox } from "@/features/locale/combobox";
 import { localeMap } from "@/libs/locale";
 import { orpc } from "@/libs/orpc/client";
 
-const crowdinUrl = "https://crowdin.com/project/reactive-resume";
+const crowdinUrl = "https://crowdin.com/project/cvforge";
 const githubUrl = "https://github.com/reactive-resume/reactive-resume";
 // The statistics service caches the totals for six hours.
 const statisticsStaleTime = 6 * 60 * 60 * 1000;
@@ -296,7 +296,7 @@ export function Support() {
 	const templates = i18n.number(templateSchema.options.length);
 	const none = t({
 		message: "none",
-		comment: "Receipt line amount for something Reactive Resume doesn't have, e.g. ads.",
+		comment: "Receipt line amount for something CVForge doesn't have, e.g. ads.",
 	});
 	const lineItems = [
 		[t`Resume builder`, nothing],
@@ -341,7 +341,7 @@ export function Support() {
 					</Trans>
 				</h2>
 				<p className="max-w-[28em] font-display text-[clamp(17px,1.4vw,21px)] leading-normal text-pretty text-ink-2">
-					{t`Reactive Resume is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier.`}
+					{t`CVForge is open source under the MIT License. Amruth Pillai and a community of contributors keep it running, and donations pay for hosting and development. There’s no paid tier.`}
 				</p>
 				<ul className="grid gap-2.5">
 					{doorways.map((doorway) => (
@@ -355,7 +355,7 @@ export function Support() {
 				<div className="grid max-w-[28em] gap-3 border-t border-line pt-5">
 					<h3 className="font-display text-2xl text-ink">{t`A second pair of eyes.`}</h3>
 					<p className="font-ui text-sm leading-normal text-ink-2">
-						{t`Exchange resume feedback, ask questions, and help shape Reactive Resume with the community.`}
+						{t`Exchange resume feedback, ask questions, and help shape CVForge with the community.`}
 					</p>
 					<a href="https://discord.gg/jSVSJyWd2k" className={cn(doorwayLinkClass, "w-fit")}>
 						{t`Join the Discord community`} <span aria-hidden="true">↗</span>
@@ -407,7 +407,7 @@ export function Support() {
 									<Icon name="arrow-up-right" size={19} />
 								</a>
 								<a
-									href="https://opencollective.com/reactive-resume/donate"
+									href="https://opencollective.com/cvforge/donate"
 									className={cn(
 										receiptButtonClass,
 										"border border-[oklch(0.82_0.008_95)] text-[oklch(0.22_0.01_95)] hover:bg-[oklch(0.96_0.005_95)]",

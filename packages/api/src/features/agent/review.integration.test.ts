@@ -1,5 +1,5 @@
-import type { ProposeEditsOutput } from "@reactive-resume/ai/tools/agent-tool-contracts";
-import type { Proposal } from "@reactive-resume/resume/proposals";
+import type { ProposeEditsOutput } from "@cvforge/ai/tools/agent-tool-contracts";
+import type { Proposal } from "@cvforge/resume/proposals";
 import type { UIMessage } from "ai";
 import type { QueryConfig } from "pg";
 import { randomUUID } from "node:crypto";
@@ -9,16 +9,16 @@ import { afterAll, beforeAll, describe, expect, it, vi } from "vite-plus/test";
 import { eq } from "drizzle-orm";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { Pool } from "pg";
-import * as tables from "@reactive-resume/db/schema";
-import { createEntry } from "@reactive-resume/resume/entries";
+import * as tables from "@cvforge/db/schema";
+import { createEntry } from "@cvforge/resume/entries";
 import {
 	appliedApplications,
 	applyProposal,
 	applyProposals,
 	applyResumeProposals,
 	getProposalState,
-} from "@reactive-resume/resume/proposals";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+} from "@cvforge/resume/proposals";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
 // Real PostgreSQL and the real agent loop; only the model is scripted, and it records what it was sent.
 const fixture = vi.hoisted(() => {
@@ -30,7 +30,7 @@ const fixture = vi.hoisted(() => {
 		prompts: [] as string[],
 	};
 });
-vi.mock("@reactive-resume/db/client", () => ({
+vi.mock("@cvforge/db/client", () => ({
 	get db() {
 		return fixture.db;
 	},

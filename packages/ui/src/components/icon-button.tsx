@@ -1,9 +1,9 @@
-import type { ButtonProps } from "@reactive-resume/ui/components/button";
-import type { IconName } from "@reactive-resume/ui/components/icon";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { formatShortcut, Kbd } from "@reactive-resume/ui/components/kbd";
-import { Tooltip, TooltipContent, TooltipTrigger } from "@reactive-resume/ui/components/tooltip";
+import type { ButtonProps } from "@cvforge/ui/components/button";
+import type { IconName } from "@cvforge/ui/components/icon";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { formatShortcut, Kbd } from "@cvforge/ui/components/kbd";
+import { Tooltip, TooltipContent, TooltipTrigger } from "@cvforge/ui/components/tooltip";
 
 type IconButtonProps = Omit<ButtonProps, "children" | "aria-label"> & {
 	icon: IconName;

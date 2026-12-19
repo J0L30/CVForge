@@ -1,6 +1,6 @@
 import { OTPField as OTPFieldPrimitive } from "@base-ui/react/otp-field";
-import { inputBaseClassName } from "@reactive-resume/ui/components/input";
-import { cn } from "@reactive-resume/utils/style";
+import { inputBaseClassName } from "@cvforge/ui/components/input";
+import { cn } from "@cvforge/utils/style";
 
 type OTPFieldProps = OTPFieldPrimitive.Root.Props & {
 	/** Each box's accessible name, e.g. "Digit 2 of 6"; pass a translated string. */

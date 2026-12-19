@@ -1,6 +1,6 @@
 // The open document every builder screen shares: one draft owner and one history per document visit, the save
 // status words and the status line with Undo · Redo. Agent D's builder screens import from here.
-import type { ResumeData } from "@reactive-resume/schema/resume/data";
+import type { ResumeData } from "@cvforge/schema/resume/data";
 import type { WritableDraft } from "immer";
 import { t } from "@lingui/core/macro";
 import { useLocalSearchParams } from "expo-router";

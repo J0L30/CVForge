@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vite-plus/test";
-import { parseReactiveResumeV4JSON } from "./reactive-resume-v4-json";
+import { parseReactiveResumeV4JSON } from "./cvforge-v4-json";
 
 const baseV4 = () => ({
 	basics: {

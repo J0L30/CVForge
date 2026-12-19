@@ -1027,8 +1027,8 @@ msgstr "Autoriser"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "Autoriser {0} à utiliser votre Reactive Resume ?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "Autoriser {0} à utiliser votre CVForge ?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "Saisir l’un des codes de secours enregistrés."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "Saisissez l'adresse à laquelle vous ouvrez Reactive Resume dans un navigateur. L'application vérifie qu'il s'agit d'un serveur Reactive Resume qui autorise la connexion à l'application avant de continuer."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "Saisissez l'adresse à laquelle vous ouvrez CVForge dans un navigateur. L'application vérifie qu'il s'agit d'un serveur CVForge qui autorise la connexion à l'application avant de continuer."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0} rubriques trouvées"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "Les liens d'offres trouvés sont lus par Reactive Resume et les sites lus."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "Les liens d'offres trouvés sont lus par CVForge et les sites lus."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "Les liens d'offres trouvés sont lus par Reactive Resume et, si besoin, {reader} et les sites lus. Le lecteur peut facturer."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "Les liens d'offres trouvés sont lus par CVForge et, si besoin, {reader} et les sites lus. Le lecteur peut facturer."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "Donnez une plage de dates à chaque poste et à chaque qualification."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Aller sur Reactive Resume"
+msgid "Go to CVForge"
+msgstr "Aller sur CVForge"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported} candidatures importées. Il manquait une entreprise ou un poste dans {0} lignes."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Peut être réimporté dans Reactive Resume"
+msgid "Imports back into CVForge"
+msgstr "Peut être réimporté dans CVForge"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "Aucune modification proposée pour le moment."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "Aucun serveur Reactive Resume n'a répondu à cette adresse. Vérifiez l'orthographe ou demandez à votre administrateur si le serveur autorise la connexion à l'application."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "Aucun serveur CVForge n'a répondu à cette adresse. Vérifiez l'orthographe ou demandez à votre administrateur si le serveur autorise la connexion à l'application."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "La ligne a changé depuis que vous l'avez demandé, elle n'a donc pas été remplacée."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Le microphone est désactivé pour Reactive Resume. Saisir la réponse ou l’activer dans les réglages."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "Le microphone est désactivé pour CVForge. Saisir la réponse ou l’activer dans les réglages."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

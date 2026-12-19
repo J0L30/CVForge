@@ -1,10 +1,10 @@
 # B5 · Change photo opens Take photo, Choose from library and Remove photo; links are tapped to edit and Add link sits
 # at the end. (The email field's inline message is proved by q5/b5-basics.)
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B5-Basics?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B5-Basics?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

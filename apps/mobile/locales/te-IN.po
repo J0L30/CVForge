@@ -1027,8 +1027,8 @@ msgstr "అనుమతించండి"
 
 #. placeholder {0}: request.clientName
 #: src/features/auth/ConsentScreen.tsx
-msgid "Allow {0} to use your Reactive Resume?"
-msgstr "మీ Reactive Resume ను ఉపయోగించడానికి {0} ను అనుమతించాలా?"
+msgid "Allow {0} to use your CVForge?"
+msgstr "మీ CVForge ను ఉపయోగించడానికి {0} ను అనుమతించాలా?"
 
 #: src/features/builder/share/activity-screen.tsx
 msgid "Allow comments"
@@ -3066,8 +3066,8 @@ msgid "Enter one of your saved backup codes."
 msgstr "సేవ్ చేసిన బ్యాకప్ కోడ్‌లలో ఒకటి నమోదు చేయండి."
 
 #: src/features/auth/ServerSheet.tsx
-msgid "Enter the address you open Reactive Resume at in a browser. The app checks it's a Reactive Resume server that allows app sign-in before you continue."
-msgstr "మీరు బ్రౌజర్‌లో Reactive Resume తెరిచిన చిరునామాను నమోదు చేయండి. మీరు కొనసాగించడానికి ముందు యాప్ సైన్-ఇన్‌ని అనుమతించే Reactive Resume సర్వర్ అని యాప్ తనిఖీ చేస్తుంది."
+msgid "Enter the address you open CVForge at in a browser. The app checks it's a CVForge server that allows app sign-in before you continue."
+msgstr "మీరు బ్రౌజర్‌లో CVForge తెరిచిన చిరునామాను నమోదు చేయండి. మీరు కొనసాగించడానికి ముందు యాప్ సైన్-ఇన్‌ని అనుమతించే CVForge సర్వర్ అని యాప్ తనిఖీ చేస్తుంది."
 
 #: src/features/settings/providers.ts
 #: src/features/settings/ProviderScreen.tsx
@@ -3387,12 +3387,12 @@ msgid "Found {0} sections"
 msgstr "{0} విభాగాలు కనుగొనబడ్డాయి"
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and the sites being read."
-msgstr "కనుగొన్న పోస్టింగ్ లింక్‌లను Reactive Resume మరియు చదివే సైట్‌లు చదుతాయి."
+msgid "Found posting links are read by CVForge and the sites being read."
+msgstr "కనుగొన్న పోస్టింగ్ లింక్‌లను CVForge మరియు చదివే సైట్‌లు చదుతాయి."
 
 #: src/api/ai-consent.ts
-msgid "Found posting links are read by Reactive Resume and, when needed, {reader} and the sites being read. The reader may charge."
-msgstr "కనుగొన్న పోస్టింగ్ లింక్‌లను Reactive Resume మరియు అవసరమైనప్పుడు {reader}, చదివే సైట్‌లు చదుతాయి. రీడర్ ఛార్జ్ చేయవచ్చు."
+msgid "Found posting links are read by CVForge and, when needed, {reader} and the sites being read. The reader may charge."
+msgstr "కనుగొన్న పోస్టింగ్ లింక్‌లను CVForge మరియు అవసరమైనప్పుడు {reader}, చదివే సైట్‌లు చదుతాయి. రీడర్ ఛార్జ్ చేయవచ్చు."
 
 #: src/features/applications/SaveJobScreen.tsx
 msgid "Found the role and company. Review before saving."
@@ -3483,8 +3483,8 @@ msgid "Give every role and qualification a date range."
 msgstr "ప్రతి పాత్రకు మరియు అర్హతకు ఒక తేదీ పరిధిని ఇవ్వండి."
 
 #: src/features/public/feedback.tsx
-msgid "Go to Reactive Resume"
-msgstr "Reactive Resumeకి వెళ్లండి"
+msgid "Go to CVForge"
+msgstr "CVForgeకి వెళ్లండి"
 
 #: src/features/documents/search.tsx
 msgid "Go to…"
@@ -3712,8 +3712,8 @@ msgid "Imported {imported} applications. {0} rows had no company or role."
 msgstr "{imported} దరఖాస్తులు దిగుమతి అయ్యాయి. {0} వరుసల్లో కంపెనీ లేదా ఉద్యోగం లేదు."
 
 #: src/features/builder/download/download-screen.tsx
-msgid "Imports back into Reactive Resume"
-msgstr "Reactive Resume లోకి తిరిగి దిగుమతి చేయవచ్చు"
+msgid "Imports back into CVForge"
+msgstr "CVForge లోకి తిరిగి దిగుమతి చేయవచ్చు"
 
 #: src/features/builder/description/DescriptionScreen.tsx
 #: src/features/builder/entry/EntryScreen.tsx
@@ -4876,8 +4876,8 @@ msgid "No proposed edits yet."
 msgstr "ఇంకా ప్రతిపాదిత సవరణలు లేవు."
 
 #: src/auth/messages.ts
-msgid "No Reactive Resume server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
-msgstr "ఈ చిరునామాలో Reactive Resume సర్వర్ సమాధానం ఇవ్వలేదు. స్పెల్లింగ్‌ని తనిఖీ చేయండి లేదా సర్వర్ యాప్ సైన్-ఇన్‌ను అనుమతించాలా వద్దా అని మీ నిర్వాహకుడిని అడగండి."
+msgid "No CVForge server answered at this address. Check the spelling, or ask your administrator whether the server allows app sign-in."
+msgstr "ఈ చిరునామాలో CVForge సర్వర్ సమాధానం ఇవ్వలేదు. స్పెల్లింగ్‌ని తనిఖీ చేయండి లేదా సర్వర్ యాప్ సైన్-ఇన్‌ను అనుమతించాలా వద్దా అని మీ నిర్వాహకుడిని అడగండి."
 
 #: src/features/applications/InsightsScreen.tsx
 msgid "No replies to chart yet"
@@ -7446,8 +7446,8 @@ msgid "The line changed since you asked, so it wasn't replaced."
 msgstr "మీరు అడిగినప్పటి నుండి లైన్ మార్చబడింది, కనుక ఇది భర్తీ చేయబడలేదు."
 
 #: src/features/workspace/Recorder.tsx
-msgid "The microphone is off for Reactive Resume. Type your answer, or turn it on in Settings."
-msgstr "Reactive Resume కోసం మైక్రోఫోన్ ఆఫ్‌లో ఉంది. సమాధానం టైప్ చేయండి లేదా సెట్టింగ్‌లలో ఆన్ చేయండి."
+msgid "The microphone is off for CVForge. Type your answer, or turn it on in Settings."
+msgstr "CVForge కోసం మైక్రోఫోన్ ఆఫ్‌లో ఉంది. సమాధానం టైప్ చేయండి లేదా సెట్టింగ్‌లలో ఆన్ చేయండి."
 
 #: src/features/settings/providers.ts
 msgid "The model wasn't available or couldn't complete the test. Check its name or try another model."

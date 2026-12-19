@@ -9,9 +9,9 @@ import {
 	DialogDescription,
 	DialogHeader,
 	DialogTitle,
-} from "@reactive-resume/ui/components/dialog";
-import { Kbd } from "@reactive-resume/ui/components/kbd";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/dialog";
+import { Kbd } from "@cvforge/ui/components/kbd";
+import { cn } from "@cvforge/utils/style";
 import { shortcutOverlayOpen } from "./blocking";
 import { CharacterShortcutSetting } from "./character-shortcuts";
 import { APP_GROUP, groupShortcuts } from "./groups";

@@ -1,24 +1,24 @@
-import type { AuthSession } from "@reactive-resume/auth/types";
+import type { AuthSession } from "@cvforge/auth/types";
 import { t } from "@lingui/core/macro";
 import { Trans } from "@lingui/react/macro";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useRouteContext, useRouter } from "@tanstack/react-router";
 import { useEffect, useId, useRef, useState } from "react";
 import z from "zod";
-import { Alert } from "@reactive-resume/ui/components/alert";
-import { Avatar, AvatarFallback, AvatarImage } from "@reactive-resume/ui/components/avatar";
-import { Badge } from "@reactive-resume/ui/components/badge";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
+import { Alert } from "@cvforge/ui/components/alert";
+import { Avatar, AvatarFallback, AvatarImage } from "@cvforge/ui/components/avatar";
+import { Badge } from "@cvforge/ui/components/badge";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
 import {
 	InputGroup,
 	InputGroupAddon,
 	InputGroupInput,
 	InputGroupText,
-} from "@reactive-resume/ui/components/input-group";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { getInitials } from "@reactive-resume/utils/string";
+} from "@cvforge/ui/components/input-group";
+import { toast } from "@cvforge/ui/components/toast";
+import { getInitials } from "@cvforge/utils/string";
 import { SettingsOpenRow, SettingsRow, SettingsSection, TextAction } from "../section";
 import { useConfirm } from "@/hooks/use-confirm";
 import { authClient } from "@/libs/auth/client";
@@ -435,7 +435,7 @@ const EMAIL_CHANGE_TTL_MS = 60 * 60 * 1000;
  * has the new address or the link has expired; Cancel only forgets it here, and the link expires on its own.
  */
 function usePendingEmailChange(userId: string, currentEmail: string) {
-	const key = `reactive-resume:email-change:${userId}`;
+	const key = `cvforge:email-change:${userId}`;
 	const [pending, setPending] = useState<{ email: string; at: number } | null>(() => {
 		try {
 			const stored = JSON.parse(window.localStorage.getItem(key) ?? "null") as { email?: unknown; at?: unknown };

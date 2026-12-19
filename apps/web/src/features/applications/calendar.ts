@@ -1,12 +1,12 @@
 import type { OfferHint } from "./next-step";
 import type { ApplicationSummary } from "./types";
-import type { InterviewTimelineEntry } from "@reactive-resume/schema/applications/data";
+import type { InterviewTimelineEntry } from "@cvforge/schema/applications/data";
 import { t } from "@lingui/core/macro";
-import { interviewEvent } from "@reactive-resume/schema/applications/calendar";
-import { followUpInstant } from "@reactive-resume/schema/applications/follow-up";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { buildIcs } from "@reactive-resume/utils/ics";
+import { interviewEvent } from "@cvforge/schema/applications/calendar";
+import { followUpInstant } from "@cvforge/schema/applications/follow-up";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { buildIcs } from "@cvforge/utils/ics";
 import { dayKey } from "./interviews";
 import { getAccountGeneration } from "@/libs/auth/account-scope";
 

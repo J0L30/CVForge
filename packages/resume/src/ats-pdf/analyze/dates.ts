@@ -4,7 +4,7 @@ import {
 	isReversedPeriod,
 	parsePeriod,
 	parseSingleDate,
-} from "@reactive-resume/schema/resume/period";
+} from "@cvforge/schema/resume/period";
 
 const MONTH_WORD = String.raw`[A-Za-z]{3,9}\.?`;
 const ENDPOINT = String.raw`(?:${MONTH_WORD}\s*'?\d{2,4}|\d{1,2}[/.\-]\d{2,4}|\d{4})`;

@@ -1,11 +1,11 @@
 # L1 · The Resume and Application rows open pickers: choosing an application links it (and the posting with it); a
 # letter recorded as sent (Lumen's) keeps its link ("This letter is recorded as sent."); "Draft from the posting" starts the
 # assistant at once, with no confirmation sheet.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/L1-Letter?theme=light
+- openLink: app.cvforge.storyboard://storyboard/L1-Letter?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

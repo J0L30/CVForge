@@ -1,17 +1,17 @@
 import type { ApplicationSummary } from "../types";
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import type { ReactNode } from "react";
 import { i18n } from "@lingui/core";
 import { plural, t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
 import { useQuery } from "@tanstack/react-query";
 import { useRef } from "react";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Skeleton } from "@reactive-resume/ui/components/skeleton";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { fitLabel } from "@reactive-resume/utils/string";
-import { cn } from "@reactive-resume/utils/style";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Skeleton } from "@cvforge/ui/components/skeleton";
+import { toast } from "@cvforge/ui/components/toast";
+import { fitLabel } from "@cvforge/utils/string";
+import { cn } from "@cvforge/utils/style";
 import { resolveExportTokens } from "../flow-tokens";
 import { computeOutcomes, computeTimeline, countSources } from "../insights";
 import { getCategoryLane, getLaneLabel, laneDotColor } from "../lanes";
@@ -361,7 +361,7 @@ async function uiFontFace(): Promise<string | null> {
 const FLOW_W = 800;
 const FLOW_H = 340;
 
-/** Saves the hidden pipeline picture as a PNG, with the "Tracked using Reactive Resume" mark. */
+/** Saves the hidden pipeline picture as a PNG, with the "Tracked using CVForge" mark. */
 async function exportFlow(svg: SVGSVGElement | null) {
 	if (!svg) return;
 	// Reveal the export-only watermark on a clone so the page's own copy stays as it is.
@@ -473,7 +473,7 @@ function PipelineFlow({ ref, funnel, active, closed }: PipelineFlowProps) {
 				</g>
 			))}
 
-			{/* export-only watermark: the Reactive Resume mark, bottom-right, 8px from each edge, in the theme's ink
+			{/* export-only watermark: the CVForge mark, bottom-right, 8px from each edge, in the theme's ink
 			    so it reads on the light and dark surface alike. Paths are apps/web/public/icon/dark.svg verbatim. */}
 			<text
 				data-export-only
@@ -483,7 +483,7 @@ function PipelineFlow({ ref, funnel, active, closed }: PipelineFlowProps) {
 				textAnchor="end"
 				fontSize={11}
 				fill="var(--ink-2)"
-			>{t`Tracked using Reactive Resume`}</text>
+			>{t`Tracked using CVForge`}</text>
 			<g
 				data-export-only
 				style={{ display: "none" }}

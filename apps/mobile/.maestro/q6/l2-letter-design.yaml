@@ -1,10 +1,10 @@
 # L2 · With Match my resume off, Template opens a picker and the choice sticks; a failing design write
 # says "Couldn't change the design. Try again."
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/L2-LetterDesign?theme=light
+- openLink: app.cvforge.storyboard://storyboard/L2-LetterDesign?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -29,7 +29,7 @@ appId: me.rxresu.storyboard
       text: Gengar
       selected: true
     timeout: 10000
-- openLink: me.rxresu.storyboard://letter/letter-0/design?preset=design-fail
+- openLink: app.cvforge.storyboard://letter/letter-0/design?preset=design-fail
 - extendedWaitUntil:
     visible: Match my resume
     timeout: 10000

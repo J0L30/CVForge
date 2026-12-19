@@ -1,15 +1,15 @@
 import { createHash } from "node:crypto";
 import { describe, expect, it, vi } from "vite-plus/test";
-import { PASSWORD_PAGE_SCRIPT, WEB_PAGE_SCRIPT } from "@reactive-resume/pdf/web-page-document";
-import { defaultResumeData } from "@reactive-resume/schema/resume/default";
+import { PASSWORD_PAGE_SCRIPT, WEB_PAGE_SCRIPT } from "@cvforge/pdf/web-page-document";
+import { defaultResumeData } from "@cvforge/schema/resume/default";
 
-vi.mock("@reactive-resume/env/server", () => ({ env: { APP_URL: "https://resume.example" } }));
+vi.mock("@cvforge/env/server", () => ({ env: { APP_URL: "https://resume.example" } }));
 
-vi.mock("@reactive-resume/api/features/resume/web-page", () => ({
+vi.mock("@cvforge/api/features/resume/web-page", () => ({
 	loadPublicWebPage: vi.fn(),
 	verifyWebPagePassword: vi.fn(),
 }));
-vi.mock("@reactive-resume/pdf/web-page", () => ({
+vi.mock("@cvforge/pdf/web-page", () => ({
 	renderResumeWebPage: vi.fn(async () => ({ lang: "en-US", html: "<svg><script>untrusted()</script></svg>", css: "" })),
 	webPageImageUrl: () => () => undefined,
 }));
@@ -55,7 +55,7 @@ describe("a moved public resume", () => {
 });
 
 it("authorizes only the fixed application script, even if rendered content contains a script", async () => {
-	const { loadPublicWebPage } = await import("@reactive-resume/api/features/resume/web-page");
+	const { loadPublicWebPage } = await import("@cvforge/api/features/resume/web-page");
 	vi.mocked(loadPublicWebPage).mockResolvedValue({
 		status: "ready",
 		data: structuredClone(defaultResumeData),
@@ -84,7 +84,7 @@ it("authorizes only the fixed application script, even if rendered content conta
 });
 
 it("authorizes the password page's own script and shows the address, nothing about the owner", async () => {
-	const { loadPublicWebPage } = await import("@reactive-resume/api/features/resume/web-page");
+	const { loadPublicWebPage } = await import("@cvforge/api/features/resume/web-page");
 	vi.mocked(loadPublicWebPage).mockResolvedValue({ status: "password", locale: "en-US" } as never);
 	const { serveResumePage } = await import("./resume-page");
 	const response = await serveResumePage(
@@ -99,11 +99,11 @@ it("authorizes the password page's own script and shows the address, nothing abo
 	expect(response.headers.get("content-security-policy")).toContain(`'sha256-${hash}'`);
 	expect(html).toContain('<p class="address">resume.example/ada/resume</p>');
 	expect(html).toContain('<footer class="password-credit"><a href="https://resume.example">');
-	expect(html).toContain("Made with Reactive Resume");
+	expect(html).toContain("Made with CVForge");
 });
 
 it("sends a mistyped app address to the app instead of saying a resume isn't shared (J2-16)", async () => {
-	const { loadPublicWebPage } = await import("@reactive-resume/api/features/resume/web-page");
+	const { loadPublicWebPage } = await import("@cvforge/api/features/resume/web-page");
 	vi.mocked(loadPublicWebPage).mockResolvedValue({ status: "unavailable" } as never);
 	const { serveResumePage } = await import("./resume-page");
 
@@ -132,7 +132,7 @@ it("sends a mistyped app address to the app instead of saying a resume isn't sha
 });
 
 it("still shows a shared resume whose owner's username looks like an app page", async () => {
-	const { loadPublicWebPage } = await import("@reactive-resume/api/features/resume/web-page");
+	const { loadPublicWebPage } = await import("@cvforge/api/features/resume/web-page");
 	vi.mocked(loadPublicWebPage).mockResolvedValue({
 		status: "ready",
 		data: structuredClone(defaultResumeData),
@@ -162,7 +162,7 @@ it.each([
 ])(
 	"keeps explicit language ahead of the header on unavailable pages: %s %s",
 	async (search, saved, header, expected) => {
-		const { loadPublicWebPage } = await import("@reactive-resume/api/features/resume/web-page");
+		const { loadPublicWebPage } = await import("@cvforge/api/features/resume/web-page");
 		vi.mocked(loadPublicWebPage).mockResolvedValue({ status: "unavailable" } as never);
 		const { serveResumePage } = await import("./resume-page");
 

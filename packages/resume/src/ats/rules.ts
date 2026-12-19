@@ -1,16 +1,16 @@
 import type { AtsRuleCode } from "./catalog";
 import type { AtsFinding, AtsFindingParams } from "./types";
 import type { WalkedSection } from "./walk";
-import type { CustomSectionType, ResumeData } from "@reactive-resume/schema/resume/data";
-import { resumeDatesSchema, resumeDatesToPeriod } from "@reactive-resume/schema/resume/dates";
+import type { CustomSectionType, ResumeData } from "@cvforge/schema/resume/data";
+import { resumeDatesSchema, resumeDatesToPeriod } from "@cvforge/schema/resume/dates";
 import {
 	isFutureEndpoint,
 	isReversedPeriod,
 	parsePeriod,
 	parseSingleDate,
-} from "@reactive-resume/schema/resume/period";
-import { templateLayouts } from "@reactive-resume/schema/templates";
-import { stripHtml } from "@reactive-resume/utils/string";
+} from "@cvforge/schema/resume/period";
+import { templateLayouts } from "@cvforge/schema/templates";
+import { stripHtml } from "@cvforge/utils/string";
 import { atsRuleSeverity } from "./catalog";
 import { carriesUnmergedFields } from "./merge";
 import { SECTION_TITLE_ALIASES } from "./section-aliases";

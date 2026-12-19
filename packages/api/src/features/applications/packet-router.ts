@@ -4,7 +4,7 @@ import {
 	approvePacketSchema,
 	packetReviewSchema,
 	packetSelectionSchema,
-} from "@reactive-resume/schema/applications/autofill";
+} from "@cvforge/schema/applications/autofill";
 import { protectedProcedure } from "../../context";
 import { applicationPackets } from "./packet";
 

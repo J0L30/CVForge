@@ -2,7 +2,7 @@
 // file keep their category; custom stages from another tracker are not created here.
 import { t } from "@lingui/core/macro";
 import * as DocumentPicker from "expo-document-picker";
-import { applyLaneMapping, mapCsvToApplications, parseCsv } from "@reactive-resume/schema/applications/csv";
+import { applyLaneMapping, mapCsvToApplications, parseCsv } from "@cvforge/schema/applications/csv";
 import { useApplicationActions } from "@/data";
 import { haptic, showToast } from "@/ui";
 

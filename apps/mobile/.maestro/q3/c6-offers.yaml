@@ -1,10 +1,10 @@
 # C6 · Tap a value to edit it (the full terms). Sparkle asks the coach with both offers attached. Draft a counter asks
 # "Which offer?" first. No offers: "No offers to compare yet". An application at Offer without terms links to Add terms.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/C6-Offers?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C6-Offers?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -28,7 +28,7 @@ appId: me.rxresu.storyboard
     visible:
       id: composer-send
     timeout: 10000
-- openLink: me.rxresu.storyboard://storyboard/C6-NoOffers?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C6-NoOffers?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -37,7 +37,7 @@ appId: me.rxresu.storyboard
     visible: No offers to compare yet
     timeout: 20000
 - assertVisible: Add each offer's terms to compare it\. Nothing is filled in for you\.
-- openLink: me.rxresu.storyboard://storyboard/C6-TermsMissing?theme=light
+- openLink: app.cvforge.storyboard://storyboard/C6-TermsMissing?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

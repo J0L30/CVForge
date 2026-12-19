@@ -58,7 +58,7 @@ export type TextFieldProps = Omit<TextInputProps, "style"> & {
 	trailingLabel?: string | undefined;
 	/** A mono suffix inside the field (".pdf"). */
 	suffix?: string | undefined;
-	/** A fixed mono `ink-3` prefix before the value (B12's "rxresu.me/alex/"); mono text then sits at 14/20. */
+	/** A fixed mono `ink-3` prefix before the value (B12's "cvforge.app/alex/"); mono text then sits at 14/20. */
 	prefix?: string | undefined;
 	/** Picker fields: the field is a button showing its value (dates, zones, choices). */
 	onPress?: (() => void) | undefined;

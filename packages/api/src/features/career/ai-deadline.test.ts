@@ -17,7 +17,7 @@ const mocks = vi.hoisted(() => {
 	};
 });
 
-vi.mock("@reactive-resume/db/client", () => ({ db: {} }));
+vi.mock("@cvforge/db/client", () => ({ db: {} }));
 vi.mock("../ai-providers/service", () => {
 	const provider = { id: "provider", recipientVersion: "v1", provider: "openai-compatible", model: "local" };
 	return {

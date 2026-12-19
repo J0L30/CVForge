@@ -1,6 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { pendingOpportunities } from "@reactive-resume/schema/career-schedule";
+import { pendingOpportunities } from "@cvforge/schema/career-schedule";
 import { orpc } from "@/libs/orpc/client";
 
 /** The schedule actions and the list must agree even before an undoable dismissal reaches the server. */

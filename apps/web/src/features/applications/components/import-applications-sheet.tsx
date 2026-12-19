@@ -1,5 +1,5 @@
-import type { CsvField } from "@reactive-resume/schema/applications/csv";
-import type { ApplicationStatus } from "@reactive-resume/schema/applications/data";
+import type { CsvField } from "@cvforge/schema/applications/csv";
+import type { ApplicationStatus } from "@cvforge/schema/applications/data";
 import { i18n } from "@lingui/core";
 import { ph, plural, t } from "@lingui/core/macro";
 import { Plural, Trans } from "@lingui/react/macro";
@@ -15,12 +15,12 @@ import {
 	parseCsv,
 	rowsToCsv,
 	suggestLane,
-} from "@reactive-resume/schema/applications/csv";
-import { Alert, AlertDescription, AlertTitle } from "@reactive-resume/ui/components/alert";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Label } from "@reactive-resume/ui/components/label";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
+} from "@cvforge/schema/applications/csv";
+import { Alert, AlertDescription, AlertTitle } from "@cvforge/ui/components/alert";
+import { Button } from "@cvforge/ui/components/button";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Label } from "@cvforge/ui/components/label";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
 import {
 	Sheet,
 	SheetContent,
@@ -28,11 +28,11 @@ import {
 	SheetFooter,
 	SheetHeader,
 	SheetTitle,
-} from "@reactive-resume/ui/components/sheet";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
-import { cn } from "@reactive-resume/utils/style";
+} from "@cvforge/ui/components/sheet";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
+import { cn } from "@cvforge/utils/style";
 import { getLaneLabel, LANE_COLORS } from "../lanes";
 import { getClosedReasonLabel, getStageLabel } from "../stages";
 import { useInvalidateApplications } from "../use-application-actions";

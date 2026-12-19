@@ -12,12 +12,12 @@ import {
 	AlertDialogFooter,
 	AlertDialogHeader,
 	AlertDialogTitle,
-} from "@reactive-resume/ui/components/alert-dialog";
-import { Input } from "@reactive-resume/ui/components/input";
-import { Spinner } from "@reactive-resume/ui/components/spinner";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { AccountExportLimitError, buildAccountZip } from "@reactive-resume/utils/account-zip";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
+} from "@cvforge/ui/components/alert-dialog";
+import { Input } from "@cvforge/ui/components/input";
+import { Spinner } from "@cvforge/ui/components/spinner";
+import { toast } from "@cvforge/ui/components/toast";
+import { AccountExportLimitError, buildAccountZip } from "@cvforge/utils/account-zip";
+import { downloadWithAnchor } from "@cvforge/utils/file";
 import { SettingsRow, SettingsSection, TextAction } from "../section";
 import { ListRow } from "@/components/calm/list-row";
 import { getAccountGeneration, getAccountId } from "@/libs/auth/account-scope";
@@ -50,7 +50,7 @@ export function DataSection({ openDeletion = false }: DataSectionProps) {
 				if (request.signal.aborted || generation !== getAccountGeneration() || data.user.id !== accountId) return;
 				const zip = buildAccountZip(data);
 				const date = new Date().toISOString().slice(0, 10);
-				downloadWithAnchor(new Blob([zip as BlobPart], { type: "application/zip" }), `reactive-resume-${date}.zip`);
+				downloadWithAnchor(new Blob([zip as BlobPart], { type: "application/zip" }), `cvforge-${date}.zip`);
 				if (!data.uploads)
 					toast.add({
 						type: "warning",

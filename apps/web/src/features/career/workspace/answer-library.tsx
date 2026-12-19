@@ -1,6 +1,6 @@
 import type { RouterOutput } from "@/libs/orpc/client";
-import type { AnswerEvidence } from "@reactive-resume/schema/application-answers";
-import type { CareerWorkspace } from "@reactive-resume/schema/career";
+import type { AnswerEvidence } from "@cvforge/schema/application-answers";
+import type { CareerWorkspace } from "@cvforge/schema/career";
 import type { ReactNode } from "react";
 import { plural, t } from "@lingui/core/macro";
 import { useLingui } from "@lingui/react";
@@ -11,24 +11,24 @@ import {
 	answerRelevance,
 	answerScopeAllows,
 	reviewedAnswerEvidence,
-} from "@reactive-resume/schema/application-answers";
-import { Button } from "@reactive-resume/ui/components/button";
-import { Checkbox } from "@reactive-resume/ui/components/checkbox";
-import { Dialog, DialogContent, DialogTitle, DialogFooter } from "@reactive-resume/ui/components/dialog";
+} from "@cvforge/schema/application-answers";
+import { Button } from "@cvforge/ui/components/button";
+import { Checkbox } from "@cvforge/ui/components/checkbox";
+import { Dialog, DialogContent, DialogTitle, DialogFooter } from "@cvforge/ui/components/dialog";
 import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuItem,
 	DropdownMenuTrigger,
-} from "@reactive-resume/ui/components/dropdown-menu";
-import { Icon } from "@reactive-resume/ui/components/icon";
-import { Input } from "@reactive-resume/ui/components/input";
-import { InputGroup, InputGroupAddon, InputGroupInput } from "@reactive-resume/ui/components/input-group";
-import { NativeSelect } from "@reactive-resume/ui/components/native-select";
-import { Sheet, SheetContent, SheetTitle } from "@reactive-resume/ui/components/sheet";
-import { Textarea } from "@reactive-resume/ui/components/textarea";
-import { toast } from "@reactive-resume/ui/components/toast";
-import { downloadWithAnchor } from "@reactive-resume/utils/file";
+} from "@cvforge/ui/components/dropdown-menu";
+import { Icon } from "@cvforge/ui/components/icon";
+import { Input } from "@cvforge/ui/components/input";
+import { InputGroup, InputGroupAddon, InputGroupInput } from "@cvforge/ui/components/input-group";
+import { NativeSelect } from "@cvforge/ui/components/native-select";
+import { Sheet, SheetContent, SheetTitle } from "@cvforge/ui/components/sheet";
+import { Textarea } from "@cvforge/ui/components/textarea";
+import { toast } from "@cvforge/ui/components/toast";
+import { downloadWithAnchor } from "@cvforge/utils/file";
 import { toastError } from "@/libs/error-message";
 import { orpc } from "@/libs/orpc/client";
 

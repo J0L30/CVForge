@@ -18,7 +18,7 @@ COPY pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY --parents package.json apps/*/package.json packages/*/package.json tooling/package.json ./
 COPY patches ./patches
 RUN --mount=type=cache,id=pnpm-store,target=/pnpm/store,sharing=locked \
-    pnpm --filter reactive-resume --filter 'web...' --filter 'server...' --filter '@reactive-resume/tooling...' \
+    pnpm --filter cvforge --filter 'web...' --filter 'server...' --filter '@cvforge/tooling...' \
     install --frozen-lockfile
 
 FROM deps AS builder
@@ -40,7 +40,7 @@ ENV APP_REVISION=${APP_REVISION}
 
 LABEL maintainer="amruthpillai"
 LABEL org.opencontainers.image.licenses="MIT"
-LABEL org.opencontainers.image.title="Reactive Resume"
+LABEL org.opencontainers.image.title="CVForge"
 LABEL org.opencontainers.image.description="A free and open-source resume builder."
 LABEL org.opencontainers.image.vendor="Amruth Pillai"
 LABEL org.opencontainers.image.url="https://rxresu.me"

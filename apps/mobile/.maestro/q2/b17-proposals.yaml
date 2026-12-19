@@ -1,11 +1,11 @@
 # B17 · Accept decides the focused edit (it folds to one line with Undo) and focus moves to the next open edit; Undo
 # reopens it; swiping an edit toward the start rejects it; Review focuses another edit; Edit opens "Your wording" with
 # Save wording and Cancel.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/B17-Proposals?theme=light
+- openLink: app.cvforge.storyboard://storyboard/B17-Proposals?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

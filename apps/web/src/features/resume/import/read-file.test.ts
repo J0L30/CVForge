@@ -1,24 +1,24 @@
 import { beforeAll, describe, expect, it } from "vite-plus/test";
 import { i18n } from "@lingui/core";
-import { sampleResumeData } from "@reactive-resume/schema/resume/sample";
+import { sampleResumeData } from "@cvforge/schema/resume/sample";
 import { detectImportKind, detectJsonImportKind, parseResumeJson } from "./read-file";
 
 beforeAll(() => i18n.loadAndActivate({ locale: "en-US", messages: {} }));
 
 describe("detectJsonImportKind", () => {
-	it("detects JSON Resume by a top-level basics without Reactive Resume sections/metadata", () => {
+	it("detects JSON Resume by a top-level basics without CVForge sections/metadata", () => {
 		expect(detectJsonImportKind({ basics: { name: "A" }, work: [] })).toBe("json-resume-json");
 	});
 
-	it("detects the current Reactive Resume schema by metadata.page", () => {
+	it("detects the current CVForge schema by metadata.page", () => {
 		expect(detectJsonImportKind({ basics: {}, sections: {}, metadata: { page: { locale: "en-US" } } })).toBe(
-			"reactive-resume-json",
+			"cvforge-json",
 		);
 	});
 
 	it("detects the legacy v4 schema by metadata without a page key, or by a v4 layout", () => {
 		expect(detectJsonImportKind({ basics: {}, sections: {}, metadata: { template: "azurill" } })).toBe(
-			"reactive-resume-v4-json",
+			"cvforge-v4-json",
 		);
 		expect(
 			detectJsonImportKind({
@@ -26,7 +26,7 @@ describe("detectJsonImportKind", () => {
 				sections: {},
 				metadata: { layout: [[["experience"], ["skills"]]], page: { margin: 14, format: "a4" } },
 			}),
-		).toBe("reactive-resume-v4-json");
+		).toBe("cvforge-v4-json");
 	});
 });
 
@@ -43,8 +43,8 @@ describe("detectImportKind", () => {
 describe("parseResumeJson (legacy styles)", () => {
 	it("imports a resume extracted from the account archive", () => {
 		const exported = { id: "r1", name: "My resume", data: sampleResumeData };
-		expect(detectJsonImportKind(exported)).toBe("reactive-resume-json");
-		const imported = parseResumeJson(JSON.stringify(exported), "reactive-resume-json");
+		expect(detectJsonImportKind(exported)).toBe("cvforge-json");
+		const imported = parseResumeJson(JSON.stringify(exported), "cvforge-json");
 		expect(imported.basics).toEqual(sampleResumeData.basics);
 		expect(imported.sections.experience.items).toEqual(sampleResumeData.sections.experience.items);
 	});
@@ -61,7 +61,7 @@ describe("parseResumeJson (legacy styles)", () => {
 			},
 		];
 
-		const imported = parseResumeJson(JSON.stringify(data), "reactive-resume-json");
+		const imported = parseResumeJson(JSON.stringify(data), "cvforge-json");
 
 		expect(imported.metadata.stylesheet?.mode).toBe("semantic");
 		expect(imported.metadata.stylesheet?.source.text).toContain("color: #0f766e;");

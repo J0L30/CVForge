@@ -1,9 +1,9 @@
 # L2 · "Match my resume" is on by default; turning it off reveals Template, Colour and Typography, and on hides them.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/L2-LetterDesign?theme=light
+- openLink: app.cvforge.storyboard://storyboard/L2-LetterDesign?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready

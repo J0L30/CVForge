@@ -1,10 +1,10 @@
 # T2 · First run: Import a resume opens D4; the template link opens D3 with Resume; steps 2 and 3 are not buttons
 # until reachable; a signed-in account sees no guest notice.
-appId: me.rxresu.storyboard
+appId: app.cvforge.storyboard
 ---
 - launchApp:
     clearState: true
-- openLink: me.rxresu.storyboard://storyboard/T2-FirstRun?theme=light
+- openLink: app.cvforge.storyboard://storyboard/T2-FirstRun?theme=light
 - extendedWaitUntil:
     visible:
       id: storyboard-ready
@@ -24,7 +24,7 @@ appId: me.rxresu.storyboard
 - extendedWaitUntil:
     visible: Template
     timeout: 10000
-- openLink: me.rxresu.storyboard://
+- openLink: app.cvforge.storyboard://
 - tapOn: Save a job you want
 - waitForAnimationToEnd
 - assertVisible: Save a job

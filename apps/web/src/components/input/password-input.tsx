@@ -1,12 +1,12 @@
 import { t } from "@lingui/core/macro";
 import { useToggle } from "usehooks-ts";
-import { Icon } from "@reactive-resume/ui/components/icon";
+import { Icon } from "@cvforge/ui/components/icon";
 import {
 	InputGroup,
 	InputGroupAddon,
 	InputGroupButton,
 	InputGroupInput,
-} from "@reactive-resume/ui/components/input-group";
+} from "@cvforge/ui/components/input-group";
 
 type PasswordInputProps = Omit<React.ComponentProps<"input">, "type">;
 

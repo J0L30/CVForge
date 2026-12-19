@@ -1,7 +1,7 @@
 // Improve one line (B4): pick the connection, ask S7 once per kind of data, then ask the server's ai.improve for a
 // proposal. The person's words stay until they choose Replace.
 import { t } from "@lingui/core/macro";
-import { wordDiff } from "@reactive-resume/resume/word-diff";
+import { wordDiff } from "@cvforge/resume/word-diff";
 import { ensureApproved, providerConnection } from "@/data";
 // ponytail: the data layer has no Improve hook yet (requested); its typed client already switches fake, guest and
 // server, so this file calls it directly until the hook exists.
