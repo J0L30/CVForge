@@ -14,8 +14,11 @@ import { Route as AgentRouteRouteImport } from "./routes/agent/route";
 import { Route as AuthRouteRouteImport } from "./routes/auth/route";
 import { Route as DashboardRouteRouteImport } from "./routes/dashboard/route";
 import { Route as HomeIndexRouteImport } from "./routes/_home/index";
+import { Route as HomeArabicResumeRouteImport } from "./routes/_home/arabic-resume";
 import { Route as HomeAtsCheckerRouteImport } from "./routes/_home/ats-checker";
+import { Route as HomePrivacyRouteImport } from "./routes/_home/privacy";
 import { Route as HomeResumeTemplatesRouteImport } from "./routes/_home/resume-templates";
+import { Route as HomeSelfHostingRouteImport } from "./routes/_home/self-hosting";
 import { Route as AgentIndexRouteImport } from "./routes/agent/index";
 import { Route as AgentThreadIdRouteImport } from "./routes/agent/$threadId";
 import { Route as AgentNewRouteImport } from "./routes/agent/new";
@@ -89,14 +92,29 @@ const HomeIndexRoute = HomeIndexRouteImport.update({
   path: "/",
   getParentRoute: () => HomeRouteRoute,
 } as any);
+const HomeArabicResumeRoute = HomeArabicResumeRouteImport.update({
+  id: "/arabic-resume",
+  path: "/arabic-resume",
+  getParentRoute: () => HomeRouteRoute,
+} as any);
 const HomeAtsCheckerRoute = HomeAtsCheckerRouteImport.update({
   id: "/ats-checker",
   path: "/ats-checker",
   getParentRoute: () => HomeRouteRoute,
 } as any);
+const HomePrivacyRoute = HomePrivacyRouteImport.update({
+  id: "/privacy",
+  path: "/privacy",
+  getParentRoute: () => HomeRouteRoute,
+} as any);
 const HomeResumeTemplatesRoute = HomeResumeTemplatesRouteImport.update({
   id: "/resume-templates",
   path: "/resume-templates",
+  getParentRoute: () => HomeRouteRoute,
+} as any);
+const HomeSelfHostingRoute = HomeSelfHostingRouteImport.update({
+  id: "/self-hosting",
+  path: "/self-hosting",
   getParentRoute: () => HomeRouteRoute,
 } as any);
 const AgentIndexRoute = AgentIndexRouteImport.update({
@@ -367,8 +385,11 @@ export interface FileRoutesByFullPath {
   "/builder/$resumeId": typeof BuilderResumeIdRouteRouteWithChildren;
   "/dashboard/career": typeof DashboardCareerRouteRouteWithChildren;
   "/dashboard/settings": typeof DashboardSettingsRouteRouteWithChildren;
+  "/arabic-resume": typeof HomeArabicResumeRoute;
   "/ats-checker": typeof HomeAtsCheckerRoute;
+  "/privacy": typeof HomePrivacyRoute;
   "/resume-templates": typeof HomeResumeTemplatesRoute;
+  "/self-hosting": typeof HomeSelfHostingRoute;
   "/agent/$threadId": typeof AgentThreadIdRoute;
   "/agent/new": typeof AgentNewRoute;
   "/auth/consent": typeof AuthConsentRoute;
@@ -416,8 +437,11 @@ export interface FileRoutesByFullPath {
   "/dashboard/career/knowledge/stories/{-$storyId}": typeof DashboardCareerKnowledgeStoriesChar123StoryIdChar125Route;
 }
 export interface FileRoutesByTo {
+  "/arabic-resume": typeof HomeArabicResumeRoute;
   "/ats-checker": typeof HomeAtsCheckerRoute;
+  "/privacy": typeof HomePrivacyRoute;
   "/resume-templates": typeof HomeResumeTemplatesRoute;
+  "/self-hosting": typeof HomeSelfHostingRoute;
   "/agent/$threadId": typeof AgentThreadIdRoute;
   "/agent/new": typeof AgentNewRoute;
   "/auth/consent": typeof AuthConsentRoute;
@@ -474,8 +498,11 @@ export interface FileRoutesById {
   "/builder/$resumeId": typeof BuilderResumeIdRouteRouteWithChildren;
   "/dashboard/career": typeof DashboardCareerRouteRouteWithChildren;
   "/dashboard/settings": typeof DashboardSettingsRouteRouteWithChildren;
+  "/_home/arabic-resume": typeof HomeArabicResumeRoute;
   "/_home/ats-checker": typeof HomeAtsCheckerRoute;
+  "/_home/privacy": typeof HomePrivacyRoute;
   "/_home/resume-templates": typeof HomeResumeTemplatesRoute;
+  "/_home/self-hosting": typeof HomeSelfHostingRoute;
   "/agent/$threadId": typeof AgentThreadIdRoute;
   "/agent/new": typeof AgentNewRoute;
   "/auth/consent": typeof AuthConsentRoute;
@@ -533,8 +560,11 @@ export interface FileRouteTypes {
     | "/builder/$resumeId"
     | "/dashboard/career"
     | "/dashboard/settings"
+    | "/arabic-resume"
     | "/ats-checker"
+    | "/privacy"
     | "/resume-templates"
+    | "/self-hosting"
     | "/agent/$threadId"
     | "/agent/new"
     | "/auth/consent"
@@ -582,8 +612,11 @@ export interface FileRouteTypes {
     | "/dashboard/career/knowledge/stories/{-$storyId}";
   fileRoutesByTo: FileRoutesByTo;
   to:
+    | "/arabic-resume"
     | "/ats-checker"
+    | "/privacy"
     | "/resume-templates"
+    | "/self-hosting"
     | "/agent/$threadId"
     | "/agent/new"
     | "/auth/consent"
@@ -639,8 +672,11 @@ export interface FileRouteTypes {
     | "/builder/$resumeId"
     | "/dashboard/career"
     | "/dashboard/settings"
+    | "/_home/arabic-resume"
     | "/_home/ats-checker"
+    | "/_home/privacy"
     | "/_home/resume-templates"
+    | "/_home/self-hosting"
     | "/agent/$threadId"
     | "/agent/new"
     | "/auth/consent"
@@ -737,6 +773,13 @@ declare module "@tanstack/react-router" {
       preLoaderRoute: typeof HomeIndexRouteImport;
       parentRoute: typeof HomeRouteRoute;
     };
+    "/_home/arabic-resume": {
+      id: "/_home/arabic-resume";
+      path: "/arabic-resume";
+      fullPath: "/arabic-resume";
+      preLoaderRoute: typeof HomeArabicResumeRouteImport;
+      parentRoute: typeof HomeRouteRoute;
+    };
     "/_home/ats-checker": {
       id: "/_home/ats-checker";
       path: "/ats-checker";
@@ -744,11 +787,25 @@ declare module "@tanstack/react-router" {
       preLoaderRoute: typeof HomeAtsCheckerRouteImport;
       parentRoute: typeof HomeRouteRoute;
     };
+    "/_home/privacy": {
+      id: "/_home/privacy";
+      path: "/privacy";
+      fullPath: "/privacy";
+      preLoaderRoute: typeof HomePrivacyRouteImport;
+      parentRoute: typeof HomeRouteRoute;
+    };
     "/_home/resume-templates": {
       id: "/_home/resume-templates";
       path: "/resume-templates";
       fullPath: "/resume-templates";
       preLoaderRoute: typeof HomeResumeTemplatesRouteImport;
+      parentRoute: typeof HomeRouteRoute;
+    };
+    "/_home/self-hosting": {
+      id: "/_home/self-hosting";
+      path: "/self-hosting";
+      fullPath: "/self-hosting";
+      preLoaderRoute: typeof HomeSelfHostingRouteImport;
       parentRoute: typeof HomeRouteRoute;
     };
     "/agent/": {
@@ -1091,14 +1148,20 @@ declare module "@tanstack/react-router" {
 }
 
 interface HomeRouteRouteChildren {
+  HomeArabicResumeRoute: typeof HomeArabicResumeRoute;
   HomeAtsCheckerRoute: typeof HomeAtsCheckerRoute;
+  HomePrivacyRoute: typeof HomePrivacyRoute;
   HomeResumeTemplatesRoute: typeof HomeResumeTemplatesRoute;
+  HomeSelfHostingRoute: typeof HomeSelfHostingRoute;
   HomeIndexRoute: typeof HomeIndexRoute;
 }
 
 const HomeRouteRouteChildren: HomeRouteRouteChildren = {
+  HomeArabicResumeRoute: HomeArabicResumeRoute,
   HomeAtsCheckerRoute: HomeAtsCheckerRoute,
+  HomePrivacyRoute: HomePrivacyRoute,
   HomeResumeTemplatesRoute: HomeResumeTemplatesRoute,
+  HomeSelfHostingRoute: HomeSelfHostingRoute,
   HomeIndexRoute: HomeIndexRoute,
 };
 
