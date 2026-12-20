@@ -1249,7 +1249,7 @@ const getAuthConfig = () => {
 			}),
 			apiKey({
 				// A fixed prefix lets secret scanners and people reading config files recognize a leaked key.
-				defaultPrefix: "rr_",
+				defaultPrefix: "cvf_",
 				enableSessionForAPIKeys: false,
 				rateLimit: {
 					...rateLimitConfig.betterAuth.apiKey,
