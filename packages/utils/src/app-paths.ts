@@ -11,6 +11,9 @@ export const RESERVED_SEGMENTS = [
 	"templates",
 	"ats-checker",
 	"resume-templates",
+	"privacy",
+	"self-hosting",
+	"arabic-resume",
 ] as const;
 
 /**

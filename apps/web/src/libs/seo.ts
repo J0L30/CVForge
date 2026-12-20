@@ -40,5 +40,23 @@ export const getTemplatesMeta = () => ({
 	description: t`Browse free resume templates, compare one-column and two-column layouts, and download sample PDFs. Customize your resume and export to PDF or Word.`,
 });
 
+export const getPrivacyMeta = () => ({
+	title: `Privacy and data controls | ${appName}`,
+	description:
+		"What CVForge stores, how optional AI and sharing work, and how to export or delete your account data. No ads and no tracking.",
+});
+
+export const getSelfHostingMeta = () => ({
+	title: `Self-hosting guide | ${appName}`,
+	description:
+		"Run CVForge on your own server with Docker Compose, PostgreSQL and local or S3 storage. Free and open source, with no paid API required.",
+});
+
+export const getArabicResumeMeta = () => ({
+	title: `Arabic resume builder with right-to-left layout | ${appName}`,
+	description:
+		"Build an Arabic resume with a full right-to-left interface, direction-aware templates and Arabic PDF export. Free, with no paid API.",
+});
+
 /** Shared app and saved-document tab title. Marketing pages keep their own search titles. */
 export const getPageTitle = (label: string) => `${label} | ${appName}`;

@@ -1,5 +1,5 @@
 import { expect, it } from "vite-plus/test";
-import { mistypedAppPath } from "./app-paths";
+import { isReservedUsername, mistypedAppPath } from "./app-paths";
 
 it.each([
 	["/documents", "/dashboard/documents"],
@@ -15,4 +15,8 @@ it.each([
 
 it.each(["/", "/alex", "/today/extra", "/alex/resume"])("leaves %s to usernames and the site", (typed) => {
 	expect(mistypedAppPath(typed)).toBeNull();
+});
+
+it.each(["privacy", "self-hosting", "arabic-resume"])("reserves %s so no account page shadows it", (name) => {
+	expect(isReservedUsername(name)).toBe(true);
 });
