@@ -10,7 +10,7 @@ import { LanguageDoorway } from "./sections";
 import { labelClass } from "./ui";
 import { useTheme } from "@/features/theme/provider";
 
-const githubUrl = "https://github.com/reactive-resume/reactive-resume";
+const githubUrl = "https://github.com/J0L30/CVForge";
 const licenseUrl = `${githubUrl}/blob/main/LICENSE`;
 // On touch, each link is a 44px row; the column gap closes so the columns don't grow.
 const linkClass =
@@ -18,7 +18,17 @@ const linkClass =
 
 type FooterLink =
 	| { label: string; href: string }
-	| { label: string; to: "/ats-checker" | "/auth/login" | "/auth/register" | "/resume-templates" };
+	| {
+			label: string;
+			to:
+				| "/ats-checker"
+				| "/auth/login"
+				| "/auth/register"
+				| "/resume-templates"
+				| "/privacy"
+				| "/self-hosting"
+				| "/arabic-resume";
+	  };
 
 const getColumns = (story: boolean): { id: string; title: string; links: FooterLink[] }[] => [
 	{
@@ -26,6 +36,7 @@ const getColumns = (story: boolean): { id: string; title: string; links: FooterL
 		title: t`Product`,
 		links: [
 			{ label: t`Templates`, to: "/resume-templates" },
+			{ label: "Arabic & RTL resumes", to: "/arabic-resume" },
 			{ label: t`Features`, href: story ? "#write" : "https://rxresu.me/#write" },
 			{ label: t`ATS checker`, to: "/ats-checker" },
 			{ label: t`Get started`, to: "/auth/register" },
@@ -40,7 +51,7 @@ const getColumns = (story: boolean): { id: string; title: string; links: FooterL
 			{ label: t`Documentation`, href: "https://docs.rxresu.me" },
 			{ label: t`Changelog`, href: "https://docs.rxresu.me/changelog" },
 			{ label: t`Source code`, href: githubUrl },
-			{ label: t`Self-hosting`, href: "https://docs.rxresu.me/self-hosting/docker" },
+			{ label: "Self-hosting", to: "/self-hosting" },
 		],
 	},
 	{
@@ -60,7 +71,7 @@ const getColumns = (story: boolean): { id: string; title: string; links: FooterL
 		id: "legal",
 		title: t`Legal`,
 		links: [
-			{ label: t`Privacy policy`, href: "https://docs.rxresu.me/legal/privacy-policy" },
+			{ label: "Privacy and data controls", to: "/privacy" },
 			{ label: t`MIT License`, href: licenseUrl },
 		],
 	},
@@ -195,7 +206,7 @@ const spotStyle = ([left, top, width, height]: DeskSpot["box"]): CSSProperties =
 
 const spotClass = "group/spot absolute rounded-lg outline-none max-[700px]:hidden";
 const spotWashClass =
-	"absolute inset-0 rounded-lg outline-[1.5px] outline-transparent transition-[background-color,outline-color] duration-standard outline-solid group-hover/spot:bg-[oklch(0.5_0.1_150/0.08)] group-hover/spot:outline-accent group-focus-visible/spot:bg-[oklch(0.5_0.1_150/0.08)] group-focus-visible/spot:outline-accent";
+	"absolute inset-0 rounded-lg outline-[1.5px] outline-transparent transition-[background-color,outline-color] duration-standard outline-solid group-hover/spot:bg-[oklch(0.5_0.14_255/0.08)] group-hover/spot:outline-accent group-focus-visible/spot:bg-[oklch(0.5_0.14_255/0.08)] group-focus-visible/spot:outline-accent";
 const spotLabelClass =
 	"pointer-events-none absolute bottom-[calc(100%+8px)] left-1/2 flex -translate-x-1/2 translate-y-1 items-center gap-1.5 rounded-sm bg-ink px-2 py-1 font-ui text-xs font-medium whitespace-nowrap text-bg opacity-0 shadow-e2 transition-[opacity,translate] duration-standard ease-enter group-hover/spot:translate-y-0 group-hover/spot:opacity-100 group-focus-visible/spot:translate-y-0 group-focus-visible/spot:opacity-100";
 

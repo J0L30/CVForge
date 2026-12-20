@@ -69,6 +69,25 @@ describe("web app fallback classification", () => {
 		expect(await head.text()).toBe("");
 	});
 
+	it.each([
+		["/privacy", "Privacy and data controls | CVForge"],
+		["/self-hosting", "Self-hosting guide | CVForge"],
+		["/arabic-resume", "Arabic resume builder with right-to-left layout | CVForge"],
+	])("serves the public page %s with canonical SEO metadata", async (path, title) => {
+		vi.mocked(fs.readFile).mockImplementation((file) => {
+			if (String(file).includes("dist-prerender")) return Promise.reject(new Error("no prerender"));
+			return Promise.resolve(
+				`<html><head><title>CVForge</title><meta name="description" content="old"></head><body><div id="app"></div></body></html>`,
+			);
+		});
+		const response = await handleWebApp(new Request(`https://example.com${path}`));
+		expect(response.status).toBe(200);
+		const html = await response.text();
+		expect(html).toContain(`<title>${title}</title>`);
+		expect(html).toContain(`<link rel="canonical" href="https://rxresu.me${path}">`);
+		expect(html).toContain('"@type":"WebPage"');
+	});
+
 	it("injects canonical metadata and structured data into tracking-parameter root requests only", async () => {
 		vi.mocked(fs.readFile).mockResolvedValue(`
 			<!doctype html>
