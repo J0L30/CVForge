@@ -155,7 +155,7 @@ export function handleLlms() {
 		"- [Source code on GitHub](https://github.com/J0L30/CVForge)",
 		"- [Discord](https://discord.gg/aSyA5ZSxpb)",
 		"- [Subreddit](https://www.reddit.com/r/cvforge)",
-		"- [Translations on Crowdin](https://crowdin.com/project/crowdin)",
+		"- [Translations on Crowdin](https://crowdin.com/project/cvforge)",
 		"",
 	].join("\n");
 
