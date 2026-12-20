@@ -38,14 +38,14 @@ FROM node:${NODE_VERSION}-slim AS runtime
 ARG APP_REVISION
 ENV APP_REVISION=${APP_REVISION}
 
-LABEL maintainer="amruthpillai"
+LABEL maintainer="J0L30"
 LABEL org.opencontainers.image.licenses="MIT"
 LABEL org.opencontainers.image.title="CVForge"
 LABEL org.opencontainers.image.description="A free and open-source resume builder."
-LABEL org.opencontainers.image.vendor="Amruth Pillai"
-LABEL org.opencontainers.image.url="https://rxresu.me"
-LABEL org.opencontainers.image.documentation="https://docs.rxresu.me"
-LABEL org.opencontainers.image.source="https://github.com/reactive-resume/reactive-resume"
+LABEL org.opencontainers.image.vendor="CVForge"
+LABEL org.opencontainers.image.url="https://github.com/J0L30/CVForge"
+LABEL org.opencontainers.image.documentation="https://github.com/J0L30/CVForge#readme"
+LABEL org.opencontainers.image.source="https://github.com/J0L30/CVForge"
 
 ENV NODE_ENV="production" \
     PORT=3000 \

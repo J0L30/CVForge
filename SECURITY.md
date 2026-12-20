@@ -2,14 +2,13 @@
 
 ## Supported Versions
 
-CVForge provides security updates for version `5.0.x` and newer.
+CVForge provides security updates for version `6.1.x` and newer.
 Earlier major versions are no longer supported.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| >= 5.0  | :white_check_mark: |
-| 4.x     | :x:                |
-| < 4.0   | :x:                |
+| >= 6.1  | :white_check_mark: |
+| < 6.1   | :x:                |
 
 ## Reporting a Vulnerability
 
@@ -19,8 +18,8 @@ privately instead of opening a public issue.
 Preferred reporting channels:
 
 - Use GitHub's private vulnerability reporting for this repository.
-- If that is unavailable, email `amruth@cvforge.app` with the subject
-  `Security Vulnerability: CVForge`.
+- If that is unavailable, open a minimal public issue that asks the maintainer
+  for a private contact channel. Do not put exploit details in the issue.
 
 Please include as much detail as possible, including:
 
