@@ -1,3 +1,4 @@
+import type { Locale } from "@cvforge/utils/locale";
 /**
  * Renders the public marketing pages, the landing page and the ATS checker, to HTML, one file per locale, at build time
  * (see `prerenderPages` in vite.config.ts). The server sends the file for the visitor's locale, so every heading and
@@ -5,7 +6,6 @@
  * its place once the route has loaded.
  */
 import type { IconProps } from "@phosphor-icons/react";
-import type { Locale } from "@cvforge/utils/locale";
 import type { ReactNode } from "react";
 import { DirectionProvider } from "@base-ui/react/direction-provider";
 import { i18n } from "@lingui/core";
@@ -18,10 +18,20 @@ import { isRTL, supportedLocales } from "@cvforge/utils/locale";
 import { MarketingLayout } from "./marketing-layout";
 import { Homepage } from "./page";
 import { AtsCheckerPage } from "@/features/ats-checker/page";
+import { ArabicResumePage } from "@/features/legal/arabic-page";
+import { PrivacyPage } from "@/features/legal/privacy-page";
+import { SelfHostingPage } from "@/features/legal/self-hosting-page";
 import { TemplateGallery } from "@/features/templates/gallery";
 import { ThemeProvider } from "@/features/theme/provider";
 import { getLocaleMessages } from "@/libs/locale";
-import { getAtsCheckerMeta, getHomepageMeta, getTemplatesMeta } from "@/libs/seo";
+import {
+	getArabicResumeMeta,
+	getAtsCheckerMeta,
+	getHomepageMeta,
+	getPrivacyMeta,
+	getSelfHostingMeta,
+	getTemplatesMeta,
+} from "@/libs/seo";
 
 export const locales = supportedLocales;
 
@@ -46,6 +56,33 @@ const pages = {
 		render: () => (
 			<MarketingLayout>
 				<AtsCheckerPage signedIn={false} importPending={false} />
+			</MarketingLayout>
+		),
+	},
+	privacy: {
+		path: "/privacy",
+		meta: getPrivacyMeta,
+		render: () => (
+			<MarketingLayout>
+				<PrivacyPage />
+			</MarketingLayout>
+		),
+	},
+	"self-hosting": {
+		path: "/self-hosting",
+		meta: getSelfHostingMeta,
+		render: () => (
+			<MarketingLayout>
+				<SelfHostingPage />
+			</MarketingLayout>
+		),
+	},
+	"arabic-resume": {
+		path: "/arabic-resume",
+		meta: getArabicResumeMeta,
+		render: () => (
+			<MarketingLayout>
+				<ArabicResumePage />
 			</MarketingLayout>
 		),
 	},
