@@ -37,7 +37,7 @@ const prerenderRoot = `${staticRoot}-prerender`;
  * Without an entry here the fallback below returns 404 for the path in production — the dev Vite
  * server serves the shell for anything, so this failure only ever shows up once deployed.
  */
-const indexableAppPaths = new Set(["/ats-checker", "/resume-templates"]);
+const indexableAppPaths = new Set(["/ats-checker", "/resume-templates", "/privacy", "/self-hosting", "/arabic-resume"]);
 const reservedPublicResumeSegments = new Set<string>(RESERVED_SEGMENTS);
 
 function isAssetPath(pathname: string): boolean {
@@ -152,7 +152,7 @@ function htmlResponse(html: string, headers: Record<string, string>, template = 
 	});
 }
 
-const githubUrl = "https://github.com/reactive-resume/reactive-resume";
+const githubUrl = "https://github.com/J0L30/CVForge";
 // The English copy, for a build without prerendered pages; a prerendered page carries its own locale's title and
 // description, and the social cards reuse them.
 const ROOT_TITLE = "Free resume builder with PDF &amp; Word downloads | CVForge";
@@ -164,6 +164,15 @@ const ATS_CHECKER_DESCRIPTION =
 const TEMPLATES_TITLE = "Free resume templates with PDF examples | CVForge";
 const TEMPLATES_DESCRIPTION =
 	"Browse free resume templates, compare one-column and two-column layouts, and download sample PDFs. Customize your resume and export to PDF or Word.";
+const PRIVACY_TITLE = "Privacy and data controls | CVForge";
+const PRIVACY_DESCRIPTION =
+	"What CVForge stores, how optional AI and sharing work, and how to export or delete your account data. No ads and no tracking.";
+const SELF_HOSTING_TITLE = "Self-hosting guide | CVForge";
+const SELF_HOSTING_DESCRIPTION =
+	"Run CVForge on your own server with Docker Compose, PostgreSQL and local or S3 storage. Free and open source, with no paid API required.";
+const ARABIC_TITLE = "Arabic resume builder with right-to-left layout | CVForge";
+const ARABIC_DESCRIPTION =
+	"Build an Arabic resume with a full right-to-left interface, direction-aware templates and Arabic PDF export. Free, with no paid API.";
 
 type StructuredData = Record<string, unknown>;
 
@@ -265,6 +274,19 @@ function atsCheckerStructuredData(origin: string, text: PageText): StructuredDat
 			},
 		],
 	};
+}
+
+function simplePageStructuredData(path: string) {
+	return (origin: string, text: PageText): StructuredData => ({
+		"@context": "https://schema.org",
+		"@type": "WebPage",
+		name: pageName(text.title),
+		url: `${origin}${path}`,
+		description: decodeHtml(text.description),
+		inLanguage: languageTag(text.locale),
+		isPartOf: { "@type": "WebSite", "@id": `${origin}/#website`, name: "CVForge", url: `${origin}/` },
+		publisher: { "@id": `${origin}/#organization` },
+	});
 }
 
 type PageSeoOptions = {
@@ -403,6 +425,24 @@ const prerenderedPages: Record<
 				})),
 			},
 		}),
+	},
+	"/privacy": {
+		name: "privacy",
+		meta: { title: PRIVACY_TITLE, description: PRIVACY_DESCRIPTION },
+		image: "/opengraph/banner.jpg",
+		structuredData: simplePageStructuredData("/privacy"),
+	},
+	"/self-hosting": {
+		name: "self-hosting",
+		meta: { title: SELF_HOSTING_TITLE, description: SELF_HOSTING_DESCRIPTION },
+		image: "/opengraph/banner.jpg",
+		structuredData: simplePageStructuredData("/self-hosting"),
+	},
+	"/arabic-resume": {
+		name: "arabic-resume",
+		meta: { title: ARABIC_TITLE, description: ARABIC_DESCRIPTION },
+		image: "/opengraph/banner.jpg",
+		structuredData: simplePageStructuredData("/arabic-resume"),
 	},
 };
 

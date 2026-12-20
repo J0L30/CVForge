@@ -42,7 +42,7 @@ export function handleRobots() {
 }
 
 // The marketing pages; resumes whose owners opted in are listed on the sitemap's other pages.
-const sitemapPaths = ["/", "/ats-checker", "/resume-templates"];
+const sitemapPaths = ["/", "/ats-checker", "/resume-templates", "/privacy", "/self-hosting", "/arabic-resume"];
 
 const escapeXml = (value: string) =>
 	value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
@@ -122,6 +122,9 @@ export function handleLlms() {
 		`- [Homepage](${baseUrl}/): what CVForge does, with answers to common questions.`,
 		`- [Resume templates](${baseUrl}/resume-templates): browse all ${templateSchema.options.length} free templates, compare layouts and download sample PDFs.`,
 		`- [ATS checker](${baseUrl}/ats-checker): a free tool that shows the text applicant tracking systems extract from a resume PDF and what to fix. It runs in the browser; the file is never uploaded.`,
+		`- [Arabic and RTL resumes](${baseUrl}/arabic-resume): right-to-left interface, direction-aware templates and Arabic PDF export.`,
+		`- [Privacy and data controls](${baseUrl}/privacy): what is stored, how optional AI and sharing work, and how to export or delete data.`,
+		`- [Self-hosting guide](${baseUrl}/self-hosting): run CVForge with Docker Compose, PostgreSQL and local or S3 storage.`,
 		`- [Get started](${baseUrl}/dashboard): create an account and a first resume.`,
 		"",
 		"## Facts",
@@ -149,10 +152,10 @@ export function handleLlms() {
 		"",
 		"## Community",
 		"",
-		"- [Source code on GitHub](https://github.com/reactive-resume/reactive-resume)",
+		"- [Source code on GitHub](https://github.com/J0L30/CVForge)",
 		"- [Discord](https://discord.gg/aSyA5ZSxpb)",
 		"- [Subreddit](https://www.reddit.com/r/cvforge)",
-		"- [Translations on Crowdin](https://crowdin.com/project/cvforge)",
+		"- [Translations on Crowdin](https://crowdin.com/project/crowdin)",
 		"",
 	].join("\n");
 
